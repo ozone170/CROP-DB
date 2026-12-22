@@ -98,7 +98,7 @@ CROP-DB/ (krishi-exhibition-app)
 ### Phase 6: Hosting & Deployment on Vercel
 **Goal:** Ship Vercel config and prepare live HTTPS deployment + offline exhibition backup.
 
-- [ ] **6.1** Add `vercel.json` with SPA rewrite and immutable cache headers for `/ort/` and `/model/*.onnx` plus `must-revalidate` for `model_meta.json`.
-- [ ] **6.2** Verify file sizes (<50 MB per file), `.gitignore` (`node_modules/`, `dist/`), and push final clean repository to `https://github.com/ozone170/CROP-DB.git`.
-- [ ] **6.3** Document Vercel Hobby import settings (`Root Directory: ./`, `Framework Preset: Vite`, `Build Command: npm run build`, `Output Directory: dist`).
-- [ ] **6.4** Live smoke test / deployment readiness checklist.
+- [x] **6.1** Add `vercel.json` with SPA rewrite and immutable cache headers for `/ort/` and `/model/*.onnx` plus `must-revalidate` for `model_meta.json`.
+- [x] **6.2** Verify file sizes (<50 MB per file), `.gitignore` (`node_modules/`, `dist/`), and push final clean repository to `https://github.com/ozone170/CROP-DB.git`.
+- [ ] **6.3** Import `https://github.com/ozone170/CROP-DB.git` on Vercel Hobby (`Root Directory: ./`, `Framework Preset: Vite`, `Build Command: npm run build`, `Output Directory: dist`) or run `npx vercel --prod`.
+- [ ] **6.4** Live smoke test on `*.vercel.app` (laptop + smartphone camera + QR code for poster board) + keep `npm run preview` offline backup ready.
