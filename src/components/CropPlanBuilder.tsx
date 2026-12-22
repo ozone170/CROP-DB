@@ -96,11 +96,11 @@ export function CropPlanBuilder({
             <p className="mt-1 text-sm text-stone-600">{t.plannerSubtitle}</p>
           </div>
 
-          <div className="inline-flex rounded-xl bg-stone-100 p-1">
+          <div className="grid w-full grid-cols-2 rounded-xl bg-stone-100 p-1 md:inline-flex md:w-auto">
             <button
               type="button"
               onClick={() => setEntryPath("soil")}
-              className={`rounded-lg px-3.5 py-2 text-xs font-bold transition ${
+              className={`rounded-lg px-2.5 py-2 text-xs font-bold transition sm:px-3.5 ${
                 entryPath === "soil"
                   ? "bg-emerald-700 text-white shadow-sm"
                   : "text-stone-700 hover:text-stone-950"
@@ -111,7 +111,7 @@ export function CropPlanBuilder({
             <button
               type="button"
               onClick={() => setEntryPath("direct")}
-              className={`rounded-lg px-3.5 py-2 text-xs font-bold transition ${
+              className={`rounded-lg px-2.5 py-2 text-xs font-bold transition sm:px-3.5 ${
                 entryPath === "direct"
                   ? "bg-emerald-700 text-white shadow-sm"
                   : "text-stone-700 hover:text-stone-950"
@@ -130,13 +130,13 @@ export function CropPlanBuilder({
               <h3 className="text-xs font-bold uppercase tracking-wider text-stone-500">
                 {t.belagaviPresetsTitle}
               </h3>
-              <div className="mt-2.5 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-5">
+              <div className="mt-2.5 flex snap-x gap-2.5 overflow-x-auto pb-1 sm:grid sm:grid-cols-2 sm:overflow-visible sm:pb-0 lg:grid-cols-5">
                 {PRESETS.map((preset) => (
                   <button
                     key={preset.id}
                     type="button"
                     onClick={() => applyPreset(preset)}
-                    className={`rounded-xl border p-3 text-left transition ${
+                    className={`w-52 shrink-0 snap-start rounded-xl border p-3 text-left transition sm:w-auto ${
                       activePresetId === preset.id
                         ? "border-emerald-600 bg-emerald-50 ring-2 ring-emerald-500/25"
                         : preset.id === "acidic_demo"
@@ -380,7 +380,7 @@ export function CropPlanBuilder({
           <button
             type="button"
             onClick={() => onPrintPlan(generatedPlan)}
-            className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800"
+            className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800 active:scale-[0.99] sm:w-auto"
           >
             <Printer className="h-4 w-4" />
             {t.printActionSheet}

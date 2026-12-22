@@ -239,7 +239,7 @@ export function DiseaseScanner({
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-2.5">
+          <div className="grid grid-cols-1 gap-2.5 sm:flex sm:flex-wrap">
             <input
               ref={fileInputRef}
               type="file"
@@ -250,7 +250,7 @@ export function DiseaseScanner({
             <button
               type="button"
               onClick={() => fileInputRef.current?.click()}
-              className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-800"
+              className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-800 active:scale-[0.99] sm:w-auto"
             >
               <Upload className="h-4 w-4" />
               {t.uploadPhoto}
@@ -260,7 +260,7 @@ export function DiseaseScanner({
               <button
                 type="button"
                 onClick={() => void startWebcam()}
-                className="inline-flex items-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-900 transition hover:bg-emerald-100"
+                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-900 transition hover:bg-emerald-100 active:scale-[0.99] sm:w-auto"
               >
                 <Camera className="h-4 w-4" />
                 {t.useWebcam}
@@ -269,7 +269,7 @@ export function DiseaseScanner({
               <button
                 type="button"
                 onClick={stopWebcamStream}
-                className="inline-flex items-center gap-2 rounded-xl border border-rose-300 bg-rose-50 px-4 py-2.5 text-sm font-semibold text-rose-800 transition hover:bg-rose-100"
+                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-rose-300 bg-rose-50 px-4 py-2.5 text-sm font-semibold text-rose-800 transition hover:bg-rose-100 active:scale-[0.99] sm:w-auto"
               >
                 <VideoOff className="h-4 w-4" />
                 {t.stopWebcam}
@@ -292,13 +292,13 @@ export function DiseaseScanner({
           <h3 className="text-xs font-bold uppercase tracking-wider text-stone-500">
             {t.quickDemoLeaves}
           </h3>
-          <div className="mt-2.5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
+          <div className="mt-2.5 flex snap-x gap-2.5 overflow-x-auto pb-1 sm:grid sm:grid-cols-3 sm:overflow-visible sm:pb-0 lg:grid-cols-6">
             {DEMO_LEAVES.map((leaf) => (
               <button
                 key={leaf.id}
                 type="button"
                 onClick={() => loadAndPredictUrl(leaf.src, leaf.label[lang])}
-                className={`group flex flex-col overflow-hidden rounded-xl border text-left transition ${
+                className={`group flex w-28 shrink-0 snap-start flex-col overflow-hidden rounded-xl border text-left transition sm:w-auto ${
                   activeImageName === leaf.label[lang]
                     ? "border-emerald-600 ring-2 ring-emerald-500/30"
                     : "border-stone-200 hover:border-emerald-400"
@@ -311,7 +311,7 @@ export function DiseaseScanner({
                     className="h-full w-full object-cover transition duration-200 group-hover:scale-105"
                   />
                 </div>
-                <span className="line-clamp-2 px-2 py-1.5 text-xs font-medium text-stone-800">
+                <span className="line-clamp-2 px-2 py-1.5 text-[11px] font-medium text-stone-800 sm:text-xs">
                   {leaf.label[lang]}
                 </span>
               </button>
@@ -358,9 +358,9 @@ export function DiseaseScanner({
         <div className="grid gap-6 lg:grid-cols-12">
           {/* Left: Leaf Preview + Top-3 */}
           <div className="space-y-4 lg:col-span-5">
-            <div className="overflow-hidden rounded-2xl border border-stone-200 bg-white p-4 shadow-sm">
+            <div className="overflow-hidden rounded-2xl border border-stone-200 bg-white p-3.5 shadow-sm sm:p-4">
               {previewUrl && (
-                <div className="aspect-square w-full overflow-hidden rounded-xl bg-stone-100">
+                <div className="aspect-square max-h-64 w-full overflow-hidden rounded-xl bg-stone-100 sm:max-h-none">
                   <img
                     src={previewUrl}
                     alt={activeImageName}
@@ -492,7 +492,7 @@ export function DiseaseScanner({
                     <button
                       type="button"
                       onClick={() => onBuildPlanForCrop(topDisease.cropId!)}
-                      className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-emerald-800"
+                      className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-emerald-800 sm:w-auto"
                     >
                       <Sprout className="h-4 w-4" />
                       {t.buildPlanForCrop} {topDisease.cropName[lang]}
@@ -502,7 +502,7 @@ export function DiseaseScanner({
                 </div>
 
                 {/* Solution Tabs */}
-                <div className="mt-4 flex flex-wrap gap-1.5 border-b border-stone-200 pb-3">
+                <div className="mt-4 grid grid-cols-2 gap-1.5 border-b border-stone-200 pb-3 sm:flex sm:flex-wrap">
                   {(
                     [
                       { id: "symptoms", label: t.tabSymptoms, icon: Stethoscope },
@@ -515,14 +515,14 @@ export function DiseaseScanner({
                       key={id}
                       type="button"
                       onClick={() => setActiveTab(id)}
-                      className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                      className={`inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition sm:justify-start sm:px-3 ${
                         activeTab === id
                           ? "bg-emerald-700 text-white shadow-sm"
                           : "bg-stone-100 text-stone-700 hover:bg-stone-200"
                       }`}
                     >
-                      <Icon className="h-3.5 w-3.5" />
-                      {label}
+                      <Icon className="h-3.5 w-3.5 shrink-0" />
+                      <span className="truncate">{label}</span>
                     </button>
                   ))}
                 </div>

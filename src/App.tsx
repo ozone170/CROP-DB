@@ -57,43 +57,48 @@ export function App() {
     setPlanHistory([]);
   }
 
+  const navItems = [
+    { id: "scanner", label: t.navScanner, icon: Leaf },
+    { id: "planner", label: t.navPlanner, icon: Sprout },
+    { id: "history", label: t.navHistory, icon: History },
+    { id: "how", label: t.navHowItWorks, icon: BookOpen },
+  ] as const;
+
   return (
-    <div className="flex min-h-screen flex-col bg-stone-50 text-stone-900">
-      <header className="no-print border-b border-emerald-900/15 bg-emerald-900 text-white shadow-sm">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-800 ring-1 ring-emerald-700">
-              <Sprout className="h-6 w-6 text-lime-300" />
+    <div className="flex min-h-screen flex-col bg-stone-50 pb-20 text-stone-900 md:pb-0 print:pb-0">
+      <header className="no-print sticky top-0 z-30 border-b border-emerald-900/15 bg-emerald-900 text-white shadow-sm">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2.5 sm:px-4 sm:py-3">
+          <div className="flex min-w-0 items-center gap-2.5">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-800 ring-1 ring-emerald-700 sm:h-10 sm:w-10">
+              <Sprout className="h-5 w-5 text-lime-300 sm:h-6 sm:w-6" />
             </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <h1 className="text-lg font-bold tracking-tight">{t.appName}</h1>
-                <span className="rounded-full bg-emerald-800 px-2 py-0.5 text-[11px] font-medium text-lime-200 ring-1 ring-emerald-700">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <h1 className="text-base font-bold tracking-tight sm:text-lg">
+                  {t.appName}
+                </h1>
+                <span className="truncate rounded-full bg-emerald-800 px-2 py-0.5 text-[10px] font-medium text-lime-200 ring-1 ring-emerald-700 sm:text-[11px]">
                   {isDemoPreview ? t.demoPreviewBadge : t.offlineBadge}
                 </span>
               </div>
-              <p className="text-xs text-emerald-100">{t.appTagline}</p>
+              <p className="hidden truncate text-xs text-emerald-100 sm:block">
+                {t.appTagline}
+              </p>
             </div>
           </div>
 
           <button
             type="button"
             onClick={() => setLang(lang === "en" ? "kn" : "en")}
-            className="rounded-xl bg-emerald-800 px-3.5 py-2 text-xs font-bold text-lime-200 ring-1 ring-emerald-700 transition hover:bg-emerald-700"
+            className="shrink-0 rounded-xl bg-emerald-800 px-3 py-2 text-xs font-bold text-lime-200 ring-1 ring-emerald-700 transition hover:bg-emerald-700 active:scale-95 sm:px-3.5"
           >
             {t.langToggleLabel}
           </button>
         </div>
 
-        <nav className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 pb-2">
-          {(
-            [
-              { id: "scanner", label: t.navScanner, icon: Leaf },
-              { id: "planner", label: t.navPlanner, icon: Sprout },
-              { id: "history", label: t.navHistory, icon: History },
-              { id: "how", label: t.navHowItWorks, icon: BookOpen },
-            ] as const
-          ).map(({ id, label, icon: Icon }) => (
+        {/* Desktop & tablet top navigation */}
+        <nav className="mx-auto hidden max-w-6xl gap-1 px-4 pb-2 md:flex">
+          {navItems.map(({ id, label, icon: Icon }) => (
             <button
               key={id}
               type="button"
@@ -114,7 +119,7 @@ export function App() {
         </nav>
       </header>
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6">
+      <main className="mx-auto w-full max-w-6xl flex-1 px-3 py-4 sm:px-4 sm:py-6">
         {printablePlan ? (
           <PrintablePlan
             plan={printablePlan}
@@ -155,6 +160,39 @@ export function App() {
           <p>{t.modelCreditFooter}</p>
         </div>
       </footer>
+
+      {/* Mobile bottom tab bar */}
+      <nav
+        aria-label="Mobile Navigation"
+        className="no-print fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-emerald-900/15 bg-white/95 backdrop-blur md:hidden"
+      >
+        {navItems.map(({ id, label, icon: Icon }) => {
+          const isActive = activeTab === id;
+          return (
+            <button
+              key={id}
+              type="button"
+              onClick={() => {
+                setPrintablePlan(null);
+                setActiveTab(id);
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }}
+              className={`flex min-h-14 flex-col items-center justify-center gap-1 px-1 py-1.5 text-[11px] font-semibold transition active:bg-emerald-50 ${
+                isActive ? "text-emerald-800" : "text-stone-500"
+              }`}
+            >
+              <span
+                className={`flex h-7 w-11 items-center justify-center rounded-full transition ${
+                  isActive ? "bg-emerald-100 text-emerald-800" : ""
+                }`}
+              >
+                <Icon className="h-4 w-4" />
+              </span>
+              <span className="max-w-full truncate">{label}</span>
+            </button>
+          );
+        })}
+      </nav>
     </div>
   );
 }

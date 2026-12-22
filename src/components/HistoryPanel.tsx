@@ -57,7 +57,7 @@ export function HistoryPanel({
           <button
             type="button"
             onClick={onClearHistory}
-            className="inline-flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-xs font-bold text-rose-800 transition hover:bg-rose-100"
+            className="inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-xs font-bold text-rose-800 transition hover:bg-rose-100 sm:w-auto"
           >
             <Trash2 className="h-4 w-4" />
             {t.clearHistory}
@@ -185,7 +185,7 @@ export function HistoryPanel({
                     <button
                       type="button"
                       onClick={() => onReprintPlan(plan)}
-                      className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-emerald-800"
+                      className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-emerald-800 sm:w-auto"
                     >
                       <Printer className="h-3.5 w-3.5" />
                       {t.reprintPlan}

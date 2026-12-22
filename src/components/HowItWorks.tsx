@@ -1,4 +1,5 @@
 import {
+  ArrowDown,
   ArrowRight,
   Award,
   Camera,
@@ -39,6 +40,7 @@ export function HowItWorks({ lang }: HowItWorksProps) {
             <p className="mt-1.5 text-xs leading-relaxed text-stone-700">
               {t.step1Body}
             </p>
+            <ArrowDown className="mx-auto mt-3 block h-4 w-4 text-emerald-600 md:hidden" />
             <ArrowRight className="mt-3 hidden h-5 w-5 text-emerald-600 md:block" />
           </div>
 
@@ -52,6 +54,7 @@ export function HowItWorks({ lang }: HowItWorksProps) {
             <p className="mt-1.5 text-xs leading-relaxed text-stone-700">
               {t.step2Body}
             </p>
+            <ArrowDown className="mx-auto mt-3 block h-4 w-4 text-emerald-600 md:hidden" />
             <ArrowRight className="mt-3 hidden h-5 w-5 text-emerald-600 md:block" />
           </div>
 
