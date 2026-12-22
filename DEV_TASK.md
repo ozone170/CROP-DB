@@ -81,11 +81,11 @@ CROP-DB/ (krishi-exhibition-app)
 ### Phase 4: Soil Feasibility, Personalized Plan & A4 Printout
 **Goal:** Match crops to soil or pick directly, choose farming mode, and print a single-page A4 farmer action sheet.
 
-- [ ] **4.1** Build `src/utils/cropScorer.ts` (weighted suitability scorer across N, P, K, pH, rainfall, temperature, humidity; green matching factors & amber limiting factors + fix tips).
-- [ ] **4.2** Build `src/utils/planGenerator.ts` (merge `cropPlans.json[cropId][mode]` with soil readings + recent `localStorage` disease scan for custom Soil Adjustments & Disease Watch).
-- [ ] **4.3** Build `src/components/CropPlanBuilder.tsx` (Soil Feasibility Matcher with sliders & 1-click presets + Direct Crop Grid, High Yield / Organic / Low Input mode cards, live plan preview + Print button).
-- [ ] **4.4** Build `src/components/PrintablePlan.tsx` (`window.print()`, `@page { size: A4 portrait; margin: 12mm; }`, clean 1-page A4 farmer action sheet with KVK disclaimer & model credits).
-- [ ] **Git Sync:** Commit & push Phase 4 to `origin/main`.
+- [x] **4.1** Build `src/utils/cropScorer.ts` (weighted suitability scorer across N, P, K, pH, rainfall, temperature, humidity; green matching factors & amber limiting factors + fix tips).
+- [x] **4.2** Build `src/utils/planGenerator.ts` (merge `cropPlans.json[cropId][mode]` with soil readings + recent `localStorage` disease scan for custom Soil Adjustments & Disease Watch).
+- [x] **4.3** Build `src/components/CropPlanBuilder.tsx` (Soil Feasibility Matcher with sliders & 1-click presets + Direct Crop Grid, High Yield / Organic / Low Input mode cards, live plan preview + Print button).
+- [x] **4.4** Build `src/components/PrintablePlan.tsx` (`window.print()`, `@page { size: A4 portrait; margin: 12mm; }`, clean 1-page A4 farmer action sheet with KVK disclaimer & model credits).
+- [x] **Git Sync:** Commit & push Phase 4 to `origin/main`.
 
 ### Phase 5: History, Explainer Tab, i18n & Pre-Deploy QA
 **Goal:** Polish exhibition UX, verify bilingual EN | ಕನ್ನಡ rendering, and pass offline/build gates.

@@ -1,9 +1,15 @@
 import { useState } from "react";
 import { BookOpen, History, Leaf, Sprout } from "lucide-react";
+import { CropPlanBuilder } from "./components/CropPlanBuilder";
 import { DiseaseScanner } from "./components/DiseaseScanner";
+import { PrintablePlan } from "./components/PrintablePlan";
 import { TRANSLATIONS } from "./data/translations";
-import type { Lang, ScanHistoryItem } from "./types";
-import { saveScanToHistory } from "./utils/storage";
+import type { GeneratedCropPlan, Lang, ScanHistoryItem } from "./types";
+import {
+  getScanHistory,
+  savePlanToHistory,
+  saveScanToHistory,
+} from "./utils/storage";
 
 type ActiveTab = "scanner" | "planner" | "history" | "how";
 
@@ -12,18 +18,29 @@ export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>("scanner");
   const [isDemoPreview, setIsDemoPreview] = useState(false);
   const [selectedCropId, setSelectedCropId] = useState<string>("maize");
-  const [, setScanCount] = useState(0);
+  const [scanHistory, setScanHistory] = useState<ScanHistoryItem[]>(() =>
+    getScanHistory()
+  );
+  const [printablePlan, setPrintablePlan] = useState<GeneratedCropPlan | null>(
+    null
+  );
 
   const t = TRANSLATIONS[lang];
 
   function handleScanComplete(item: ScanHistoryItem): void {
-    saveScanToHistory(item);
-    setScanCount((c) => c + 1);
+    const updated = saveScanToHistory(item);
+    setScanHistory(updated);
   }
 
   function handleBuildPlanForCrop(cropId: string): void {
     setSelectedCropId(cropId);
+    setPrintablePlan(null);
     setActiveTab("planner");
+  }
+
+  function handlePrintPlan(plan: GeneratedCropPlan): void {
+    savePlanToHistory(plan);
+    setPrintablePlan(plan);
   }
 
   return (
@@ -66,7 +83,10 @@ export function App() {
             <button
               key={id}
               type="button"
-              onClick={() => setActiveTab(id)}
+              onClick={() => {
+                setPrintablePlan(null);
+                setActiveTab(id);
+              }}
               className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition ${
                 activeTab === id
                   ? "bg-white text-emerald-950 shadow-sm"
@@ -81,17 +101,30 @@ export function App() {
       </header>
 
       <main className="mx-auto max-w-6xl px-4 py-6">
-        {activeTab === "scanner" && (
+        {printablePlan ? (
+          <PrintablePlan
+            plan={printablePlan}
+            lang={lang}
+            onBack={() => setPrintablePlan(null)}
+          />
+        ) : activeTab === "scanner" ? (
           <DiseaseScanner
             lang={lang}
             onScanComplete={handleScanComplete}
             onBuildPlanForCrop={handleBuildPlanForCrop}
             onRuntimeModeDetected={setIsDemoPreview}
           />
-        )}
-        {activeTab !== "scanner" && (
+        ) : activeTab === "planner" ? (
+          <CropPlanBuilder
+            lang={lang}
+            selectedCropId={selectedCropId}
+            onSelectCropId={setSelectedCropId}
+            recentScans={scanHistory}
+            onPrintPlan={handlePrintPlan}
+          />
+        ) : (
           <div className="rounded-2xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
-            Selected crop: {selectedCropId} — {activeTab} view coming in next phase.
+            {activeTab} view coming in Phase 5.
           </div>
         )}
       </main>
