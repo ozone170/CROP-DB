@@ -1,43 +1,99 @@
 import { useState } from "react";
-import { Sprout } from "lucide-react";
+import { BookOpen, History, Leaf, Sprout } from "lucide-react";
+import { DiseaseScanner } from "./components/DiseaseScanner";
 import { TRANSLATIONS } from "./data/translations";
-import type { Lang } from "./types";
-import cropsRaw from "./data/crops.json";
-import diseasesRaw from "./data/diseases.json";
-import cropPlansRaw from "./data/cropPlans.json";
+import type { Lang, ScanHistoryItem } from "./types";
+import { saveScanToHistory } from "./utils/storage";
+
+type ActiveTab = "scanner" | "planner" | "history" | "how";
 
 export function App() {
   const [lang, setLang] = useState<Lang>("en");
+  const [activeTab, setActiveTab] = useState<ActiveTab>("scanner");
+  const [isDemoPreview, setIsDemoPreview] = useState(false);
+  const [selectedCropId, setSelectedCropId] = useState<string>("maize");
+  const [, setScanCount] = useState(0);
+
   const t = TRANSLATIONS[lang];
+
+  function handleScanComplete(item: ScanHistoryItem): void {
+    saveScanToHistory(item);
+    setScanCount((c) => c + 1);
+  }
+
+  function handleBuildPlanForCrop(cropId: string): void {
+    setSelectedCropId(cropId);
+    setActiveTab("planner");
+  }
 
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900">
-      <header className="border-b border-emerald-900/10 bg-emerald-900 text-white">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+      <header className="no-print border-b border-emerald-900/15 bg-emerald-900 text-white shadow-sm">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
           <div className="flex items-center gap-2.5">
-            <Sprout className="h-6 w-6 text-lime-300" />
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-800 ring-1 ring-emerald-700">
+              <Sprout className="h-6 w-6 text-lime-300" />
+            </div>
             <div>
-              <h1 className="text-lg font-bold tracking-tight">{t.appName}</h1>
+              <div className="flex items-center gap-2">
+                <h1 className="text-lg font-bold tracking-tight">{t.appName}</h1>
+                <span className="rounded-full bg-emerald-800 px-2 py-0.5 text-[11px] font-medium text-lime-200 ring-1 ring-emerald-700">
+                  {isDemoPreview ? t.demoPreviewBadge : t.offlineBadge}
+                </span>
+              </div>
               <p className="text-xs text-emerald-100">{t.appTagline}</p>
             </div>
           </div>
+
           <button
             type="button"
             onClick={() => setLang(lang === "en" ? "kn" : "en")}
-            className="rounded-lg bg-emerald-800 px-3 py-1.5 text-xs font-semibold text-lime-200 ring-1 ring-emerald-700 hover:bg-emerald-700"
+            className="rounded-xl bg-emerald-800 px-3.5 py-2 text-xs font-bold text-lime-200 ring-1 ring-emerald-700 transition hover:bg-emerald-700"
           >
             {t.langToggleLabel}
           </button>
         </div>
+
+        <nav className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 pb-2">
+          {(
+            [
+              { id: "scanner", label: t.navScanner, icon: Leaf },
+              { id: "planner", label: t.navPlanner, icon: Sprout },
+              { id: "history", label: t.navHistory, icon: History },
+              { id: "how", label: t.navHowItWorks, icon: BookOpen },
+            ] as const
+          ).map(({ id, label, icon: Icon }) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setActiveTab(id)}
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition ${
+                activeTab === id
+                  ? "bg-white text-emerald-950 shadow-sm"
+                  : "text-emerald-100 hover:bg-emerald-800/80"
+              }`}
+            >
+              <Icon className="h-3.5 w-3.5" />
+              {label}
+            </button>
+          ))}
+        </nav>
       </header>
-      <main className="mx-auto max-w-6xl px-4 py-8">
-        <div className="rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm">
-          <p className="text-sm text-stone-700">
-            Datasets loaded: {cropsRaw.crops.length} crops,{" "}
-            {Object.keys(diseasesRaw).length} disease classes,{" "}
-            {Object.keys(cropPlansRaw).length} crop plans.
-          </p>
-        </div>
+
+      <main className="mx-auto max-w-6xl px-4 py-6">
+        {activeTab === "scanner" && (
+          <DiseaseScanner
+            lang={lang}
+            onScanComplete={handleScanComplete}
+            onBuildPlanForCrop={handleBuildPlanForCrop}
+            onRuntimeModeDetected={setIsDemoPreview}
+          />
+        )}
+        {activeTab !== "scanner" && (
+          <div className="rounded-2xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
+            Selected crop: {selectedCropId} — {activeTab} view coming in next phase.
+          </div>
+        )}
       </main>
     </div>
   );

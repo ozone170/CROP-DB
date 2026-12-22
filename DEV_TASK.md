@@ -74,9 +74,9 @@ CROP-DB/ (krishi-exhibition-app)
 ### Phase 3: Embedded AI Engine & Disease Scanner UI
 **Goal:** Run leaf diagnosis directly inside the browser with a safe confidence gate and actionable treatment tabs.
 
-- [ ] **3.1** Build `src/utils/diseasePredictor.ts` (singleton ONNX session, offscreen canvas 224×224 RGB NCHW Float32 preprocessing, softmax, top-3 predictions, `uncertain` status below `0.50`, Demo Preview Mode fallback).
-- [ ] **3.2** Build `src/components/DiseaseScanner.tsx` (Upload Photo, Live Webcam with white-sheet framing hint, Quick Demo Leaves strip, confident result card vs amber "Uncertain — please retake" card, 4 tabbed solutions, "Build Plan for This Crop" shortcut).
-- [ ] **Git Sync:** Commit & push Phase 3 to `origin/main`.
+- [x] **3.1** Build `src/utils/diseasePredictor.ts` (singleton ONNX session, offscreen canvas 224×224 RGB NCHW Float32 preprocessing, softmax, top-3 predictions, `uncertain` status below `0.50`, Demo Preview Mode fallback).
+- [x] **3.2** Build `src/components/DiseaseScanner.tsx` (Upload Photo, Live Webcam with white-sheet framing hint, Quick Demo Leaves strip, confident result card vs amber "Uncertain — please retake" card, 4 tabbed solutions, "Build Plan for This Crop" shortcut).
+- [x] **Git Sync:** Commit & push Phase 3 to `origin/main`.
 
 ### Phase 4: Soil Feasibility, Personalized Plan & A4 Printout
 **Goal:** Match crops to soil or pick directly, choose farming mode, and print a single-page A4 farmer action sheet.
