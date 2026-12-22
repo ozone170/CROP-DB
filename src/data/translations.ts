@@ -9,6 +9,7 @@ export interface UIStrings {
   navPlanner: string;
   navHistory: string;
   navHowItWorks: string;
+  navAbout: string;
   langToggleLabel: string;
 
   // Scanner
@@ -99,6 +100,18 @@ export interface UIStrings {
   step3Body: string;
   architectureHighlights: string;
   modelAttributionTitle: string;
+
+  // About Us & Contact Us
+  aboutTitle: string;
+  aboutSchoolBanner: string;
+  aboutDescription: string;
+  aboutStudentsTitle: string;
+  aboutGuideTitle: string;
+  contactTitle: string;
+  contactSubtitle: string;
+  contactPhoneLabel: string;
+  contactCallNow: string;
+  contactSchoolLabel: string;
 }
 
 export const TRANSLATIONS: Record<Lang, UIStrings> = {
@@ -111,6 +124,7 @@ export const TRANSLATIONS: Record<Lang, UIStrings> = {
     navPlanner: "Crop Plan",
     navHistory: "History",
     navHowItWorks: "How It Works",
+    navAbout: "About Us",
     langToggleLabel: "EN | ಕನ್ನಡ",
 
     scannerTitle: "Plant Leaf Disease Scanner",
@@ -211,6 +225,19 @@ export const TRANSLATIONS: Record<Lang, UIStrings> = {
       "Weighted soil feasibility scoring merges local crop schedules, soil pH/NPK adjustments, and recent disease alerts into a clean 1-page A4 PDF sheet.",
     architectureHighlights: "Technical & Exhibition Highlights",
     modelAttributionTitle: "Open-Source Model & Dataset Attribution",
+
+    aboutTitle: "About Us",
+    aboutSchoolBanner: "Built by Students of S M Kaluti Composite Sports School, Chandargi",
+    aboutDescription:
+      "KrishiAI is a student-built agricultural science exhibition project designed to empower Belagavi and Karnataka farmers with offline AI leaf disease diagnosis and soil-tailored crop planning.",
+    aboutStudentsTitle: "Student Creators",
+    aboutGuideTitle: "Project Guide",
+    contactTitle: "Contact Us",
+    contactSubtitle:
+      "Have questions, feedback, or want a demonstration for your school or farming community?",
+    contactPhoneLabel: "Phone Number",
+    contactCallNow: "Call Now",
+    contactSchoolLabel: "Institution",
   },
   kn: {
     appName: "ಕೃಷಿAI",
@@ -220,7 +247,8 @@ export const TRANSLATIONS: Record<Lang, UIStrings> = {
     navScanner: "ಎಲೆ ಸ್ಕ್ಯಾನರ್",
     navPlanner: "ಬೆಳೆ ಯೋಜನೆ",
     navHistory: "ಇತಿಹಾಸ",
-    navHowItWorks: "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+    navHowItWorks: "ಇದು ಹೇಗೆ",
+    navAbout: "ನಮ್ಮ ಬಗ್ಗೆ",
     langToggleLabel: "EN | ಕನ್ನಡ",
 
     scannerTitle: "ಬೆಳೆ ಎಲೆ ರೋಗ ಪತ್ತೆ ಸ್ಕ್ಯಾನರ್",
@@ -321,5 +349,18 @@ export const TRANSLATIONS: Record<Lang, UIStrings> = {
       "ಮಣ್ಣಿನ ಅಂಕಗಳು, ಬೆಳೆ ವೇಳಾಪಟ್ಟಿ, pH/NPK ಸಲಹೆಗಳು ಮತ್ತು ರೋಗ ಎಚ್ಚರಿಕೆಯನ್ನು ಒಂದೇ A4 ಹಾಳೆಯಲ್ಲಿ ಮುದ್ರಿಸಲು ಸಿದ್ಧಪಡಿಸುತ್ತದೆ.",
     architectureHighlights: "ತಾಂತ್ರಿಕ ಮತ್ತು ಪ್ರದರ್ಶನ ವಿಶೇಷತೆಗಳು",
     modelAttributionTitle: "ಮುಕ್ತ ಮೂಲ ಮಾದರಿ ಮತ್ತು ಡೇಟಾಸೆಟ್ ಕ್ರೆಡಿಟ್ಸ್",
+
+    aboutTitle: "ನಮ್ಮ ಬಗ್ಗೆ (About Us)",
+    aboutSchoolBanner: "ಎಸ್ ಎಂ ಕಲುಟಿ ಸಂಯುಕ್ತ ಕ್ರೀಡಾ ಶಾಲೆ, ಚಂದರಗಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಂದ ನಿರ್ಮಿತ",
+    aboutDescription:
+      "ಕೃಷಿAI ಎಂಬುದು ಬೆಳಗಾವಿ ಮತ್ತು ಕರ್ನಾಟಕದ ರೈತರಿಗೆ ಆಫ್‌ಲೈನ್ AI ಎಲೆ ರೋಗ ಪತ್ತೆ ಮತ್ತು ಮಣ್ಣು ಆಧಾರಿತ ಬೆಳೆ ಯೋಜನೆಯನ್ನು ಒದಗಿಸಲು ವಿದ್ಯಾರ್ಥಿಗಳು ನಿರ್ಮಿಸಿದ ಕೃಷಿ ವಿಜ್ಞಾನ ಪ್ರದರ್ಶನ ಯೋಜನೆಯಾಗಿದೆ.",
+    aboutStudentsTitle: "ವಿದ್ಯಾರ್ಥಿ ನಿರ್ಮಾತೃಗಳು",
+    aboutGuideTitle: "ಯೋಜನಾ ಮಾರ್ಗದರ್ಶಕರು",
+    contactTitle: "ಸಂಪರ್ಕಿಸಿ (Contact Us)",
+    contactSubtitle:
+      "ಪ್ರಶ್ನೆಗಳು, ಸಲಹೆಗಳು ಅಥವಾ ಶಾಲೆ/ರೈತ ಸಮುದಾಯಕ್ಕೆ ಪ್ರದರ್ಶನ ಬೇಕಾದಲ್ಲಿ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ:",
+    contactPhoneLabel: "ದೂರವಾಣಿ ಸಂಖ್ಯೆ",
+    contactCallNow: "ಈಗಲೇ ಕರೆ ಮಾಡಿ",
+    contactSchoolLabel: "ಶಾಲೆ / ಸಂಸ್ಥೆ",
   },
 };

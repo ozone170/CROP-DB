@@ -1,4 +1,4 @@
-import { ArrowLeft, Printer, Sprout } from "lucide-react";
+import { ArrowLeft, Printer } from "lucide-react";
 import { TRANSLATIONS } from "../data/translations";
 import type { GeneratedCropPlan, Lang } from "../types";
 
@@ -50,8 +50,12 @@ export function PrintablePlan({ plan, lang, onBack }: PrintablePlanProps) {
         {/* Header */}
         <header className="flex flex-wrap items-start justify-between gap-2 border-b-2 border-emerald-800 pb-3">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-800 text-lime-200">
-              <Sprout className="h-5 w-5" />
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-emerald-200 bg-white p-0.5">
+              <img
+                src="/images-Photoroom.png"
+                alt={t.appName}
+                className="h-full w-full object-contain"
+              />
             </div>
             <div>
               <h2 className="text-base font-extrabold tracking-tight text-emerald-950 sm:text-lg print:text-lg">
