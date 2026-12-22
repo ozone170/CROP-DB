@@ -1,0 +1,291 @@
+{
+  "soilPresets": [
+    {
+      "id": "black_regur",
+      "name": {
+        "en": "Black Soil / Regur (51%)",
+        "kn": "ಕಪ್ಪು ಮಣ್ಣು / ರೆಗೂರ್ (51%)"
+      },
+      "subtitle": {
+        "en": "Belagavi major belt · High clay & moisture retention (KLE KVK Mattikoppa)",
+        "kn": "ಬೆಳಗಾವಿ ಪ್ರಮುಖ ಪ್ರದೇಶ · ಹೆಚ್ಚಿನ ತೇವಾಂಶ ಧಾರಣ ಸಾಮರ್ಥ್ಯ (KLE KVK ಮತ್ತಿಕೊಪ್ಪ)"
+      },
+      "sharePercent": 51,
+      "readings": {
+        "n": 78,
+        "p": 42,
+        "k": 68,
+        "ph": 7.5,
+        "rainfall": 740,
+        "temperature": 27,
+        "humidity": 62
+      }
+    },
+    {
+      "id": "red_loam",
+      "name": {
+        "en": "Red Loam (23%)",
+        "kn": "ಕೆಂಪು ಗೋಡು ಮಣ್ಣು (23%)"
+      },
+      "subtitle": {
+        "en": "Well-drained iron-rich upland soil · Ideal for pulses & oilseeds",
+        "kn": "ಚೆನ್ನಾಗಿ ನೀರು ಬಸಿದು ಹೋಗುವ ಮಣ್ಣು · ದ್ವಿದಳ ಧಾನ್ಯ ಮತ್ತು ಎಣ್ಣೆಕಾಳುಗಳಿಗೆ ಸೂಕ್ತ"
+      },
+      "sharePercent": 23,
+      "readings": {
+        "n": 58,
+        "p": 36,
+        "k": 44,
+        "ph": 6.4,
+        "rainfall": 840,
+        "temperature": 26,
+        "humidity": 65
+      }
+    },
+    {
+      "id": "sandy",
+      "name": {
+        "en": "Sandy Soil (14%)",
+        "kn": "ಮರಳು ಮಣ್ಣು (14%)"
+      },
+      "subtitle": {
+        "en": "Light texture, fast draining · Needs split nutrition & mulching",
+        "kn": "ಹಗುರ ಮಣ್ಣು · ಹಂತ ಹಂತವಾಗಿ ಪೋಷಕಾಂಶ ಮತ್ತು ಮಲ್ಚಿಂಗ್ ಅಗತ್ಯ"
+      },
+      "sharePercent": 14,
+      "readings": {
+        "n": 36,
+        "p": 25,
+        "k": 32,
+        "ph": 6.6,
+        "rainfall": 600,
+        "temperature": 29,
+        "humidity": 52
+      }
+    },
+    {
+      "id": "sandy_loam",
+      "name": {
+        "en": "Sandy Loam (12%)",
+        "kn": "ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣು (12%)"
+      },
+      "subtitle": {
+        "en": "Balanced aeration & root penetration · Great for tubers & vegetables",
+        "kn": "ಸಮತೋಲಿತ ಗಾಳಿ ಮತ್ತು ಬೇರು ಬೆಳವಣಿಗೆ · ತರಕಾರಿ ಮತ್ತು ಗೆಡ್ಡೆ ಬೆಳೆಗಳಿಗೆ ಉತ್ತಮ"
+      },
+      "sharePercent": 12,
+      "readings": {
+        "n": 64,
+        "p": 44,
+        "k": 52,
+        "ph": 6.5,
+        "rainfall": 780,
+        "temperature": 25,
+        "humidity": 64
+      }
+    },
+    {
+      "id": "acidic_demo",
+      "name": {
+        "en": "Acidic Problem Soil Demo",
+        "kn": "ಆಮ್ಲೀಯ ಸಮಸ್ಯೆ ಮಣ್ಣು (ಡೆಮೋ)"
+      },
+      "subtitle": {
+        "en": "Low pH 5.1 & high rainfall · Triggers lime correction & resilient crop ranking",
+        "kn": "ಕಡಿಮೆ pH 5.1 ಮತ್ತು ಅಧಿಕ ಮಳೆ · ಸುಣ್ಣದ ಶಿಫಾರಸು ಮತ್ತು ಸೂಕ್ತ ಬೆಳೆ ಆಯ್ಕೆ"
+      },
+      "sharePercent": 0,
+      "readings": {
+        "n": 40,
+        "p": 22,
+        "k": 34,
+        "ph": 5.1,
+        "rainfall": 1250,
+        "temperature": 24,
+        "humidity": 78
+      }
+    }
+  ],
+  "crops": [
+    {
+      "id": "sugarcane",
+      "name": { "en": "Sugarcane", "kn": "ಕಬ್ಬು" },
+      "season": { "en": "Annual / Adsali & Suru", "kn": "ವಾರ್ಷಿಕ / ಅಡ್ಸಾಲಿ ಮತ್ತು ಸುರು" },
+      "emoji": "🎋",
+      "plantVillageKeys": [],
+      "ranges": {
+        "n": { "min": 70, "max": 140, "unit": "kg/ha", "weight": 0.16 },
+        "p": { "min": 35, "max": 75, "unit": "kg/ha", "weight": 0.12 },
+        "k": { "min": 55, "max": 120, "unit": "kg/ha", "weight": 0.14 },
+        "ph": { "min": 6.5, "max": 8.0, "unit": "pH", "weight": 0.18 },
+        "rainfall": { "min": 750, "max": 1500, "unit": "mm", "weight": 0.16 },
+        "temperature": { "min": 22, "max": 34, "unit": "°C", "weight": 0.12 },
+        "humidity": { "min": 55, "max": 85, "unit": "%", "weight": 0.12 }
+      }
+    },
+    {
+      "id": "maize",
+      "name": { "en": "Maize (Corn)", "kn": "ಮೆಕ್ಕೆಜೋಳ" },
+      "season": { "en": "Kharif & Rabi", "kn": "ಮುಂಗಾರು ಮತ್ತು ಹಿಂಗಾರು" },
+      "emoji": "🌽",
+      "plantVillageKeys": [
+        "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "Corn_(maize)___Common_rust_",
+        "Corn_(maize)___Northern_Leaf_Blight",
+        "Corn_(maize)___healthy"
+      ],
+      "ranges": {
+        "n": { "min": 60, "max": 120, "unit": "kg/ha", "weight": 0.18 },
+        "p": { "min": 30, "max": 65, "unit": "kg/ha", "weight": 0.14 },
+        "k": { "min": 35, "max": 80, "unit": "kg/ha", "weight": 0.12 },
+        "ph": { "min": 5.8, "max": 7.5, "unit": "pH", "weight": 0.18 },
+        "rainfall": { "min": 500, "max": 1000, "unit": "mm", "weight": 0.16 },
+        "temperature": { "min": 20, "max": 32, "unit": "°C", "weight": 0.12 },
+        "humidity": { "min": 50, "max": 78, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "jowar",
+      "name": { "en": "Jowar (Sorghum)", "kn": "ಜೋಳ" },
+      "season": { "en": "Rabi / Kharif", "kn": "ಹಿಂಗಾರು / ಮುಂಗಾರು" },
+      "emoji": "🌾",
+      "plantVillageKeys": [],
+      "ranges": {
+        "n": { "min": 35, "max": 85, "unit": "kg/ha", "weight": 0.15 },
+        "p": { "min": 20, "max": 50, "unit": "kg/ha", "weight": 0.13 },
+        "k": { "min": 25, "max": 65, "unit": "kg/ha", "weight": 0.12 },
+        "ph": { "min": 6.0, "max": 8.2, "unit": "pH", "weight": 0.18 },
+        "rainfall": { "min": 400, "max": 800, "unit": "mm", "weight": 0.18 },
+        "temperature": { "min": 24, "max": 36, "unit": "°C", "weight": 0.14 },
+        "humidity": { "min": 40, "max": 70, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "cotton",
+      "name": { "en": "Cotton", "kn": "ಹತ್ತಿ" },
+      "season": { "en": "Kharif", "kn": "ಮುಂಗಾರು" },
+      "emoji": "☁️",
+      "plantVillageKeys": [],
+      "ranges": {
+        "n": { "min": 60, "max": 115, "unit": "kg/ha", "weight": 0.16 },
+        "p": { "min": 30, "max": 60, "unit": "kg/ha", "weight": 0.12 },
+        "k": { "min": 45, "max": 95, "unit": "kg/ha", "weight": 0.14 },
+        "ph": { "min": 6.5, "max": 8.2, "unit": "pH", "weight": 0.20 },
+        "rainfall": { "min": 550, "max": 950, "unit": "mm", "weight": 0.14 },
+        "temperature": { "min": 23, "max": 35, "unit": "°C", "weight": 0.14 },
+        "humidity": { "min": 45, "max": 72, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "soybean",
+      "name": { "en": "Soybean", "kn": "ಸೋಯಾಬೀನ್" },
+      "season": { "en": "Kharif", "kn": "ಮುಂಗಾರು" },
+      "emoji": "🫘",
+      "plantVillageKeys": ["Soybean___healthy"],
+      "ranges": {
+        "n": { "min": 25, "max": 65, "unit": "kg/ha", "weight": 0.12 },
+        "p": { "min": 35, "max": 70, "unit": "kg/ha", "weight": 0.16 },
+        "k": { "min": 30, "max": 70, "unit": "kg/ha", "weight": 0.14 },
+        "ph": { "min": 6.0, "max": 7.4, "unit": "pH", "weight": 0.20 },
+        "rainfall": { "min": 600, "max": 1000, "unit": "mm", "weight": 0.16 },
+        "temperature": { "min": 20, "max": 30, "unit": "°C", "weight": 0.12 },
+        "humidity": { "min": 55, "max": 80, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "groundnut",
+      "name": { "en": "Groundnut", "kn": "ಶೇಂಗಾ (ಕಡಲೆಕಾಯಿ)" },
+      "season": { "en": "Kharif & Summer", "kn": "ಮುಂಗಾರು ಮತ್ತು ಬೇಸಿಗೆ" },
+      "emoji": "🥜",
+      "plantVillageKeys": [],
+      "ranges": {
+        "n": { "min": 20, "max": 55, "unit": "kg/ha", "weight": 0.12 },
+        "p": { "min": 25, "max": 60, "unit": "kg/ha", "weight": 0.16 },
+        "k": { "min": 25, "max": 60, "unit": "kg/ha", "weight": 0.14 },
+        "ph": { "min": 5.8, "max": 7.2, "unit": "pH", "weight": 0.20 },
+        "rainfall": { "min": 500, "max": 850, "unit": "mm", "weight": 0.16 },
+        "temperature": { "min": 24, "max": 33, "unit": "°C", "weight": 0.12 },
+        "humidity": { "min": 45, "max": 70, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "chickpea",
+      "name": { "en": "Chickpea (Bengal Gram)", "kn": "ಕಡಲೆ" },
+      "season": { "en": "Rabi", "kn": "ಹಿಂಗಾರು" },
+      "emoji": "🌱",
+      "plantVillageKeys": [],
+      "ranges": {
+        "n": { "min": 20, "max": 50, "unit": "kg/ha", "weight": 0.12 },
+        "p": { "min": 25, "max": 55, "unit": "kg/ha", "weight": 0.16 },
+        "k": { "min": 25, "max": 60, "unit": "kg/ha", "weight": 0.12 },
+        "ph": { "min": 6.2, "max": 7.8, "unit": "pH", "weight": 0.20 },
+        "rainfall": { "min": 400, "max": 750, "unit": "mm", "weight": 0.16 },
+        "temperature": { "min": 18, "max": 29, "unit": "°C", "weight": 0.14 },
+        "humidity": { "min": 40, "max": 65, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "paddy",
+      "name": { "en": "Paddy (Rice)", "kn": "ಭತ್ತ" },
+      "season": { "en": "Kharif", "kn": "ಮುಂಗಾರು" },
+      "emoji": "🌾",
+      "plantVillageKeys": [],
+      "ranges": {
+        "n": { "min": 55, "max": 115, "unit": "kg/ha", "weight": 0.16 },
+        "p": { "min": 25, "max": 55, "unit": "kg/ha", "weight": 0.12 },
+        "k": { "min": 35, "max": 75, "unit": "kg/ha", "weight": 0.12 },
+        "ph": { "min": 5.0, "max": 6.8, "unit": "pH", "weight": 0.20 },
+        "rainfall": { "min": 1000, "max": 1800, "unit": "mm", "weight": 0.20 },
+        "temperature": { "min": 22, "max": 33, "unit": "°C", "weight": 0.10 },
+        "humidity": { "min": 65, "max": 90, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "potato",
+      "name": { "en": "Potato", "kn": "ಆಲೂಗಡ್ಡೆ" },
+      "season": { "en": "Kharif & Rabi", "kn": "ಮುಂಗಾರು ಮತ್ತು ಹಿಂಗಾರು" },
+      "emoji": "🥔",
+      "plantVillageKeys": [
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy"
+      ],
+      "ranges": {
+        "n": { "min": 55, "max": 105, "unit": "kg/ha", "weight": 0.16 },
+        "p": { "min": 35, "max": 75, "unit": "kg/ha", "weight": 0.14 },
+        "k": { "min": 50, "max": 105, "unit": "kg/ha", "weight": 0.16 },
+        "ph": { "min": 5.2, "max": 6.6, "unit": "pH", "weight": 0.18 },
+        "rainfall": { "min": 550, "max": 950, "unit": "mm", "weight": 0.12 },
+        "temperature": { "min": 16, "max": 26, "unit": "°C", "weight": 0.14 },
+        "humidity": { "min": 55, "max": 80, "unit": "%", "weight": 0.10 }
+      }
+    },
+    {
+      "id": "tomato",
+      "name": { "en": "Tomato", "kn": "ಟೊಮ್ಯಾಟೊ" },
+      "season": { "en": "All Seasons", "kn": "ಎಲ್ಲಾ ಋತುಗಳು" },
+      "emoji": "🍅",
+      "plantVillageKeys": [
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Spider_mites Two-spotted_spider_mite",
+        "Tomato___Target_Spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+      ],
+      "ranges": {
+        "n": { "min": 55, "max": 105, "unit": "kg/ha", "weight": 0.16 },
+        "p": { "min": 35, "max": 70, "unit": "kg/ha", "weight": 0.14 },
+        "k": { "min": 45, "max": 90, "unit": "kg/ha", "weight": 0.16 },
+        "ph": { "min": 5.8, "max": 7.0, "unit": "pH", "weight": 0.18 },
+        "rainfall": { "min": 550, "max": 900, "unit": "mm", "weight": 0.12 },
+        "temperature": { "min": 20, "max": 29, "unit": "°C", "weight": 0.14 },
+        "humidity": { "min": 50, "max": 75, "unit": "%", "weight": 0.10 }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2522 @@
+{
+  "sugarcane": {
+    "cropId": "sugarcane",
+    "durationDays": 360,
+    "diseaseChecklist": {
+      "en": [
+        "Treat setts against red rot and sett rot before planting",
+        "Inspect monthly for early shoot borer and white grub",
+        "Detrash dry lower leaves at 5th and 7th month for airflow"
+      ],
+      "kn": [
+        "ನೆಡುವ ಮುನ್ನ ಕೆಂಪು ಕೊಳೆ ತಡೆಗೆ ಕಬ್ಬಿನ ತುಂಡುಗಳನ್ನು ಉಪಚರಿಸಿ",
+        "ಪ್ರತಿ ತಿಂಗಳು ಕಾಂಡ ಕೊರಕ ಮತ್ತು ಗೊಬ್ಬರ ಹುಳು ತಪಾಸಣೆ ಮಾಡಿ",
+        "5 ಮತ್ತು 7ನೇ ತಿಂಗಳಲ್ಲಿ ಒಣ ಎಲೆಗಳನ್ನು ತೆಗೆದು ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "Co 86032 / CoM 0265 (2-budded treated setts)",
+          "kn": "Co 86032 / CoM 0265 (2-ಕಣ್ಣಿನ ಉಪಚರಿಸಿದ ಕಬ್ಬು)"
+        },
+        "durationDays": 360,
+        "inputLevel": {
+          "en": "High (Drip + Fertigation)",
+          "kn": "ಹೆಚ್ಚಿನ (ಹನಿ ನೀರಾವರಿ + ರಸಗೊಬ್ಬರ)"
+        },
+        "expectedYield": {
+          "en": "120–145 t/ha cane yield",
+          "kn": "120–145 ಟನ್/ಹೆಕ್ಟೇರ್ ಇಳುವರಿ"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Land Prep & Planting",
+              "kn": "ಗೆಡ್ಡೆ ತಯಾರಿ ಮತ್ತು ನಾಟಿ"
+            },
+            "window": "Day 0–15",
+            "tasks": {
+              "en": "Deep plow, 120 cm paired-row ridges; treat setts with Trichoderma/Carbendazim.",
+              "kn": "ಆಳ ಉಳುಮೆ, 120 ಸೆಂ.ಮೀ ಜೋಡಿ ಸಾಲು; ಟ್ರೈಕೋಡರ್ಮಾ/ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ ಬೀಜೋಪಚಾರ."
+            },
+            "nutritionWater": {
+              "en": "25 t FYM + basal P & K + 15% N",
+              "kn": "25 ಟನ್ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ರಂಜಕ, ಪೊಟ್ಯಾಷ್ + 15% ಸಾರಜನಕ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Germination & Tillering",
+              "kn": "ಮೊಳಕೆ ಮತ್ತು ಕವಲು ಒಡೆಯುವಿಕೆ"
+            },
+            "window": "Day 16–90",
+            "tasks": {
+              "en": "Gap-fill at Day 30; keep soil moist via drip; weed-free inter-row.",
+              "kn": "30ನೇ ದಿನ ಖಾಲಿ ಜಾಗ ತುಂಬಿ; ಹನಿ ನೀರಾವರಿ ಮತ್ತು ಕಳೆ ನಿಯಂತ್ರಣ."
+            },
+            "nutritionWater": {
+              "en": "Fertigation N+K splits every 15 days",
+              "kn": "ಪ್ರತಿ 15 ದಿನಕ್ಕೆ ಹನಿ ಮೂಲಕ N+K"
+            }
+          },
+          {
+            "stage": {
+              "en": "Grand Growth & Earthing Up",
+              "kn": "ತೀವ್ರ ಬೆಳವಣಿಗೆ ಮತ್ತು ಮಣ್ಣು ಏರಿಸುವುದು"
+            },
+            "window": "Day 91–240",
+            "tasks": {
+              "en": "Heavy earthing up at Day 110; detrash dry leaves and prop rows.",
+              "kn": "110ನೇ ದಿನ ಮಣ್ಣು ಏರಿಸಿ; ಒಣ ಎಲೆ ತೆಗೆದು ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕೊಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Peak N+K fertigation + micronutrients (Fe/Zn)",
+              "kn": "ಗರಿಷ್ಠ N+K + ಕಬ್ಬಿಣ/ಜಿಂಕ್ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Maturation & Harvest",
+              "kn": "ಬಲಿಯುವಿಕೆ ಮತ್ತು ಕಟಾವು"
+            },
+            "window": "Day 241–360",
+            "tasks": {
+              "en": "Stop N after Day 210; withdraw irrigation 15 days before harvest for high Brix.",
+              "kn": "210ನೇ ದಿನದ ನಂತರ ಸಾರಜನಕ ನಿಲ್ಲಿಸಿ; ಕೊಯ್ಲಿಗೆ 15 ದಿನ ಮುನ್ನ ನೀರು ನಿಲ್ಲಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Moisture control only (no N)",
+              "kn": "ನೀರು ನಿಯಂತ್ರಣ ಮಾತ್ರ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "Co 86032 / SNK 09293 (Single-bud nursery seedlings)",
+          "kn": "Co 86032 / SNK 09293 (ಒಂದು ಕಣ್ಣಿನ ನರ್ಸರಿ ಸಸಿ)"
+        },
+        "durationDays": 360,
+        "inputLevel": {
+          "en": "Moderate (Bio-inputs & Compost)",
+          "kn": "ಮಧ್ಯಮ (ಸಾವಯವ ಮತ್ತು ಜೈವಿಕ)"
+        },
+        "expectedYield": {
+          "en": "95–115 t/ha high-Brix organic cane",
+          "kn": "95–115 ಟನ್/ಹೆಕ್ಟೇರ್ ಸಾವಯವ ಇಳುವರಿ"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Compost & Green Manure",
+              "kn": "ಗೊಬ್ಬರ ಮತ್ತು ಹಸಿರೆಲೆ"
+            },
+            "window": "Day 0–20",
+            "tasks": {
+              "en": "Incorporate sunnhemp green manure + 20 t FYM; dip setts in Azospirillum + PSB.",
+              "kn": "ಸೆಣಬು ಹಸಿರೆಲೆ + 20 ಟನ್ FYM; ಅಜೋಸ್ಪೈರಿಲಮ್ + PSB ದ್ರಾವಣದಲ್ಲಿ ಸಸಿ ಅದ್ದಿ."
+            },
+            "nutritionWater": {
+              "en": "FYM + Pressmud + Bio-fertilizers",
+              "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ಪ್ರೆಸ್‌ಮಡ್ + ಜೈವಿಕ ಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Trash Mulch & Intercrop",
+              "kn": "ಕಬ್ಬಿನ ರವದಿ ಹೊದಿಕೆ"
+            },
+            "window": "Day 21–100",
+            "tasks": {
+              "en": "Intercrop short soybean/chickpea; spread sugarcane trash mulch for moisture.",
+              "kn": "ಸೋಯಾಬೀನ್/ಕಡಲೆ ಅಂತರಬೆಳೆ; ರವದಿ ಮಲ್ಚಿಂಗ್ ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha drench every 21 days",
+              "kn": "ಪ್ರತಿ 21 ದಿನಕ್ಕೆ ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Biocontrol & Earthing",
+              "kn": "ಜೈವಿಕ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 101–240",
+            "tasks": {
+              "en": "Release Trichogramma cards for borers; apply enriched vermicompost at earthing up.",
+              "kn": "ಕಾಂಡ ಕೊರಕಕ್ಕೆ ಟ್ರೈಕೋಗ್ರಾಮಾ ಕಾರ್ಡ್; ಮಣ್ಣು ಏರಿಸುವಾಗ ಎರೆಹುಳು ಗೊಬ್ಬರ."
+            },
+            "nutritionWater": {
+              "en": "Vermicompost 5 t/ha + Neem cake 500 kg/ha",
+              "kn": "ಎರೆಹುಳು ಗೊಬ್ಬರ + ಬೇವಿನ ಹಿಂಡಿ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Natural Ripening & Harvest",
+              "kn": "ಪಕ್ವತೆ ಮತ್ತು ಕಟಾವು"
+            },
+            "window": "Day 241–360",
+            "tasks": {
+              "en": "Detrash dry leaves cleanly; harvest at 12 months for jaggery/mill recovery.",
+              "kn": "ಒಣ ಎಲೆ ತೆಗೆದು 12 ತಿಂಗಳಲ್ಲಿ ಕಟಾವು ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha stop at Day 270",
+              "kn": "270ನೇ ದಿನದ ನಂತರ ಜೀವಾಮೃತ ನಿಲ್ಲಿಸಿ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "CoC 671 / Co 94012 (Drought-hardy setts)",
+          "kn": "CoC 671 / Co 94012 (ಬರ ಸಹಿಷ್ಣು ತಳಿ)"
+        },
+        "durationDays": 360,
+        "inputLevel": {
+          "en": "Low (Trash-mulched furrow)",
+          "kn": "ಕಡಿಮೆ (ರವದಿ ಹೊದಿಕೆ ಪದ್ಧತಿ)"
+        },
+        "expectedYield": {
+          "en": "80–95 t/ha with 35% less water",
+          "kn": "80–95 ಟನ್/ಹೆಕ್ಟೇರ್ (35% ಕಡಿಮೆ ನೀರು)"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Wide-Row Planting",
+              "kn": "ಅಗಲ ಸಾಲು ನಾಟಿ"
+            },
+            "window": "Day 0–20",
+            "tasks": {
+              "en": "150 cm wide rows to save seed & water; treat setts with lime water.",
+              "kn": "150 ಸೆಂ.ಮೀ ಅಗಲ ಸಾಲು; ಬೀಜ ಮತ್ತು ನೀರು ಉಳಿತಾಯ."
+            },
+            "nutritionWater": {
+              "en": "10 t FYM + 50% basal NPK in furrows",
+              "kn": "10 ಟನ್ FYM + ಅರ್ಧ ರಸಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Alternate Furrow Irrigation",
+              "kn": "ಪರ್ಯಾಯ ಸಾಲು ನೀರಾವರಿ"
+            },
+            "window": "Day 21–110",
+            "tasks": {
+              "en": "Alternate furrow irrigation + thick dry trash mulching to cut evaporation.",
+              "kn": "ಒಂದು ಬಿಟ್ಟು ಒಂದು ಸಾಲಿಗೆ ನೀರು ಮತ್ತು ಒಣ ರವದಿ ಹೊದಿಕೆ."
+            },
+            "nutritionWater": {
+              "en": "Single urea+potash top-dress at Day 60",
+              "kn": "60ನೇ ದಿನ ಒಮ್ಮೆ ಯೂರಿಯಾ+ಪೊಟ್ಯಾಷ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Earthing & Propping",
+              "kn": "ಮಣ್ಣು ಏರಿಸುವುದು"
+            },
+            "window": "Day 111–240",
+            "tasks": {
+              "en": "Light earthing up before monsoon; tie clumps to avoid lodging.",
+              "kn": "ಮಳೆಗಾಲಕ್ಕೆ ಮುನ್ನ ಮಣ್ಣು ಏರಿಸಿ ಗಿಡ ಕಟ್ಟಿ."
+            },
+            "nutritionWater": {
+              "en": "Minimal top-dress before monsoon",
+              "kn": "ಮಳೆಗೆ ಮುನ್ನ ಕಡಿಮೆ ಮೇಲು ಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest & Ratoon Prep",
+              "kn": "ಕಟಾವು ಮತ್ತು ಕುಳೆ ನಿರ್ವಹಣೆ"
+            },
+            "window": "Day 241–360",
+            "tasks": {
+              "en": "Cut flush to ground to prepare uniform ratoon crop.",
+              "kn": "ನೆಲಮಟ್ಟಕ್ಕೆ ಕಟಾವು ಮಾಡಿ ಕುಳೆ ಬೆಳೆಗೆ ಸಿದ್ಧತೆ."
+            },
+            "nutritionWater": {
+              "en": "Zero chemical input",
+              "kn": "ಯಾವುದೇ ರಾಸಾಯನಿಕವಿಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "maize": {
+    "cropId": "maize",
+    "durationDays": 110,
+    "diseaseChecklist": {
+      "en": [
+        "Scout whorl leaves weekly for Fall Armyworm & Leaf Blight",
+        "Never allow waterlogging at knee-high stage",
+        "Rotate maize with soybean or chickpea next season"
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಸೈನಿಕ ಹುಳು ಮತ್ತು ಎಲೆ ಕಮರು ರೋಗ ಪರಿಶೀಲಿಸಿ",
+        "ಮೊಣಕಾಲು ಎತ್ತರದ ಹಂತದಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಮುಂದಿನ ಹಂಗಾಮಿನಲ್ಲಿ ಸೋಯಾಬೀನ್ ಅಥವಾ ಕಡಲೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "NK 6240 / Arjun / P3501 Single-Cross Hybrid",
+          "kn": "NK 6240 / ಅರ್ಜುನ್ / P3501 ಹೈಬ್ರಿಡ್"
+        },
+        "durationDays": 110,
+        "inputLevel": {
+          "en": "High (Precision NPK splits)",
+          "kn": "ಹೆಚ್ಚಿನ (ಹಂತ ಹಂತದ NPK)"
+        },
+        "expectedYield": {
+          "en": "65–80 q/ha grain yield",
+          "kn": "65–80 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್ ಇಳುವರಿ"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Sowing & Basal Nutrition",
+              "kn": "ಬಿತ್ತನೆ ಮತ್ತು ಮೂಲ ಗೊಬ್ಬರ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "60×20 cm ridge sowing; treat seed with Thiamethoxam + Trichoderma.",
+              "kn": "60×20 ಸೆಂ.ಮೀ ಸಾಲು ಬಿತ್ತನೆ; ಬೀಜೋಪಚಾರ ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "100% P, K + 33% N + Zinc Sulphate 10 kg/ha",
+              "kn": "ಪೂರ್ಣ P, K + 33% N + ಜಿಂಕ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Knee-High & Whorl Care",
+              "kn": "ಮೊಣಕಾಲು ಎತ್ತರದ ಹಂತ"
+            },
+            "window": "Day 11–40",
+            "tasks": {
+              "en": "Earthing up at Day 25; scout for Fall Armyworm in leaf whorl.",
+              "kn": "25ನೇ ದಿನ ಮಣ್ಣು ಏರಿಸಿ; ಸೈನಿಕ ಹುಳು ತಪಾಸಣೆ."
+            },
+            "nutritionWater": {
+              "en": "33% N top-dressing at Day 28",
+              "kn": "28ನೇ ದಿನ 33% ಸಾರಜನಕ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Tasseling & Silking",
+              "kn": "ಹೂವು ಮತ್ತು ತೆನೆ ಹಂತ"
+            },
+            "window": "Day 41–75",
+            "tasks": {
+              "en": "Critical irrigation stage—no moisture stress during pollination.",
+              "kn": "ಪರಾಗಸ್ಪರ್ಶ ಸಮಯದಲ್ಲಿ ತೇವಾಂಶ ಕೊರತೆಯಾಗದಿರಲಿ."
+            },
+            "nutritionWater": {
+              "en": "Final 34% N + foliar 19:19:19 if needed",
+              "kn": "ಕೊನೆಯ 34% N ನೀಡಿಕೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Grain Filling & Harvest",
+              "kn": "ಕಾಳು ತುಂಬುವಿಕೆ ಮತ್ತು ಕಟಾವು"
+            },
+            "window": "Day 76–110",
+            "tasks": {
+              "en": "Harvest when husk turns dry yellow and black layer forms on kernel.",
+              "kn": "ಸಿಪ್ಪೆ ಒಣಗಿದಾಗ ಕಟಾವು ಮಾಡಿ ಒಣಗಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Stop irrigation at Day 95",
+              "kn": "95ನೇ ದಿನ ನೀರು ನಿಲ್ಲಿಸಿ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "NAC 6004 / Composite Vijay",
+          "kn": "NAC 6004 / ಕಾಂಪೋಸಿಟ್ ವಿಜಯ್"
+        },
+        "durationDays": 110,
+        "inputLevel": {
+          "en": "Moderate (Bio-enriched)",
+          "kn": "ಮಧ್ಯಮ (ಸಾವಯವ ಪೋಷಣೆ)"
+        },
+        "expectedYield": {
+          "en": "45–55 q/ha organic grain",
+          "kn": "45–55 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Seed Bio-Priming",
+              "kn": "ಜೈವಿಕ ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Coat seeds with Azotobacter + PSB; apply 10 t FYM/ha.",
+              "kn": "ಅಜೋಟೋಬ್ಯಾಕ್ಟರ್ + PSB ಬೀಜೋಪಚಾರ; 10 ಟನ್ FYM."
+            },
+            "nutritionWater": {
+              "en": "FYM + Neem cake + Bio-fertilizers",
+              "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ಬೇವಿನ ಹಿಂಡಿ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Inter-Cultivation & Neem",
+              "kn": "ಎಡೆಕುಂಟೆ ಮತ್ತು ಬೇವಿನ ಸಿಂಪಡಣೆ"
+            },
+            "window": "Day 11–40",
+            "tasks": {
+              "en": "Mechanical weeding at Day 20; apply neem cake/sand in whorls for worms.",
+              "kn": "20ನೇ ದಿನ ಕಳೆ ತೆಗೆದು; ಸುಳಿಗೆ ಬೇವಿನ ಪುಡಿ ಹಾಕಿ."
+            },
+            "nutritionWater": {
+              "en": "Vermicompost 2.5 t/ha + Panchagavya",
+              "kn": "ಎರೆಹುಳು ಗೊಬ್ಬರ + ಪಂಚಗವ್ಯ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Tasseling Biocontrol",
+              "kn": "ಹೂವು ಹಂತದ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 41–75",
+            "tasks": {
+              "en": "Spray Pseudomonas/Trichoderma if leaf spots appear.",
+              "kn": "ಎಲೆ ಚುಕ್ಕೆ ಕಂಡರೆ ಸ್ಯೂಡೋಮೊನಾಸ್ ಸಿಂಪಡಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha foliar & soil drench",
+              "kn": "ಜೀವಾಮೃತ ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Sun Drying & Storage",
+              "kn": "ಒಣಗಿಸುವಿಕೆ ಮತ್ತು ಸಂಗ್ರಹ"
+            },
+            "window": "Day 76–110",
+            "tasks": {
+              "en": "Harvest dry cobs; dry to 12% moisture and store with dried neem leaves.",
+              "kn": "ತೆನೆ ಒಣಗಿಸಿ ಬೇವಿನ ಎಲೆಗಳೊಂದಿಗೆ ಸಂಗ್ರಹಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "No external inputs",
+              "kn": "ಹೊರಗಿನ ಗೊಬ್ಬರ ಬೇಡ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "Mahyco MRM 3777 / Drought-Tolerant Composite",
+          "kn": "ಬರ ಸಹಿಷ್ಣು ಮೆಕ್ಕೆಜೋಳ ತಳಿ"
+        },
+        "durationDays": 110,
+        "inputLevel": {
+          "en": "Low (Rainfed / Protective)",
+          "kn": "ಕಡಿಮೆ (ಮಳೆಯಾಶ್ರಿತ)"
+        },
+        "expectedYield": {
+          "en": "38–48 q/ha reliable yield",
+          "kn": "38–48 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Monsoon-Onset Sowing",
+              "kn": "ಮುಂಗಾರು ಆರಂಭದ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–12",
+            "tasks": {
+              "en": "Sow across slope with ridges/furrows to harvest rainwater.",
+              "kn": "ಮಳೆನೀರು ಹಿಡಿಯಲು ಇಳಿಜಾರಿಗೆ ಅಡ್ಡಲಾಗಿ ಬಿತ್ತನೆ."
+            },
+            "nutritionWater": {
+              "en": "5 t FYM + 50% NPK basal",
+              "kn": "5 ಟನ್ FYM + ಅರ್ಧ ರಸಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Mulching & Single Top-Dress",
+              "kn": "ಮಲ್ಚಿಂಗ್ ಮತ್ತು ಮೇಲು ಗೊಬ್ಬರ"
+            },
+            "window": "Day 13–45",
+            "tasks": {
+              "en": "Intercrop 1 row greengram/cowpea between maize for soil cover.",
+              "kn": "ಹೆಸರು/ಅಲಸಂದೆ ಅಂತರಬೆಳೆ ಮತ್ತು ಕಳೆ ನಿಯಂತ್ರಣ."
+            },
+            "nutritionWater": {
+              "en": "25 kg Urea/acre at Day 30 rain",
+              "kn": "30ನೇ ದಿನ ಮಳೆ ಬಿದ್ದಾಗ ಯೂರಿಯಾ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Protective Irrigation",
+              "kn": "ರಕ್ಷಣಾತ್ಮಕ ನೀರಾವರಿ"
+            },
+            "window": "Day 46–80",
+            "tasks": {
+              "en": "Give 1 life-saving irrigation at silking if dry spell >15 days.",
+              "kn": "15 ದಿನ ಮಳೆ ಇಲ್ಲದಿದ್ದರೆ ತೆನೆ ಹಂತದಲ್ಲಿ ಒಮ್ಮೆ ನೀರು."
+            },
+            "nutritionWater": {
+              "en": "Zero extra fertilizer",
+              "kn": "ಹೆಚ್ಚುವರಿ ಗೊಬ್ಬರ ಬೇಡ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 81–110",
+            "tasks": {
+              "en": "Harvest cobs; keep stover for dry fodder.",
+              "kn": "ತೆನೆ ಕಟಾವು ಮಾಡಿ ದಂಟು ಮೇವಿಗೆ ಬಳಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "jowar": {
+    "cropId": "jowar",
+    "durationDays": 115,
+    "diseaseChecklist": {
+      "en": [
+        "Sow timely to escape shoot fly infestation",
+        "Watch for grain mold if late rains hit maturity",
+        "Keep bird-scaring lines during milky grain stage"
+      ],
+      "kn": [
+        "ಕಾಂಡ ನೊಣ ತಪ್ಪಿಸಲು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಬಿತ್ತನೆ ಮಾಡಿ",
+        "ಕೊಯ್ಲಿನ ವೇಳೆ ಮಳೆ ಬಂದರೆ ಕಾಳು ಬೂಷ್ಟು ಪರೀಕ್ಷಿಸಿ",
+        "ಹಾಲುಗಟ್ಟುವ ಹಂತದಲ್ಲಿ ಪಕ್ಷಿಗಳಿಂದ ರಕ್ಷಿಸಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "M 35-1 (Maldandi) / CSV 29R / CSH 16",
+          "kn": "M 35-1 (ಮಾಲ್ದಂಡಿ) / CSV 29R / CSH 16"
+        },
+        "durationDays": 115,
+        "inputLevel": {
+          "en": "High (Irrigated / Optimal NPK)",
+          "kn": "ಹೆಚ್ಚಿನ (ಸಮಗ್ರ ಪೋಷಣೆ)"
+        },
+        "expectedYield": {
+          "en": "32–42 q/ha grain + rich fodder",
+          "kn": "32–42 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Seedbed & Sowing",
+              "kn": "ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "45×15 cm spacing; seed treatment with Imidacloprid against shoot fly.",
+              "kn": "45×15 ಸೆಂ.ಮೀ ಅಂತರ; ಕಾಂಡ ನೊಣ ತಡೆ ಬೀಜೋಪಚಾರ."
+            },
+            "nutritionWater": {
+              "en": "50% N + 100% P & K basal",
+              "kn": "50% N + ಪೂರ್ಣ P, K"
+            }
+          },
+          {
+            "stage": {
+              "en": "Vegetative & Thinning",
+              "kn": "ಸಸಿ ತೆಳುಗೊಳಿಸುವಿಕೆ"
+            },
+            "window": "Day 11–40",
+            "tasks": {
+              "en": "Thin to 1 plant/15 cm at Day 15; inter-cultivate twice.",
+              "kn": "15ನೇ ದಿನ ಹೆಚ್ಚುವರಿ ಸಸಿ ತೆಗೆದು ಎಡೆಕುಂಟೆ ಹೊಡೆಯಿರಿ."
+            },
+            "nutritionWater": {
+              "en": "Remaining 50% N at Day 30",
+              "kn": "30ನೇ ದಿನ ಉಳಿದ 50% N"
+            }
+          },
+          {
+            "stage": {
+              "en": "Booting & Flowering",
+              "kn": "ತೆನೆ ಕಟ್ಟುವ ಹಂತ"
+            },
+            "window": "Day 41–75",
+            "tasks": {
+              "en": "1–2 supplemental irrigations at boot and grain-fill stages.",
+              "kn": "ತೆನೆ ಬರುವಾಗ ಮತ್ತು ಕಾಳು ತುಂಬುವಾಗ ನೀರಾವರಿ."
+            },
+            "nutritionWater": {
+              "en": "Foliar 19:19:19 if dry",
+              "kn": "ಅಗತ್ಯವಿದ್ದರೆ ಎಲೆ ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest & Threshing",
+              "kn": "ಕಟಾವು ಮತ್ತು ಒಕ್ಕಣೆ"
+            },
+            "window": "Day 76–115",
+            "tasks": {
+              "en": "Harvest when grains turn hard and stalks still semi-green.",
+              "kn": "ಕಾಳು ಗಟ್ಟಿಯಾದಾಗ ಕಟಾವು ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "M 35-1 (Traditional Maldandi)",
+          "kn": "M 35-1 (ಸಾಂಪ್ರದಾಯಿಕ ಮಾಲ್ದಂಡಿ)"
+        },
+        "durationDays": 115,
+        "inputLevel": {
+          "en": "Moderate (FYM + Bio-inoculants)",
+          "kn": "ಮಧ್ಯಮ (ಸಾವಯವ)"
+        },
+        "expectedYield": {
+          "en": "24–30 q/ha premium roti-quality grain",
+          "kn": "24–30 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Bio-Seed Coating",
+              "kn": "ಜೈವಿಕ ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Treat with Azospirillum + PSB; apply 6 t FYM/ha.",
+              "kn": "ಅಜೋಸ್ಪೈರಿಲಮ್ + PSB ಲೇಪನ; 6 ಟನ್ FYM."
+            },
+            "nutritionWater": {
+              "en": "FYM + Rock phosphate",
+              "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ರಾಕ್ ಫಾಸ್ಫೇಟ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Dust Mulch Inter-Culture",
+              "kn": "ಮಣ್ಣಿನ ಹೊದಿಕೆ"
+            },
+            "window": "Day 11–45",
+            "tasks": {
+              "en": "Run blade harrow 3 times to create moisture-saving soil mulch.",
+              "kn": "ತೇವಾಂಶ ಉಳಿಸಲು 3 ಬಾರಿ ಎಡೆಕುಂಟೆ ಹೊಡೆಯಿರಿ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha spray at Day 30",
+              "kn": "30ನೇ ದಿನ ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Neem Earhead Care",
+              "kn": "ತೆನೆ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 46–85",
+            "tasks": {
+              "en": "Spray 5% NSKE at 50% flowering if earhead bug appears.",
+              "kn": "ತೆನೆ ಕೀಟ ಕಂಡರೆ 5% NSKE ಸಿಂಪಡಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Vermicompost wash",
+              "kn": "ಎರೆಜಲ ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 86–115",
+            "tasks": {
+              "en": "Cut earheads cleanly; dry in shade/sun before storage.",
+              "kn": "ತೆನೆ ಕತ್ತರಿಸಿ ಒಣಗಿಸಿ ಸಂಗ್ರಹಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "M 35-1 / Muguti (Drought-resilient)",
+          "kn": "M 35-1 / ಮುಗುತಿ (ಬರ ಸಹಿಷ್ಣು)"
+        },
+        "durationDays": 115,
+        "inputLevel": {
+          "en": "Low (Zero/Minimal chemical)",
+          "kn": "ಕಡಿಮೆ (ಮಳೆಯಾಶ್ರಿತ)"
+        },
+        "expectedYield": {
+          "en": "18–25 q/ha under residual moisture",
+          "kn": "18–25 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Compartmental Bunding",
+              "kn": "ಚೌಕು ಮಡಿ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Form compartmental bunds in Black soil to conserve Rabi moisture.",
+              "kn": "ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ತೇವಾಂಶ ಉಳಿಸಲು ಚೌಕು ಮಡಿ ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "4 t compost + minimal basal DAP",
+              "kn": "4 ಟನ್ ಕಾಂಪೋಸ್ಟ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Inter-Cultivation",
+              "kn": "ಎಡೆಕುಂಟೆ"
+            },
+            "window": "Day 11–45",
+            "tasks": {
+              "en": "Two inter-cultivations to close soil cracks.",
+              "kn": "ಮಣ್ಣಿನ ಬಿರುಕು ಮುಚ್ಚಲು ಎಡೆಕುಂಟೆ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಹೆಚ್ಚುವರಿ ಗೊಬ್ಬರವಿಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Moisture Conservation",
+              "kn": "ತೇವಾಂಶ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 46–85",
+            "tasks": {
+              "en": "Keep field weed-free; zero irrigation if residual moisture holds.",
+              "kn": "ಕಳೆ ರಹಿತವಾಗಿ ಇಡಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 86–115",
+            "tasks": {
+              "en": "Harvest grain & prized kadbi fodder.",
+              "kn": "ಕಾಳು ಮತ್ತು ಉತ್ತಮ ಕಡ್ಡಿ ಮೇವು ಪಡೆಯಿರಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "cotton": {
+    "cropId": "cotton",
+    "durationDays": 165,
+    "diseaseChecklist": {
+      "en": [
+        "Install pheromone traps (5/acre) for Pink Bollworm from Day 45",
+        "Monitor leaf undersides for aphids, jassids, and whiteflies",
+        "Clear crop stalks promptly after final picking—do not extend crop"
+      ],
+      "kn": [
+        "45ನೇ ದಿನದಿಂದ ಗುಲಾಬಿ ಕಾಯಿ ಕೊರಕಕ್ಕೆ ಎಕರೆಗೆ 5 ಫೆರೋಮೋನ್ ಬಲೆ ಇಡಿ",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಹೇನು, ಜಿಗಿಹುಳು ಮತ್ತು ಬಿಳಿನೊಣ ಪರೀಕ್ಷಿಸಿ",
+        "ಕೊನೆಯ ಬಿಡಿಸುವಿಕೆಯ ನಂತರ ತಕ್ಷಣ ದಂಟು ತೆಗೆದುಹಾಕಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "Approved Hybrid Cotton (with refugia border)",
+          "kn": "ಅನುಮೋದಿತ ಹೈಬ್ರಿಡ್ ಹತ್ತಿ (ಗಡಿ ಸಾಲು ಸಹಿತ)"
+        },
+        "durationDays": 165,
+        "inputLevel": {
+          "en": "High (Balanced NPK + Mg/B)",
+          "kn": "ಹೆಚ್ಚಿನ (ಸಮಗ್ರ ಪೋಷಣೆ)"
+        },
+        "expectedYield": {
+          "en": "25–32 q/ha seed cotton",
+          "kn": "25–32 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Sowing & Refugia",
+              "kn": "ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–15",
+            "tasks": {
+              "en": "90×60 cm spacing; plant mandatory non-Bt refugia border.",
+              "kn": "90×60 ಸೆಂ.ಮೀ ಅಂತರ; ಸುತ್ತಲೂ ಆಶ್ರಯ ಬೆಳೆ ನೆಡಿ."
+            },
+            "nutritionWater": {
+              "en": "50% N + 100% P + 50% K basal",
+              "kn": "50% N + ಪೂರ್ಣ P + 50% K"
+            }
+          },
+          {
+            "stage": {
+              "en": "Squaring & Sucking Pest Watch",
+              "kn": "ಮೊಗ್ಗು ಹಂತ"
+            },
+            "window": "Day 16–60",
+            "tasks": {
+              "en": "Yellow sticky traps; inter-cultivate and earth up at Day 40.",
+              "kn": "ಹಳದಿ ಅಂಟು ಬಲೆ ಇಡಿ; 40ನೇ ದಿನ ಮಣ್ಣು ಏರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "25% N + 25% K at Day 35",
+              "kn": "35ನೇ ದಿನ 25% N + 25% K"
+            }
+          },
+          {
+            "stage": {
+              "en": "Flowering & Boll Formation",
+              "kn": "ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವಿಕೆ"
+            },
+            "window": "Day 61–115",
+            "tasks": {
+              "en": "Foliar 2% MgSO4 + 0.2% Boron to prevent leaf reddening & boll drop.",
+              "kn": "ಎಲೆ ಕೆಂಪಾಗುವುದನ್ನು ತಡೆಯಲು MgSO4 + ಬೋರಾನ್ ಸಿಂಪಡಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Final 25% N + 25% K + foliar 13:0:45",
+              "kn": "ಕೊನೆಯ 25% N + 25% K + 13:0:45"
+            }
+          },
+          {
+            "stage": {
+              "en": "Boll Bursting & Picking",
+              "kn": "ಕಾಯಿ ಒಡೆಯುವುದು ಮತ್ತು ಬಿಡಿಸುವಿಕೆ"
+            },
+            "window": "Day 116–165",
+            "tasks": {
+              "en": "Pick clean dry lint in morning hours; avoid mixing trash.",
+              "kn": "ಬೆಳಗ್ಗೆ ಶುಷ್ಕ ಹತ್ತಿ ಬಿಡಿಸಿ; ಕಸ ಮಿಶ್ರಣ ಮಾಡಬೇಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Stop water at first boll burst",
+              "kn": "ಕಾಯಿ ಒಡೆಯುವಾಗ ನೀರು ನಿಲ್ಲಿಸಿ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "Desi / Suraj Organic Cotton Variety",
+          "kn": "ದೇಸಿ / ಸೂರಜ್ ಸಾವಯವ ಹತ್ತಿ ತಳಿ"
+        },
+        "durationDays": 165,
+        "inputLevel": {
+          "en": "Moderate (Trap crops + Neem)",
+          "kn": "ಮಧ್ಯಮ (ಬಲೆ ಬೆಳೆ + ಬೇವು)"
+        },
+        "expectedYield": {
+          "en": "16–22 q/ha organic lint",
+          "kn": "16–22 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Bio-Enriched Sowing",
+              "kn": "ಸಾವಯವ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–15",
+            "tasks": {
+              "en": "Border with castor/marigold + intercrop greengram.",
+              "kn": "ಗಡಿಯಲ್ಲಿ ಹರಳು/ಚೆಂಡು ಹೂವು + ಹೆಸರು ಅಂತರಬೆಳೆ."
+            },
+            "nutritionWater": {
+              "en": "10 t FYM + Azospirillum + PSB",
+              "kn": "10 ಟನ್ FYM + ಜೈವಿಕ ಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Trap & Sticky Control",
+              "kn": "ಕೀಟ ನಿಯಂತ್ರಣ"
+            },
+            "window": "Day 16–65",
+            "tasks": {
+              "en": "NSKE 5% spray + sticky traps + bird perches (10/acre).",
+              "kn": "5% NSKE ಸಿಂಪಡಣೆ + ಎಕರೆಗೆ 10 ಪಕ್ಷಿ ಸ್ಟ್ಯಾಂಡ್."
+            },
+            "nutritionWater": {
+              "en": "Vermicompost 2 t/ha + Panchagavya",
+              "kn": "ಎರೆಹುಳು ಗೊಬ್ಬರ + ಪಂಚಗವ್ಯ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Bollworm Biocontrol",
+              "kn": "ಕಾಯಿ ಕೊರಕ ಜೈವಿಕ ನಿಯಂತ್ರಣ"
+            },
+            "window": "Day 66–115",
+            "tasks": {
+              "en": "Beauveria bassiana / HaNPV + pheromone mass trapping.",
+              "kn": "ಬ್ಯುವೇರಿಯಾ ಬ್ಯಾಸಿಯಾನಾ + ಫೆರೋಮೋನ್ ಬಲೆ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha drench + wood ash",
+              "kn": "ಜೀವಾಮೃತ + ಬೂದಿ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Clean Picking",
+              "kn": "ಶುಚಿ ಬಿಡಿಸುವಿಕೆ"
+            },
+            "window": "Day 116–165",
+            "tasks": {
+              "en": "Store in clean cotton cloth bags; uproot stalks on time.",
+              "kn": "ಹತ್ತಿ ಬಟ್ಟೆ ಚೀಲದಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "Jayadhar / AKH-081 (Rainfed Desi)",
+          "kn": "ಜಯಧರ್ / AKH-081 (ಮಳೆಯಾಶ್ರಿತ ದೇಸಿ)"
+        },
+        "durationDays": 165,
+        "inputLevel": {
+          "en": "Low (Rainfed Black soil)",
+          "kn": "ಕಡಿಮೆ (ಮಳೆಯಾಶ್ರಿತ)"
+        },
+        "expectedYield": {
+          "en": "12–16 q/ha stable low-risk yield",
+          "kn": "12–16 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Rainfed Sowing",
+              "kn": "ಮಳೆಯಾಶ್ರಿತ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–15",
+            "tasks": {
+              "en": "High-density planting (60×30 cm) for short-duration desi variety.",
+              "kn": "60×30 ಸೆಂ.ಮೀ ಸಾಂದ್ರ ಬಿತ್ತನೆ."
+            },
+            "nutritionWater": {
+              "en": "4 t FYM + 50% recommended basal",
+              "kn": "4 ಟನ್ FYM + ಅರ್ಧ ಮೂಲ ಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Early Weeding",
+              "kn": "ಆರಂಭಿಕ ಕಳೆ ನಿರ್ವಹಣೆ"
+            },
+            "window": "Day 16–55",
+            "tasks": {
+              "en": "Two hand/bullock inter-cultivations to hold Black soil moisture.",
+              "kn": "ಎರಡು ಬಾರಿ ಎಡೆಕುಂಟೆ."
+            },
+            "nutritionWater": {
+              "en": "20 kg Urea/acre if good rain",
+              "kn": "ಮಳೆ ಇದ್ದರೆ ಕಡಿಮೆ ಯೂರಿಯಾ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Boll Retention",
+              "kn": "ಕಾಯಿ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 56–115",
+            "tasks": {
+              "en": "Neem oil spray only if pest crosses threshold; pheromone traps.",
+              "kn": "ಕೀಟ ಮಿತಿ ದಾಟಿದರೆ ಮಾತ್ರ ಬೇವಿನ ಎಣ್ಣೆ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Single-Phase Harvest",
+              "kn": "ಒಟ್ಟಾರೆ ಬಿಡಿಸುವಿಕೆ"
+            },
+            "window": "Day 116–165",
+            "tasks": {
+              "en": "2 clean pickings and timely stalk shredding.",
+              "kn": "2 ಹಂತದಲ್ಲಿ ಬಿಡಿಸಿ ದಂಟು ಕತ್ತರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "soybean": {
+    "cropId": "soybean",
+    "durationDays": 95,
+    "diseaseChecklist": {
+      "en": [
+        "Never skip Rhizobium + PSB seed inoculation",
+        "Watch for soybean rust and yellow mosaic whiteflies",
+        "Drain standing monsoon water within 24 hours"
+      ],
+      "kn": [
+        "ರೈಜೋಬಿಯಂ + PSB ಬೀಜೋಪಚಾರವನ್ನು ತಪ್ಪದೇ ಮಾಡಿ",
+        "ತುಕ್ಕು ರೋಗ ಮತ್ತು ಹಳದಿ ಮೊಸಾಯಿಕ್ ಬಿಳಿನೊಣ ಗಮನಿಸಿ",
+        "24 ಗಂಟೆಯೊಳಗೆ ನಿಂತ ಮಳೆನೀರು ಬಸಿದುಹೋಗುವಂತೆ ಮಾಡಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "JS 335 / DSb 21 (Rust-tolerant Belagavi variety)",
+          "kn": "JS 335 / DSb 21 (ತುಕ್ಕು ನಿರೋಧಕ ತಳಿ)"
+        },
+        "durationDays": 95,
+        "inputLevel": {
+          "en": "High (Broad-Bed Furrow + Sulfur)",
+          "kn": "ಹೆಚ್ಚಿನ (BBF + ಗಂಧಕ)"
+        },
+        "expectedYield": {
+          "en": "24–30 q/ha",
+          "kn": "24–30 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "BBF Sowing & Inoculation",
+              "kn": "ಏರು ಮಡಿ ಮತ್ತು ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Broad-Bed Furrow (BBF) 45×5 cm; treat seed with Rhizobium + PSB + Trichoderma.",
+              "kn": "BBF 45×5 ಸೆಂ.ಮೀ ಬಿತ್ತನೆ; ರೈಜೋಬಿಯಂ+PSB+ಟ್ರೈಕೋಡರ್ಮಾ ಉಪಚಾರ."
+            },
+            "nutritionWater": {
+              "en": "25:60:40 NPK + 20 kg Sulfur/ha basal",
+              "kn": "25:60:40 NPK + 20 ಕೆಜಿ ಗಂಧಕ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Vegetative & Weed Control",
+              "kn": "ಬೆಳವಣಿಗೆ ಮತ್ತು ಕಳೆ ನಿಯಂತ್ರಣ"
+            },
+            "window": "Day 11–35",
+            "tasks": {
+              "en": "Keep weed-free for first 35 days; check girdle beetle.",
+              "kn": "ಮೊದಲ 35 ದಿನ ಕಳೆ ರಹಿತವಾಗಿ ಇಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Foliar 19:19:19 at Day 30",
+              "kn": "30ನೇ ದಿನ 19:19:19 ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Flowering & Pod Fill",
+              "kn": "ಹೂವು ಮತ್ತು ಕಾಯಿ ಹಂತ"
+            },
+            "window": "Day 36–70",
+            "tasks": {
+              "en": "Critical moisture stage; protect against defoliators & rust.",
+              "kn": "ಹೂವು-ಕಾಯಿ ಹಂತದಲ್ಲಿ ತೇವಾಂಶ ಮತ್ತು ತುಕ್ಕು ರಕ್ಷಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Foliar 0:52:34 at pod initiation",
+              "kn": "ಕಾಯಿ ಕಟ್ಟುವಾಗ 0:52:34"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest at 95% Pod Yellow",
+              "kn": "95% ಕಾಯಿ ಹಳದಿಯಾದಾಗ ಕೊಯ್ಲು"
+            },
+            "window": "Day 71–95",
+            "tasks": {
+              "en": "Harvest promptly before pod shattering; thresh gently.",
+              "kn": "ಕಾಯಿ ಒಡೆಯುವ ಮುನ್ನ ಕಟಾವು ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "DSb 21 / JS 93-05",
+          "kn": "DSb 21 / JS 93-05"
+        },
+        "durationDays": 95,
+        "inputLevel": {
+          "en": "Moderate (Bio-fertilizers + Neem)",
+          "kn": "ಮಧ್ಯಮ (ಜೈವಿಕ)"
+        },
+        "expectedYield": {
+          "en": "18–23 q/ha organic soybean",
+          "kn": "18–23 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Bio-Priming",
+              "kn": "ಜೈವಿಕ ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Rhizobium + PSB + Trichoderma slurry; 5 t FYM/ha.",
+              "kn": "ರೈಜೋಬಿಯಂ + PSB + ಟ್ರೈಕೋಡರ್ಮಾ; 5 ಟನ್ FYM."
+            },
+            "nutritionWater": {
+              "en": "FYM + Gypsum 150 kg/ha",
+              "kn": "FYM + 150 ಕೆಜಿ ಜಿಪ್ಸಮ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Inter-Culture & Traps",
+              "kn": "ಎಡೆಕುಂಟೆ ಮತ್ತು ಬಲೆ"
+            },
+            "window": "Day 11–35",
+            "tasks": {
+              "en": "2 inter-cultivations; yellow sticky traps for whiteflies.",
+              "kn": "2 ಎಡೆಕುಂಟೆ; ಬಿಳಿನೊಣಕ್ಕೆ ಹಳದಿ ಅಂಟು ಬಲೆ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha spray at Day 25",
+              "kn": "25ನೇ ದಿನ ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Pod Protection",
+              "kn": "ಕಾಯಿ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 36–70",
+            "tasks": {
+              "en": "Spray 5% NSKE or Beauveria for leaf-eating caterpillars.",
+              "kn": "ಎಲೆ ತಿನ್ನುವ ಹುಳಕ್ಕೆ 5% NSKE ಸಿಂಪಡಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Vermicompost tea foliar",
+              "kn": "ಎರೆಹುಳು ಗೊಬ್ಬರ ದ್ರಾವಣ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 71–95",
+            "tasks": {
+              "en": "Dry pods in sun and thresh cleanly; store at <10% moisture.",
+              "kn": "ಬಿಸಿಲಲ್ಲಿ ಒಣಗಿಸಿ 10% ಕಡಿಮೆ ತೇವಾಂಶದಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "JS 335 / Local hardy variety",
+          "kn": "JS 335"
+        },
+        "durationDays": 95,
+        "inputLevel": {
+          "en": "Low (Zero N top-dress)",
+          "kn": "ಕಡಿಮೆ (ಸ್ವಯಂ ಸಾರಜನಕ)"
+        },
+        "expectedYield": {
+          "en": "14–18 q/ha",
+          "kn": "14–18 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Rainfed Sowing",
+              "kn": "ಮಳೆಯಾಶ್ರಿತ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Rhizobium inoculation saves 100% N top-dressing cost.",
+              "kn": "ರೈಜೋಬಿಯಂ ಬಳಕೆಯಿಂದ ಸಾರಜನಕ ವೆಚ್ಚ ಉಳಿತಾಯ."
+            },
+            "nutritionWater": {
+              "en": "Rhizobium + 50% P basal",
+              "kn": "ರೈಜೋಬಿಯಂ + ಅರ್ಧ ರಂಜಕ"
+            }
+          },
+          {
+            "stage": {
+              "en": "One Hoeing",
+              "kn": "ಒಂದು ಬಾರಿ ಎಡೆಕುಂಟೆ"
+            },
+            "window": "Day 11–35",
+            "tasks": {
+              "en": "Single hoeing at Day 20–25.",
+              "kn": "20–25ನೇ ದಿನ ಒಮ್ಮೆ ಎಡೆಕುಂಟೆ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Pod Fill",
+              "kn": "ಕಾಯಿ ತುಂಬುವಿಕೆ"
+            },
+            "window": "Day 36–70",
+            "tasks": {
+              "en": "Neem spray only if defoliation exceeds 20%.",
+              "kn": "20% ಕ್ಕಿಂತ ಹೆಚ್ಚು ಎಲೆ ಹಾನಿಯಾದರೆ ಮಾತ್ರ ಬೇವು."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 71–95",
+            "tasks": {
+              "en": "Harvest and return haulms to compost.",
+              "kn": "ಕಟಾವು ಮಾಡಿ ಹೊಟ್ಟು ಕಾಂಪೋಸ್ಟ್‌ಗೆ ಬಳಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "groundnut": {
+    "cropId": "groundnut",
+    "durationDays": 115,
+    "diseaseChecklist": {
+      "en": [
+        "Apply Gypsum (500 kg/ha) at flowering for well-filled pods",
+        "Watch for Tikka leaf spot and collar rot",
+        "Harvest at 75% inner-shell darkening to avoid aflatoxin"
+      ],
+      "kn": [
+        "ಕಾಯಿ ಚೆನ್ನಾಗಿ ತುಂಬಲು ಹೂವು ಬಿಡುವಾಗ ಹೆಕ್ಟೇರಿಗೆ 500 ಕೆಜಿ ಜಿಪ್ಸಮ್ ಹಾಕಿ",
+        "ಟಿಕ್ಕಾ ಎಲೆ ಚುಕ್ಕೆ ಮತ್ತು ಬುಡ ಕೊಳೆ ರೋಗ ಗಮನಿಸಿ",
+        "ಅಫ್ಲಾಟಾಕ್ಸಿನ್ ತಪ್ಪಿಸಲು 75% ಸಿಪ್ಪೆ ಒಳಭಾಗ ಕಪ್ಪಾದಾಗ ಕೀಳಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "GPBD 4 / Dh 86 / G2-52 (Tikka-resistant)",
+          "kn": "GPBD 4 / Dh 86 / G2-52"
+        },
+        "durationDays": 115,
+        "inputLevel": {
+          "en": "High (Gypsum + Boron + Micro-sprinkler)",
+          "kn": "ಹೆಚ್ಚಿನ (ಜಿಪ್ಸಮ್ + ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶ)"
+        },
+        "expectedYield": {
+          "en": "25–32 q/ha dry pods",
+          "kn": "25–32 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Sowing & Seed Treat",
+              "kn": "ಬಿತ್ತನೆ ಮತ್ತು ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–12",
+            "tasks": {
+              "en": "30×10 cm spacing; treat kernels with Trichoderma + Rhizobium.",
+              "kn": "30×10 ಸೆಂ.ಮೀ ಅಂತರ; ಟ್ರೈಕೋಡರ್ಮಾ + ರೈಜೋಬಿಯಂ ಉಪಚಾರ."
+            },
+            "nutritionWater": {
+              "en": "25:50:25 NPK basal",
+              "kn": "25:50:25 NPK ಮೂಲ ಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Flowering & Pegging",
+              "kn": "ಹೂವು ಮತ್ತು ಸೂಜಿ ಇಳಿಯುವ ಹಂತ"
+            },
+            "window": "Day 13–50",
+            "tasks": {
+              "en": "Earthing up lightly before pegging; stop weeding after Day 40.",
+              "kn": "40ನೇ ದಿನದ ನಂತರ ಕಳೆ ಕೀಳಬೇಡಿ; ಹಗುರ ಮಣ್ಣು ಏರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Gypsum 500 kg/ha + Boron 10 kg/ha at Day 35",
+              "kn": "35ನೇ ದಿನ 500 ಕೆಜಿ ಜಿಪ್ಸಮ್ + ಬೋರಾನ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Pod Development",
+              "kn": "ಕಾಯಿ ಅಭಿವೃದ್ಧಿ"
+            },
+            "window": "Day 51–85",
+            "tasks": {
+              "en": "Keep topsoil loose and moist for peg penetration; monitor Tikka spot.",
+              "kn": "ಮೇಲ್ಮಣ್ಣು ತೇವವಾಗಿಡಿ; ಟಿಕ್ಕಾ ಎಲೆ ಚುಕ್ಕೆ ಗಮನಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Foliar FeSO4 0.5% if yellowing",
+              "kn": "ಹಳದಿಯಾದರೆ FeSO4 ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Maturity & Lifting",
+              "kn": "ಕಾಯಿ ಕೀಳುವುದು"
+            },
+            "window": "Day 86–115",
+            "tasks": {
+              "en": "Pull test pods; dry evenly to 8% moisture off damp soil.",
+              "kn": "8% ತೇವಾಂಶದವರೆಗೆ ಒಣಗಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "GPBD 4 / TMV 2 Organic",
+          "kn": "GPBD 4 / TMV 2"
+        },
+        "durationDays": 115,
+        "inputLevel": {
+          "en": "Moderate (Gypsum + Bio-control)",
+          "kn": "ಮಧ್ಯಮ (ಸಾವಯವ + ಜಿಪ್ಸಮ್)"
+        },
+        "expectedYield": {
+          "en": "18–24 q/ha",
+          "kn": "18–24 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Seed Bio-Coating",
+              "kn": "ಜೈವಿಕ ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–12",
+            "tasks": {
+              "en": "Rhizobium + PSB + Trichoderma; 8 t FYM/ha.",
+              "kn": "ರೈಜೋಬಿಯಂ + PSB + ಟ್ರೈಕೋಡರ್ಮಾ."
+            },
+            "nutritionWater": {
+              "en": "FYM + Rock phosphate",
+              "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ರಾಕ್ ಫಾಸ್ಫೇಟ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Gypsum & Neem Cake",
+              "kn": "ಜಿಪ್ಸಮ್ ಮತ್ತು ಬೇವಿನ ಹಿಂಡಿ"
+            },
+            "window": "Day 13–50",
+            "tasks": {
+              "en": "Apply 500 kg/ha natural gypsum + 250 kg neem cake against grubs.",
+              "kn": "500 ಕೆಜಿ ಜಿಪ್ಸಮ್ + 250 ಕೆಜಿ ಬೇವಿನ ಹಿಂಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Natural Gypsum + Neem cake",
+              "kn": "ಜಿಪ್ಸಮ್ + ಬೇವಿನ ಹಿಂಡಿ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Foliar Care",
+              "kn": "ಎಲೆ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 51–85",
+            "tasks": {
+              "en": "Spray sour buttermilk or Pseudomonas if Tikka spots start.",
+              "kn": "ಟಿಕ್ಕಾ ಚುಕ್ಕೆ ಕಂಡರೆ ಮಜ್ಜಿಗೆ/ಸ್ಯೂಡೋಮೊನಾಸ್."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha drench",
+              "kn": "ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest & Dry",
+              "kn": "ಕೊಯ್ಲು"
+            },
+            "window": "Day 86–115",
+            "tasks": {
+              "en": "Strip pods and dry on clean tarpaulin.",
+              "kn": "ಟಾರ್ಪಾಲಿನ್ ಮೇಲೆ ಒಣಗಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "TMV 2 / JL 24",
+          "kn": "TMV 2 / JL 24"
+        },
+        "durationDays": 115,
+        "inputLevel": {
+          "en": "Low (Rainfed Red/Sandy)",
+          "kn": "ಕಡಿಮೆ (ಮಳೆಯಾಶ್ರಿತ)"
+        },
+        "expectedYield": {
+          "en": "13–17 q/ha",
+          "kn": "13–17 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Rainfed Sowing",
+              "kn": "ಮಳೆಯಾಶ್ರಿತ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–12",
+            "tasks": {
+              "en": "Sow with Redgram (7:1) intercrop for income insurance.",
+              "kn": "ತೊಗರಿ (7:1) ಅಂತರಬೆಳೆಯೊಂದಿಗೆ ಬಿತ್ತನೆ."
+            },
+            "nutritionWater": {
+              "en": "Rhizobium + 50% P + 250 kg Gypsum",
+              "kn": "ರೈಜೋಬಿಯಂ + 250 ಕೆಜಿ ಜಿಪ್ಸಮ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Hoeing Before Pegging",
+              "kn": "ಸೂಜಿ ಇಳಿಯುವ ಮುನ್ನ ಕುಂಟೆ"
+            },
+            "window": "Day 13–45",
+            "tasks": {
+              "en": "Complete weeding before Day 35; never disturb pegs after.",
+              "kn": "35ನೇ ದಿನದೊಳಗೆ ಕಳೆ ತೆಗೆಯಿರಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Rainfed Pod Fill",
+              "kn": "ಕಾಯಿ ತುಂಬುವಿಕೆ"
+            },
+            "window": "Day 46–85",
+            "tasks": {
+              "en": "Harvest rainwater in dead furrows every 6 rows.",
+              "kn": "ಪ್ರತಿ 6 ಸಾಲಿಗೊಮ್ಮೆ ಮಳೆನೀರು ಬದು."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 86–115",
+            "tasks": {
+              "en": "Lift when leaves turn yellow and haulms dry.",
+              "kn": "ಕಾಯಿ ಕಿತ್ತು ಮೇವು ಸಂಗ್ರಹಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "chickpea": {
+    "cropId": "chickpea",
+    "durationDays": 100,
+    "diseaseChecklist": {
+      "en": [
+        "Treat seed with Trichoderma to prevent Fusarium wilt",
+        "Install pheromone traps & bird perches for Pod Borer (Helicoverpa)",
+        "Avoid excess irrigation—chickpea prefers cool dry winters"
+      ],
+      "kn": [
+        "ಬಾಡುವುದು ತಡೆಯಲು ಬೀಜಕ್ಕೆ ಟ್ರೈಕೋಡರ್ಮಾ ಉಪಚಾರ ಮಾಡಿ",
+        "ಕಾಯಿ ಕೊರಕ ನಿಯಂತ್ರಣಕ್ಕೆ ಫೆರೋಮೋನ್ ಬಲೆ ಮತ್ತು ಪಕ್ಷಿ ಸ್ಟ್ಯಾಂಡ್ ಇಡಿ",
+        "ಅತಿಯಾದ ನೀರಾವರಿ ಬೇಡ — ಕಡಲೆಗೆ ತಂಪಾದ ಒಣ ಹವಾಮಾನ ಸೂಕ್ತ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "JG 11 / BGD 103 (Wilt-resistant Rabi)",
+          "kn": "JG 11 / BGD 103 (ಬಾಡು ರೋಗ ನಿರೋಧಕ)"
+        },
+        "durationDays": 100,
+        "inputLevel": {
+          "en": "High (1-2 Protective Irrigations)",
+          "kn": "ಹೆಚ್ಚಿನ (ನಿಯಂತ್ರಿತ ನೀರಾವರಿ)"
+        },
+        "expectedYield": {
+          "en": "18–24 q/ha",
+          "kn": "18–24 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Rabi Sowing",
+              "kn": "ಹಿಂಗಾರು ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "30×10 cm; treat seed with Rhizobium + Trichoderma viride.",
+              "kn": "30×10 ಸೆಂ.ಮೀ; ರೈಜೋಬಿಯಂ + ಟ್ರೈಕೋಡರ್ಮಾ ಬೀಜೋಪಚಾರ."
+            },
+            "nutritionWater": {
+              "en": "25:50:0 NPK + Sulfur 20 kg/ha",
+              "kn": "25:50:0 NPK + 20 ಕೆಜಿ ಗಂಧಕ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Nipping & Branching",
+              "kn": "ತುದಿ ಚಿವುಟುವುದು"
+            },
+            "window": "Day 11–40",
+            "tasks": {
+              "en": "Nip apical buds at Day 30–35 to boost side branching and pods.",
+              "kn": "30–35ನೇ ದಿನ ತುದಿ ಚಿವುಟಿದರೆ ಹೆಚ್ಚು ಕವಲು ಮತ್ತು ಕಾಯಿ."
+            },
+            "nutritionWater": {
+              "en": "1 light irrigation at Day 35 if dry",
+              "kn": "35ನೇ ದಿನ ಒಮ್ಮೆ ಹಗುರ ನೀರು"
+            }
+          },
+          {
+            "stage": {
+              "en": "Flowering & Podding",
+              "kn": "ಹೂವು ಮತ್ತು ಕಾಯಿ ಹಂತ"
+            },
+            "window": "Day 41–75",
+            "tasks": {
+              "en": "10 bird perches/acre + 5% NSKE or Emamectin for pod borer.",
+              "kn": "ಎಕರೆಗೆ 10 ಪಕ್ಷಿ ಸ್ಟ್ಯಾಂಡ್ + ಕಾಯಿ ಕೊರಕ ರಕ್ಷಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Foliar 2% DAP or 19:19:19 at pod fill",
+              "kn": "ಕಾಯಿ ಹಂತದಲ್ಲಿ 2% DAP ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 76–100",
+            "tasks": {
+              "en": "Harvest early morning when plants dry to avoid pod drop.",
+              "kn": "ಬೆಳಗಿನ ಜಾವ ಕಟಾವು ಮಾಡಿ ಒಕ್ಕಣೆ ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "Annigeri-1 / JG 11",
+          "kn": "ಅಣ್ಣಿಗೇರಿ-1 / JG 11"
+        },
+        "durationDays": 100,
+        "inputLevel": {
+          "en": "Moderate (Biocontrol + Compost)",
+          "kn": "ಮಧ್ಯಮ (ಸಾವಯವ)"
+        },
+        "expectedYield": {
+          "en": "14–18 q/ha organic gram",
+          "kn": "14–18 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Bio-Seed Priming",
+              "kn": "ಜೈವಿಕ ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Rhizobium + PSB + Trichoderma; 5 t compost/ha.",
+              "kn": "ರೈಜೋಬಿಯಂ + PSB + ಟ್ರೈಕೋಡರ್ಮಾ."
+            },
+            "nutritionWater": {
+              "en": "Compost + Neem cake",
+              "kn": "ಕಾಂಪೋಸ್ಟ್ + ಬೇವಿನ ಹಿಂಡಿ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Nipping & Weed Free",
+              "kn": "ತುದಿ ಚಿವುಟುವುದು"
+            },
+            "window": "Day 11–40",
+            "tasks": {
+              "en": "Nip tips at Day 32; hand-weed once.",
+              "kn": "32ನೇ ದಿನ ತುದಿ ಚಿವುಟಿ ಕಳೆ ತೆಗೆಯಿರಿ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha spray",
+              "kn": "ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "HaNPV / Neem Borer Control",
+              "kn": "ಕಾಯಿ ಕೊರಕ ಜೈವಿಕ ನಿಯಂತ್ರಣ"
+            },
+            "window": "Day 41–75",
+            "tasks": {
+              "en": "Spray 5% NSKE + HaNPV at dusk for Helicoverpa larvae.",
+              "kn": "ಸಂಜೆ 5% NSKE + HaNPV ಸಿಂಪಡಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Sour buttermilk / cow urine wash",
+              "kn": "ಹುಳಿ ಮಜ್ಜಿಗೆ ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 76–100",
+            "tasks": {
+              "en": "Sun-dry seed and mix neem leaves/ash for pulse storage.",
+              "kn": "ಒಣಗಿಸಿ ಬೇವಿನ ಎಲೆಯೊಂದಿಗೆ ಸಂಗ್ರಹಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "Annigeri-1 (Residual Black soil)",
+          "kn": "ಅಣ್ಣಿಗೇರಿ-1"
+        },
+        "durationDays": 100,
+        "inputLevel": {
+          "en": "Low (Zero Irrigation)",
+          "kn": "ಕಡಿಮೆ (ನೀರಾವರಿ ರಹಿತ)"
+        },
+        "expectedYield": {
+          "en": "10–14 q/ha on residual moisture",
+          "kn": "10–14 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Residual Moisture Sowing",
+              "kn": "ತೇವಾಂಶದ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–10",
+            "tasks": {
+              "en": "Sow directly into conserved Black soil moisture after Kharif harvest.",
+              "kn": "ಮುಂಗಾರು ಕಟಾವಿನ ನಂತರದ ತೇವಾಂಶದಲ್ಲೇ ಬಿತ್ತನೆ."
+            },
+            "nutritionWater": {
+              "en": "Rhizobium + Trichoderma only",
+              "kn": "ರೈಜೋಬಿಯಂ + ಟ್ರೈಕೋಡರ್ಮಾ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Nipping",
+              "kn": "ತುದಿ ಚಿವುಟುವುದು"
+            },
+            "window": "Day 11–40",
+            "tasks": {
+              "en": "Manual nipping at Day 35; 1 inter-cultivation.",
+              "kn": "35ನೇ ದಿನ ತುದಿ ಚಿವುಟುವುದು."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Borer Perches",
+              "kn": "ಪಕ್ಷಿ ಸ್ಟ್ಯಾಂಡ್"
+            },
+            "window": "Day 41–75",
+            "tasks": {
+              "en": "Place 12 T-shaped bird perches/acre to eat pod borers naturally.",
+              "kn": "ಎಕರೆಗೆ 12 ಪಕ್ಷಿ ಸ್ಟ್ಯಾಂಡ್ ಇಡಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 76–100",
+            "tasks": {
+              "en": "Cut/pull plants cleanly; zero chemical cost.",
+              "kn": "ಕಡಿಮೆ ವೆಚ್ಚದಲ್ಲಿ ಕಟಾವು."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "paddy": {
+    "cropId": "paddy",
+    "durationDays": 130,
+    "diseaseChecklist": {
+      "en": [
+        "Maintain 2–5 cm shallow water, not deep continuous flooding",
+        "Inspect weekly for blast lesions and brown planthopper (BPH)",
+        "Drain water 10 days before harvest for uniform ripening"
+      ],
+      "kn": [
+        "2–5 ಸೆಂ.ಮೀ ತೆಳುವಾದ ನೀರು ಕಾಯ್ದುಕೊಳ್ಳಿ, ಅತಿಯಾಗಿ ನಿಲ್ಲಿಸಬೇಡಿ",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಬೆಂಕಿ ರೋಗ ಮತ್ತು ಕಂದು ಜಿಗಿಹುಳು ಪರೀಕ್ಷಿಸಿ",
+        "ಕೊಯ್ಲಿಗೆ 10 ದಿನ ಮುನ್ನ ನೀರು ಬಸಿದುಹೋಗುವಂತೆ ಮಾಡಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "BPT 5204 (Sona Masoori) / Intan / MTU 1010",
+          "kn": "BPT 5204 (ಸೋನಾ ಮಸೂರಿ) / ಇಂಟನ್ / MTU 1010"
+        },
+        "durationDays": 130,
+        "inputLevel": {
+          "en": "High (SRI / Split NPK + Zn)",
+          "kn": "ಹೆಚ್ಚಿನ (ಶ್ರೀ ಪದ್ಧತಿ + NPK + ಜಿಂಕ್)"
+        },
+        "expectedYield": {
+          "en": "55–68 q/ha paddy",
+          "kn": "55–68 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Nursery & Transplanting",
+              "kn": "ಸಸಿಮಡಿ ಮತ್ತು ನಾಟಿ"
+            },
+            "window": "Day 0–22",
+            "tasks": {
+              "en": "Treat seed with Carbendazim/Pseudomonas; transplant 20-day seedlings at 20×15 cm.",
+              "kn": "20 ದಿನದ ಸಸಿಗಳನ್ನು 20×15 ಸೆಂ.ಮೀ ಅಂತರದಲ್ಲಿ ನಾಟಿ ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "33% N + 100% P + 50% K + 25 kg ZnSO4",
+              "kn": "33% N + ಪೂರ್ಣ P + 50% K + ಜಿಂಕ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Active Tillering",
+              "kn": "ಮರಿ ಒಡೆಯುವ ಹಂತ"
+            },
+            "window": "Day 23–55",
+            "tasks": {
+              "en": "Cono-weeder at Day 15 & 30; alternate wetting & drying (AWD).",
+              "kn": "ಕೋನೋ ವೀಡರ್ ಬಳಸಿ; ಪರ್ಯಾಯ ಒಣ-ತೇವ ನೀರಾವರಿ."
+            },
+            "nutritionWater": {
+              "en": "33% N at Day 25 after transplanting",
+              "kn": "ನಾಟಿಯ 25ನೇ ದಿನ 33% N"
+            }
+          },
+          {
+            "stage": {
+              "en": "Panicle Initiation & Booting",
+              "kn": "ತೆನೆ ಕಟ್ಟುವ ಹಂತ"
+            },
+            "window": "Day 56–95",
+            "tasks": {
+              "en": "Keep 3 cm water; inspect lower stems for BPH and leaf blast.",
+              "kn": "3 ಸೆಂ.ಮೀ ನೀರು ಕಾಯ್ದುಕೊಳ್ಳಿ; ಜಿಗಿಹುಳು ಪರೀಕ್ಷಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Final 34% N + 50% K at panicle initiation",
+              "kn": "ತೆನೆ ಹಂತದಲ್ಲಿ ಕೊನೆಯ 34% N + 50% K"
+            }
+          },
+          {
+            "stage": {
+              "en": "Ripening & Harvest",
+              "kn": "ಮಾಗುವಿಕೆ ಮತ್ತು ಕೊಯ್ಲು"
+            },
+            "window": "Day 96–130",
+            "tasks": {
+              "en": "Drain field 10 days before harvest; harvest at 85% golden panicles.",
+              "kn": "10 ದಿನ ಮುನ್ನ ನೀರು ತೆಗೆದು 85% ಹೊಂಬಣ್ಣದಾಗ ಕೊಯ್ಲು."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "Intan / Rajamudi / Mysore Mallige",
+          "kn": "ಇಂಟನ್ / ರಾಜಮುಡಿ / ಮೈಸೂರು ಮಲ್ಲಿಗೆ"
+        },
+        "durationDays": 130,
+        "inputLevel": {
+          "en": "Moderate (Green Manure + Azolla)",
+          "kn": "ಮಧ್ಯಮ (ಹಸಿರೆಲೆ + ಅಜೋಲ್ಲಾ)"
+        },
+        "expectedYield": {
+          "en": "40–48 q/ha aromatic organic rice",
+          "kn": "40–48 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Green Manure & Root Dip",
+              "kn": "ಹಸಿರೆಲೆ ಮತ್ತು ಬೇರು ಉಪಚಾರ"
+            },
+            "window": "Day 0–22",
+            "tasks": {
+              "en": "Puddle dhaincha green manure + dip seedling roots in Azospirillum + PSB.",
+              "kn": "ಡೈಂಚಾ ಹಸಿರೆಲೆ ಉಳುಮೆ; ಬೇರುಗಳನ್ನು ಜೈವಿಕ ದ್ರಾವಣದಲ್ಲಿ ಅದ್ದಿ."
+            },
+            "nutritionWater": {
+              "en": "Dhaincha + 10 t FYM + Azolla",
+              "kn": "ಡೈಂಚಾ + 10 ಟನ್ FYM + ಅಜೋಲ್ಲಾ"
+            }
+          },
+          {
+            "stage": {
+              "en": "SRI Weeding & Azolla",
+              "kn": "ಕೋನೋ ವೀಡರ್ ಮತ್ತು ಅಜೋಲ್ಲಾ"
+            },
+            "window": "Day 23–55",
+            "tasks": {
+              "en": "Release Azolla (500 kg/ha) to fix N and block weeds; cono-weed.",
+              "kn": "ಅಜೋಲ್ಲಾ ಬಿಟ್ಟು ಸಾರಜನಕ ಮತ್ತು ಕಳೆ ನಿಯಂತ್ರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Vermicompost 2 t/ha + Jeevamrutha",
+              "kn": "ಎರೆಹುಳು ಗೊಬ್ಬರ + ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Biocontrol",
+              "kn": "ಜೈವಿಕ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 56–95",
+            "tasks": {
+              "en": "Spray Pseudomonas fluorescens (5 g/L) against blast; neem oil for BPH.",
+              "kn": "ಬೆಂಕಿ ರೋಗಕ್ಕೆ ಸ್ಯೂಡೋಮೊನಾಸ್; ಬೇವಿನ ಎಣ್ಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Panchagavya spray at booting",
+              "kn": "ತೆನೆ ಹಂತದಲ್ಲಿ ಪಂಚಗವ್ಯ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕೊಯ್ಲು"
+            },
+            "window": "Day 96–130",
+            "tasks": {
+              "en": "Harvest cleanly and dry to 13% moisture.",
+              "kn": "ಕಟಾವು ಮಾಡಿ 13% ತೇವಾಂಶಕ್ಕೆ ಒಣಗಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "Abhilash / Dodiga (Direct-seeded / Rainfed)",
+          "kn": "ಅಭಿಲಾಷ್ / ದೊಡಿಗ (ಕೂರಿಗೆ ಭತ್ತ)"
+        },
+        "durationDays": 130,
+        "inputLevel": {
+          "en": "Low (Drill-sown upland/lowland)",
+          "kn": "ಕಡಿಮೆ (ಕೂರಿಗೆ ಪದ್ಧತಿ)"
+        },
+        "expectedYield": {
+          "en": "30–38 q/ha with low labor",
+          "kn": "30–38 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Direct Drill Sowing",
+              "kn": "ಕೂರಿಗೆ ಬಿತ್ತನೆ"
+            },
+            "window": "Day 0–20",
+            "tasks": {
+              "en": "Dry-seed in rows before heavy rains—saves nursery & transplanting labor.",
+              "kn": "ಮಳೆಗೆ ಮುನ್ನ ಕೂರಿಗೆ ಬಿತ್ತನೆ ಮಾಡಿ ನಾಟಿ ವೆಚ್ಚ ಉಳಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "4 t FYM + 50% basal NPK",
+              "kn": "4 ಟನ್ FYM + ಅರ್ಧ ರಸಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Inter-Culture & Impound",
+              "kn": "ಕಳೆ ಮತ್ತು ನೀರು ಹಿಡಿತ"
+            },
+            "window": "Day 21–55",
+            "tasks": {
+              "en": "Inter-cultivate at Day 25, then impound rainwater when monsoon peaks.",
+              "kn": "25ನೇ ದಿನ ಎಡೆಕುಂಟೆ, ನಂತರ ಮಳೆನೀರು ಹಿಡಿದಿಡಿ."
+            },
+            "nutritionWater": {
+              "en": "25 kg Urea/acre at Day 40",
+              "kn": "40ನೇ ದಿನ ಕಡಿಮೆ ಯೂರಿಯಾ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Rainfed Panicle Fill",
+              "kn": "ತೆನೆ ತುಂಬುವಿಕೆ"
+            },
+            "window": "Day 56–95",
+            "tasks": {
+              "en": "Keep bunds repaired to retain standing water during flowering.",
+              "kn": "ಬದುಗಳನ್ನು ಸರಿಪಡಿಸಿ ನೀರು ಉಳಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 96–130",
+            "tasks": {
+              "en": "Harvest and bale straw for cattle fodder.",
+              "kn": "ಕೊಯ್ಲು ಮಾಡಿ ಹುಲ್ಲು ಮೇವಿಗೆ ಸಂಗ್ರಹಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "potato": {
+    "cropId": "potato",
+    "durationDays": 95,
+    "diseaseChecklist": {
+      "en": [
+        "Inspect weekly for Late Blight during cloudy/misty Belagavi mornings",
+        "Hill up ridges well at Day 30 to stop tuber greening & blight spores",
+        "Use certified disease-free seed tubers only"
+      ],
+      "kn": [
+        "ಮೋಡಕವಿದ ಬೆಳಗ್ಗೆ ಹಿಂಗಾರು ಅಂಗಮಾರಿ (Late Blight) ತಪಾಸಣೆ ಮಾಡಿ",
+        "30ನೇ ದಿನ ಬುಡಕ್ಕೆ ಮಣ್ಣು ಏರಿಸಿ ಗೆಡ್ಡೆ ಹಸಿರು ಬಣ್ಣ ತಪ್ಪಿಸಿ",
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬಿತ್ತನೆ ಆಲೂಗಡ್ಡೆ ಮಾತ್ರ ಬಳಸಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "Kufri Jyoti / Kufri Pukhraj (Certified cut/whole tubers)",
+          "kn": "ಕುಫ್ರಿ ಜ್ಯೋತಿ / ಕುಫ್ರಿ ಪುಖರಾಜ್"
+        },
+        "durationDays": 95,
+        "inputLevel": {
+          "en": "High (Ridges + Split NK + Blight Watch)",
+          "kn": "ಹೆಚ್ಚಿನ (ಏರು ಮಡಿ + ರಕ್ಷಣೆ)"
+        },
+        "expectedYield": {
+          "en": "220–280 q/ha tubers",
+          "kn": "220–280 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Planting & Ridge Prep",
+              "kn": "ನಾಟಿ ಮತ್ತು ಮಡಿ ತಯಾರಿ"
+            },
+            "window": "Day 0–15",
+            "tasks": {
+              "en": "60×20 cm ridges; treat seed tubers with Trichoderma/Mancozeb.",
+              "kn": "60×20 ಸೆಂ.ಮೀ ಬದು; ಬೀಜೋಪಚಾರ ಮಾಡಿ ನೆಡಿ."
+            },
+            "nutritionWater": {
+              "en": "50% N + 100% P + 100% K + 15 t FYM",
+              "kn": "50% N + ಪೂರ್ಣ P, K + 15 ಟನ್ FYM"
+            }
+          },
+          {
+            "stage": {
+              "en": "Emergence & Earthing Up",
+              "kn": "ಮೊಳಕೆ ಮತ್ತು ಮಣ್ಣು ಏರಿಸುವುದು"
+            },
+            "window": "Day 16–38",
+            "tasks": {
+              "en": "Complete earthing up at Day 30; avoid water stagnation in furrows.",
+              "kn": "30ನೇ ದಿನ ಚೆನ್ನಾಗಿ ಮಣ್ಣು ಏರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Remaining 50% N at Day 30 earthing",
+              "kn": "30ನೇ ದಿನ ಉಳಿದ 50% N"
+            }
+          },
+          {
+            "stage": {
+              "en": "Tuber Bulking & Blight Guard",
+              "kn": "ಗೆಡ್ಡೆ ದಪ್ಪವಾಗುವ ಹಂತ"
+            },
+            "window": "Day 39–75",
+            "tasks": {
+              "en": "Uniform moisture for smooth tubers; strict Early/Late Blight monitoring.",
+              "kn": "ಗೆಡ್ಡೆ ಬೆಳವಣಿಗೆಗೆ ಸಮನಾದ ನೀರು; ಅಂಗಮಾರಿ ನಿಗಾ."
+            },
+            "nutritionWater": {
+              "en": "Foliar 0:0:50 at Day 55",
+              "kn": "55ನೇ ದಿನ 0:0:50 ಸಿಂಪಡಣೆ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Dehaulming & Digging",
+              "kn": "ದಂಟು ಕತ್ತರಿಸುವಿಕೆ ಮತ್ತು ಅಗೆತ"
+            },
+            "window": "Day 76–95",
+            "tasks": {
+              "en": "Cut haulms 10 days before harvest so tuber skin sets firmly.",
+              "kn": "ಅಗೆಯಲು 10 ದಿನ ಮುನ್ನ ದಂಟು ಕತ್ತರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "Stop irrigation 12 days prior",
+              "kn": "12 ದಿನ ಮುನ್ನ ನೀರು ನಿಲ್ಲಿಸಿ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "Kufri Jyoti / Kufri Himalini",
+          "kn": "ಕುಫ್ರಿ ಜ್ಯೋತಿ / ಕುಫ್ರಿ ಹಿಮಾಲಿನಿ"
+        },
+        "durationDays": 95,
+        "inputLevel": {
+          "en": "Moderate (Trichoderma + Bordeaux)",
+          "kn": "ಮಧ್ಯಮ (ಸಾವಯವ + ಬೋರ್ಡೋ)"
+        },
+        "expectedYield": {
+          "en": "160–200 q/ha organic tubers",
+          "kn": "160–200 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Bio-Treated Planting",
+              "kn": "ಜೈವಿಕ ಬೀಜೋಪಚಾರ"
+            },
+            "window": "Day 0–15",
+            "tasks": {
+              "en": "Dip tubers in Trichoderma + PSB slurry; apply 20 t FYM + neem cake.",
+              "kn": "ಟ್ರೈಕೋಡರ್ಮಾ + PSB ಉಪಚಾರ; 20 ಟನ್ FYM + ಬೇವಿನ ಹಿಂಡಿ."
+            },
+            "nutritionWater": {
+              "en": "FYM + Vermicompost + Neem cake",
+              "kn": "FYM + ಎರೆಹುಳು ಗೊಬ್ಬರ + ಬೇವಿನ ಹಿಂಡಿ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Earthing & Mulch",
+              "kn": "ಮಣ್ಣು ಏರಿಸುವುದು"
+            },
+            "window": "Day 16–40",
+            "tasks": {
+              "en": "High earthing up + straw mulch in furrows.",
+              "kn": "ಮಣ್ಣು ಏರಿಸಿ ಹುಲ್ಲಿನ ಮಲ್ಚಿಂಗ್ ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha drench at Day 25",
+              "kn": "25ನೇ ದಿನ ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Organic Blight Shield",
+              "kn": "ಸಾವಯವ ರೋಗ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 41–75",
+            "tasks": {
+              "en": "Preventive 1% Bordeaux or Pseudomonas spray before rain/mist.",
+              "kn": "ಮಳೆ/ಮಂಜಿಗೆ ಮುನ್ನ 1% ಬೋರ್ಡೋ ಅಥವಾ ಸ್ಯೂಡೋಮೊನಾಸ್."
+            },
+            "nutritionWater": {
+              "en": "Wood ash + Vermicompost wash",
+              "kn": "ಬೂದಿ + ಎರೆಜಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Curing & Harvest",
+              "kn": "ಕಟಾವು ಮತ್ತು ಆರಿಸುವಿಕೆ"
+            },
+            "window": "Day 76–95",
+            "tasks": {
+              "en": "Dig in dry weather; cure tubers in shade for 7 days.",
+              "kn": "ಒಣ ಹವಾಮಾನದಲ್ಲಿ ಅಗೆದು ನೆರಳಿನಲ್ಲಿ ಆರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "Kufri Jyoti (Whole small tubers)",
+          "kn": "ಕುಫ್ರಿ ಜ್ಯೋತಿ (ಇಡೀ ಸಣ್ಣ ಬೀಜ)"
+        },
+        "durationDays": 95,
+        "inputLevel": {
+          "en": "Low (Whole-tuber rot reduction)",
+          "kn": "ಕಡಿಮೆ (ಕಡಿಮೆ ರೋಗ ಅಪಾಯ)"
+        },
+        "expectedYield": {
+          "en": "130–165 q/ha",
+          "kn": "130–165 ಕ್ವಿಂಟಾಲ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Whole-Tuber Planting",
+              "kn": "ಇಡೀ ಗೆಡ್ಡೆ ನಾಟಿ"
+            },
+            "window": "Day 0–15",
+            "tasks": {
+              "en": "Planting whole 30–40 g tubers skips cutting rot & cuts seed loss.",
+              "kn": "ಇಡೀ ಸಣ್ಣ ಗೆಡ್ಡೆ ನೆಡುವುದರಿಂದ ಕೊಳೆ ತಪ್ಪುತ್ತದೆ."
+            },
+            "nutritionWater": {
+              "en": "8 t FYM + 50% NPK basal",
+              "kn": "8 ಟನ್ FYM + ಅರ್ಧ ರಸಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Single Earthing",
+              "kn": "ಒಮ್ಮೆ ಮಣ್ಣು ಏರಿಸುವಿಕೆ"
+            },
+            "window": "Day 16–38",
+            "tasks": {
+              "en": "Weed and earth up once at Day 28.",
+              "kn": "28ನೇ ದಿನ ಕಳೆ ತೆಗೆದು ಮಣ್ಣು ಏರಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "20 kg Urea/acre at earthing",
+              "kn": "ಕಡಿಮೆ ಯೂರಿಯಾ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Preventive Care",
+              "kn": "ರೋಗ ತಡೆ"
+            },
+            "window": "Day 39–75",
+            "tasks": {
+              "en": "Remove any single blighted plant promptly to protect field.",
+              "kn": "ರೋಗ ಕಂಡ ಗಿಡವನ್ನು ತಕ್ಷಣ ತೆಗೆಯಿರಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 76–95",
+            "tasks": {
+              "en": "Harvest cleanly without bruising.",
+              "kn": "ಗಾಯವಾಗದಂತೆ ಅಗೆಯಿರಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "tomato": {
+    "cropId": "tomato",
+    "durationDays": 120,
+    "diseaseChecklist": {
+      "en": [
+        "Raise nursery under 40-mesh net to block TYLCV whiteflies",
+        "Prune bottom leaves up to 30 cm and mulch beds against Early Blight",
+        "Keep yellow sticky traps active throughout flowering"
+      ],
+      "kn": [
+        "ಹಳದಿ ಎಲೆ ಸುರುಳಿ ವೈರಸ್ ತಡೆಯಲು 40-ಮೆಶ್ ಬಲೆಯಲ್ಲಿ ಸಸಿ ಬೆಳೆಸಿ",
+        "ಆರಂಭಿಕ ಅಂಗಮಾರಿ ತಡೆಯಲು 30 ಸೆಂ.ಮೀ ಎತ್ತರದ ಕೆಳ ಎಲೆ ಕತ್ತರಿಸಿ ಮಲ್ಚಿಂಗ್ ಮಾಡಿ",
+        "ಹೂವು ಬಿಡುವ ಹಂತದಲ್ಲಿ ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಇರಿಸಿ"
+      ]
+    },
+    "modes": {
+      "high_yield": {
+        "mode": "high_yield",
+        "seedType": {
+          "en": "Arka Rakshak / Arka Samrat (Triple-disease resistant)",
+          "kn": "ಅರ್ಕಾ ರಕ್ಷಕ್ / ಅರ್ಕಾ ಸಾಮ್ರಾಟ್ (ರೋಗ ನಿರೋಧಕ)"
+        },
+        "durationDays": 120,
+        "inputLevel": {
+          "en": "High (Drip + Mulch + Trellis)",
+          "kn": "ಹೆಚ್ಚಿನ (ಹನಿ + ಮಲ್ಚಿಂಗ್ + ಆಸರೆ)"
+        },
+        "expectedYield": {
+          "en": "60–80 t/ha quality fruit",
+          "kn": "60–80 ಟನ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Netted Nursery & Transplant",
+              "kn": "ಸಸಿಮಡಿ ಮತ್ತು ನಾಟಿ"
+            },
+            "window": "Day 0–25",
+            "tasks": {
+              "en": "Raised mulched beds 90×45 cm; transplant 25-day seedlings.",
+              "kn": "ಏರು ಮಡಿ ಮಲ್ಚಿಂಗ್ ಮೇಲೆ 25 ದಿನದ ಸಸಿ ನಾಟಿ."
+            },
+            "nutritionWater": {
+              "en": "20 t FYM + basal P & K + 25% N",
+              "kn": "20 ಟನ್ FYM + P, K + 25% N"
+            }
+          },
+          {
+            "stage": {
+              "en": "Staking & Pruning",
+              "kn": "ಆಸರೆ ಮತ್ತು ಕತ್ತರಿಕೆ"
+            },
+            "window": "Day 26–55",
+            "tasks": {
+              "en": "Stake/trellis plants; install yellow sticky traps; prune bottom suckers.",
+              "kn": "ಕೋಲು/ತಂತಿ ಆಸರೆ; ಹಳದಿ ಅಂಟು ಬಲೆ ಇಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Fertigation N+K + Calcium Nitrate for blossom-end rot",
+              "kn": "ಹನಿ ಮೂಲಕ N+K + ಕ್ಯಾಲ್ಸಿಯಂ ನೈಟ್ರೇಟ್"
+            }
+          },
+          {
+            "stage": {
+              "en": "Flowering & Fruit Set",
+              "kn": "ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವಿಕೆ"
+            },
+            "window": "Day 56–85",
+            "tasks": {
+              "en": "Foliar Boron + Magnesium; scout for Early/Late Blight & fruit borer.",
+              "kn": "ಬೋರಾನ್ + ಮೆಗ್ನೀಸಿಯಮ್; ಅಂಗಮಾರಿ ಮತ್ತು ಕಾಯಿ ಕೊರಕ ನಿಗಾ."
+            },
+            "nutritionWater": {
+              "en": "High K fertigation (13:0:45)",
+              "kn": "ಅಧಿಕ ಪೊಟ್ಯಾಷ್ (13:0:45)"
+            }
+          },
+          {
+            "stage": {
+              "en": "Multi-Harvest Picking",
+              "kn": "ಹಂತ ಹಂತದ ಕೊಯ್ಲು"
+            },
+            "window": "Day 86–120",
+            "tasks": {
+              "en": "Pick breaker/pink stage fruit in morning; sanitize crates.",
+              "kn": "ಬೆಳಗ್ಗೆ ಹಣ್ಣು ಬಿಡಿಸಿ ಶುಚಿಯಾಗಿ ಪ್ಯಾಕ್ ಮಾಡಿ."
+            },
+            "nutritionWater": {
+              "en": "Balanced K maintenance",
+              "kn": "ಪೊಟ್ಯಾಷ್ ಸಮತೋಲನ"
+            }
+          }
+        ]
+      },
+      "organic": {
+        "mode": "organic",
+        "seedType": {
+          "en": "Arka Rakshak / Pusa Ruby Organic",
+          "kn": "ಅರ್ಕಾ ರಕ್ಷಕ್ / ಪೂಸಾ ರೂಬಿ"
+        },
+        "durationDays": 120,
+        "inputLevel": {
+          "en": "Moderate (Bio-control + Marigold trap)",
+          "kn": "ಮಧ್ಯಮ (ಸಾವಯವ + ಚೆಂಡು ಹೂವು)"
+        },
+        "expectedYield": {
+          "en": "40–52 t/ha residue-free tomato",
+          "kn": "40–52 ಟನ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Bio-Enriched Bed",
+              "kn": "ಸಾವಯವ ಮಡಿ ತಯಾರಿ"
+            },
+            "window": "Day 0–25",
+            "tasks": {
+              "en": "Plant 1 row marigold for every 16 tomato rows as fruit-borer trap.",
+              "kn": "ಪ್ರತಿ 16 ಸಾಲು ಟೊಮ್ಯಾಟೊಗೆ 1 ಸಾಲು ಚೆಂಡು ಹೂವು ಬಲೆ ಬೆಳೆ."
+            },
+            "nutritionWater": {
+              "en": "20 t FYM + Trichoderma + Neem cake",
+              "kn": "20 ಟನ್ FYM + ಟ್ರೈಕೋಡರ್ಮಾ + ಬೇವಿನ ಹಿಂಡಿ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Mulch & Bio-Sprays",
+              "kn": "ಮಲ್ಚಿಂಗ್ ಮತ್ತು ಜೈವಿಕ ಸಿಂಪಡಣೆ"
+            },
+            "window": "Day 26–55",
+            "tasks": {
+              "en": "Straw mulch + Pseudomonas (5 g/L) + neem oil (3 ml/L) every 12 days.",
+              "kn": "ಹುಲ್ಲಿನ ಮಲ್ಚಿಂಗ್ + ಸ್ಯೂಡೋಮೊನಾಸ್ + ಬೇವಿನ ಎಣ್ಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Vermicompost 3 t/ha + Panchagavya",
+              "kn": "ಎರೆಹುಳು ಗೊಬ್ಬರ + ಪಂಚಗವ್ಯ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Borer & Mite Guard",
+              "kn": "ಕೀಟ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 56–85",
+            "tasks": {
+              "en": "HaNPV/Bt spray for fruit borer; water jet + neem for mites.",
+              "kn": "ಕಾಯಿ ಕೊರಕಕ್ಕೆ HaNPV/Bt; ಬೇವಿನ ಎಣ್ಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Jeevamrutha drench every 15 days",
+              "kn": "ಪ್ರತಿ 15 ದಿನಕ್ಕೆ ಜೀವಾಮೃತ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Picking",
+              "kn": "ಕೊಯ್ಲು"
+            },
+            "window": "Day 86–120",
+            "tasks": {
+              "en": "Pick ripe fruits regularly; compost culls away from field.",
+              "kn": "ನಿಯಮಿತ ಕೊಯ್ಲು; ಕೊಳೆ ಹಣ್ಣು ಹೊಲದಿಂದ ದೂರ ಹಾಕಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      },
+      "low_input": {
+        "mode": "low_input",
+        "seedType": {
+          "en": "Arka Vikas / Determinate Local",
+          "kn": "ಅರ್ಕಾ ವಿಕಾಸ್"
+        },
+        "durationDays": 120,
+        "inputLevel": {
+          "en": "Low (Open-field bush crop)",
+          "kn": "ಕಡಿಮೆ (ಕಡಿಮೆ ಆಸರೆ)"
+        },
+        "expectedYield": {
+          "en": "28–36 t/ha",
+          "kn": "28–36 ಟನ್/ಹೆಕ್ಟೇರ್"
+        },
+        "stages": [
+          {
+            "stage": {
+              "en": "Furrow Transplanting",
+              "kn": "ಸಾಲು ನಾಟಿ"
+            },
+            "window": "Day 0–25",
+            "tasks": {
+              "en": "Determinate bush variety needs minimal staking; 75×45 cm.",
+              "kn": "ಕಡಿಮೆ ಎತ್ತರದ ತಳಿಗೆ ಕಡಿಮೆ ಆಸರೆ ಸಾಕು."
+            },
+            "nutritionWater": {
+              "en": "8 t FYM + 50% basal NPK",
+              "kn": "8 ಟನ್ FYM + ಅರ್ಧ ರಸಗೊಬ್ಬರ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Straw Mulch & Weeding",
+              "kn": "ಹುಲ್ಲಿನ ಹೊದಿಕೆ"
+            },
+            "window": "Day 26–55",
+            "tasks": {
+              "en": "Thick dry grass mulch cuts irrigation & stops soil blight splash.",
+              "kn": "ಒಣ ಹುಲ್ಲಿನ ಹೊದಿಕೆಯಿಂದ ನೀರು ಮತ್ತು ರೋಗ ರಕ್ಷಣೆ."
+            },
+            "nutritionWater": {
+              "en": "Single N+K top-dress at Day 35",
+              "kn": "35ನೇ ದಿನ ಒಮ್ಮೆ N+K"
+            }
+          },
+          {
+            "stage": {
+              "en": "Targeted Care",
+              "kn": "ಅಗತ್ಯ ರಕ್ಷಣೆ"
+            },
+            "window": "Day 56–85",
+            "tasks": {
+              "en": "Remove spotted lower leaves manually; spray neem/buttermilk.",
+              "kn": "ಮಚ್ಚೆ ಎಲೆ ತೆಗೆದು ಮಜ್ಜಿಗೆ/ಬೇವು ಸಿಂಪಡಿಸಿ."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          },
+          {
+            "stage": {
+              "en": "Harvest",
+              "kn": "ಕಟಾವು"
+            },
+            "window": "Day 86–120",
+            "tasks": {
+              "en": "3–4 bulk pickings for local market.",
+              "kn": "3–4 ಹಂತದ ಕೊಯ್ಲು."
+            },
+            "nutritionWater": {
+              "en": "None",
+              "kn": "ಏನೂ ಇಲ್ಲ"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

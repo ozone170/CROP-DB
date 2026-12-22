@@ -1,0 +1,1660 @@
+{
+  "Apple___Apple_scab": {
+    "id": "Apple___Apple_scab",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Apple",
+      "kn": "ಸೇಬು"
+    },
+    "diseaseName": {
+      "en": "Apple Scab",
+      "kn": "ಸೇಬು ಸ್ಕ್ಯಾಬ್ (ಕಲೆ ರೋಗ)"
+    },
+    "symptoms": {
+      "en": "Olive-green to dark velvety spots on upper and lower leaf surfaces, later turning brown-black and causing premature leaf drop.",
+      "kn": "ಎಲೆಗಳ ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಹಸಿರು ಅಥವಾ ಕಪ್ಪು ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಉದುರುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Collect and compost/destroy fallen infected leaves to break fungal carryover.",
+        "Spray 3% neem oil emulsion or potassium bicarbonate solution during wet spring weather.",
+        "Prune canopy to improve sunlight and airflow."
+      ],
+      "kn": [
+        "ರೋಗಗ್ರಸ್ತ ಬಿದ್ದ ಎಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ನಾಶಪಡಿಸಿ.",
+        "ತೇವಾಂಶದ ವಾತಾವರಣದಲ್ಲಿ ಶೇ.3 ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ.",
+        "ಗಾಳಿ ಮತ್ತು ಸೂರ್ಯನ ಬೆಳಕು ಬೀಳುವಂತೆ ಕತ್ತರಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Plant scab-resistant cultivars and avoid overhead sprinkler irrigation.",
+        "Prune annually for open canopy airflow."
+      ],
+      "kn": [
+        "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ ಮತ್ತು ಮೇಲ್ಮೈ ನೀರಾವರಿ ತಪ್ಪಿಸಿ.",
+        "ಪ್ರತಿ ವರ್ಷ ಗಾಳಿಯಾಡುವಂತೆ ಕೊಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Captan or Mancozeb (protectant) or Myclobutanil. Confirm exact dosage and PHI with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕ್ಯಾಪ್ಟಾನ್ ಅಥವಾ ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಸ್ಥಳೀಯ KVK / ತೋಟಗಾರಿಕೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Apple___Black_rot": {
+    "id": "Apple___Black_rot",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Apple",
+      "kn": "ಸೇಬು"
+    },
+    "diseaseName": {
+      "en": "Black Rot (Frogeye Leaf Spot)",
+      "kn": "ಕಪ್ಪು ಕೊಳೆ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Small purple flecks enlarging into circular brown lesions with purple margins ('frogeye' pattern) on leaves.",
+      "kn": "ಎಲೆಗಳ ಮೇಲೆ ನೇರಳೆ ಅಂಚಿನೊಂದಿಗೆ ಕಂದು ಬಣ್ಣದ ವೃತ್ತಾಕಾರದ 'ಕಪ್ಪೆ ಕಣ್ಣಿನ' ಮಚ್ಚೆಗಳು ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Prune out dead wood, cankers, and mummified fruits from trees.",
+        "Apply neem oil + copper soap spray at bud-break.",
+        "Maintain orchard floor sanitation."
+      ],
+      "kn": [
+        "ಒಣಗಿದ ಕೊಂಬೆಗಳು ಮತ್ತು ಒಣ ಹಣ್ಣುಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ.",
+        "ಬೇವಿನ ಎಣ್ಣೆ ಮತ್ತು ಸಾವಯವ ತಾಮ್ರದ ದ್ರಾವಣ ಸಿಂಪಡಿಸಿ.",
+        "ತೋಟವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Remove mummified fruit and dead twigs during winter pruning.",
+        "Prevent bark wounds from tools."
+      ],
+      "kn": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಒಣ ಹಣ್ಣುಗಳು ಮತ್ತು ಕತ್ತರಿಸಿದ ಕೊಂಬೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.",
+        "ತೊಗಟೆಗೆ ಗಾಯವಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Captan or Thiophanate-methyl or Strobilurin fungicides. Confirm exact dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕ್ಯಾಪ್ಟಾನ್ ಅಥವಾ ಥಿಯೋಫನೇಟ್-ಮೀಥೈಲ್. ನಿಖರ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Apple___Cedar_apple_rust": {
+    "id": "Apple___Cedar_apple_rust",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Apple",
+      "kn": "ಸೇಬು"
+    },
+    "diseaseName": {
+      "en": "Cedar Apple Rust",
+      "kn": "ಸೀಡರ್ ಆಪಲ್ ತುಕ್ಕು ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Bright yellow-orange spots on upper leaf surfaces that develop tiny black dots and tube-like structures underneath.",
+      "kn": "ಎಲೆಗಳ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಹಳದಿ-ಕಿತ್ತಳೆ ಬಣ್ಣದ ಮಚ್ಚೆಗಳು ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಚುಕ್ಕೆಗಳು ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Remove nearby juniper/cedar galls within 300m if practical.",
+        "Apply wettable sulfur or neem oil spray early in leaf expansion.",
+        "Remove heavily rusted leaves early."
+      ],
+      "kn": [
+        "ಹತ್ತಿರದ ಜುನಿಪರ್/ಸೀಡರ್ ಗಂಟುಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.",
+        "ಎಲೆ ಚಿಗುರುವ ಹಂತದಲ್ಲಿ ಗಂಧಕ (ಸಲ್ಫರ್) ಅಥವಾ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ.",
+        "ತೀವ್ರ ಬಾಧಿತ ಎಲೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Choose rust-resistant apple varieties.",
+        "Avoid planting near alternate cedar/juniper hosts."
+      ],
+      "kn": [
+        "ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ಸೇಬು ತಳಿಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+        "ಪರ್ಯಾಯ ಆತಿಥೇಯ ಗಿಡಗಳ ಹತ್ತಿರ ನೆಡಬೇಡಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Myclobutanil or Mancozeb at pink-bud through petal fall. Confirm dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಮೈಕ್ಲೋಬ್ಯುಟಾನಿಲ್ ಅಥವಾ ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣವನ್ನು ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ."
+    }
+  },
+  "Apple___healthy": {
+    "id": "Apple___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Apple",
+      "kn": "ಸೇಬು"
+    },
+    "diseaseName": {
+      "en": "Healthy Apple Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಸೇಬು ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Blueberry___healthy": {
+    "id": "Blueberry___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Blueberry",
+      "kn": "ಬ್ಲೂಬೆರಿ"
+    },
+    "diseaseName": {
+      "en": "Healthy Blueberry Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಬ್ಲೂಬೆರಿ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "id": "Cherry_(including_sour)___Powdery_mildew",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Cherry",
+      "kn": "ಚೆರಿ"
+    },
+    "diseaseName": {
+      "en": "Powdery Mildew",
+      "kn": "ಬೂದಿ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "White powdery fungal growth on young leaves and shoot tips, causing upward leaf curling and stunted shoots.",
+      "kn": "ಎಳೆಯ ಎಲೆಗಳು ಮತ್ತು ಕುಡಿಗಳ ಮೇಲೆ ಬಿಳಿ ಬೂದಿ போன்ற ಪುಡಿ ಕಾಣಿಸಿ ಎಲೆಗಳು ಸುರುಳಿಯಾಗುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Spray diluted sour buttermilk (1:10) or potassium bicarbonate.",
+        "Apply neem oil (3 ml/L) in cool evening hours.",
+        "Prune shaded water sprouts to reduce humidity."
+      ],
+      "kn": [
+        "ಹುಳಿ ಮಜ್ಜಿಗೆ (1:10) ಅಥವಾ ಪೊಟ್ಯಾಸಿಯಮ್ ಬೈಕಾರ್ಬನೇಟ್ ಸಿಂಪಡಿಸಿ.",
+        "ಸಂಜೆ ವೇಳೆ ಬೇವಿನ ಎಣ್ಣೆ (3 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+        "ಗಾಳಿಯಾಡುವಂತೆ ಒತ್ತಾದ ಕೊಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Avoid excess nitrogen fertilizer that triggers soft succulent shoots.",
+        "Ensure good air circulation and morning sun."
+      ],
+      "kn": [
+        "ಅತಿಯಾದ ಸಾರಜನಕ ಗೊಬ್ಬರ ಬಳಸಬೇಡಿ.",
+        "ಬೆಳಗಿನ ಸೂರ್ಯನ ಬೆಳಕು ಮತ್ತು ಗಾಳಿ ಸಂಚಾರ ಇರುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Wettable Sulfur, Hexaconazole, or Trifloxystrobin. Confirm dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ವೆಟಬಲ್ ಸಲ್ಫರ್ ಅಥವಾ ಹೆಕ್ಸಾಕೊನಜೋಲ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Cherry_(including_sour)___healthy": {
+    "id": "Cherry_(including_sour)___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Cherry",
+      "kn": "ಚೆರಿ"
+    },
+    "diseaseName": {
+      "en": "Healthy Cherry Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಚೆರಿ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "id": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "cropId": "maize",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Maize (Corn)",
+      "kn": "ಮೆಕ್ಕೆಜೋಳ"
+    },
+    "diseaseName": {
+      "en": "Gray Leaf Spot (Cercospora)",
+      "kn": "ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Long, narrow, rectangular tan-to-gray lesions bounded cleanly by leaf veins on lower leaves first, progressing upward.",
+      "kn": "ಮೊದಲು ಕೆಳಗಿನ ಎಲೆಗಳಲ್ಲಿ ನರಗಳ ನಡುವೆ ಉದ್ದನೆಯ ಆಯತಾಕಾರದ ಬೂದು-ಕಂದು ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Deep-plow crop residue after harvest to bury overwintering fungus.",
+        "Spray Trichoderma viride or Pseudomonas fluorescens (5 g/L) at early onset.",
+        "Apply fermented panchagavya or neem extract to boost foliar resilience."
+      ],
+      "kn": [
+        "ಕೊಯ್ಲಿನ ನಂತರ ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ಆಳವಾಗಿ ಉಳುಮೆ ಮಾಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಿಸಿ.",
+        "ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಟ್ರೈಕೋಡರ್ಮಾ ಅಥವಾ ಸ್ಯೂಡೋಮೊನಾಸ್ (5 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+        "ನೀಮ್ ಸಾರ ಅಥವಾ ಪಂಚಗವ್ಯ ಸಿಂಪಡಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Rotate maize with non-host pulses like soybean or chickpea.",
+        "Use tolerant hybrids and maintain 60×20 cm spacing for airflow."
+      ],
+      "kn": [
+        "ಸೋಯಾಬೀನ್ ಅಥವಾ ಕಡಲೆಯೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ರೋಗ ನಿರೋಧಕ ಹೈಬ್ರಿಡ್ ಮತ್ತು ಸರಿಯಾದ ಅಂತರ (60×20 ಸೆಂ.ಮೀ) ಕಾಯ್ದುಕೊಳ್ಳಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Azoxystrobin + Propiconazole or Mancozeb at tasseling if >10% lower leaf area is affected. Confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್ + ಪ್ರೊಪಿಕೊನಜೋಲ್ ಅಥವಾ ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣವನ್ನು ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯಿಂದ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Corn_(maize)___Common_rust_": {
+    "id": "Corn_(maize)___Common_rust_",
+    "cropId": "maize",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Maize (Corn)",
+      "kn": "ಮೆಕ್ಕೆಜೋಳ"
+    },
+    "diseaseName": {
+      "en": "Common Rust",
+      "kn": "ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Small, elongated cinnamon-brown pustules scattered on both upper and lower leaf surfaces that rupture to release rusty spores.",
+      "kn": "ಎಲೆಗಳ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ದಾಲ್ಚಿನ್ನಿ-ಕಂದು ಬಣ್ಣದ ಉಬ್ಬಿದ ತುಕ್ಕು ಗುಳ್ಳೆಗಳು ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Apply wettable sulfur or neem seed kernel extract (NSKE 5%) at early pustule stage.",
+        "Spray Bacillus subtilis / Pseudomonas fluorescens bio-fungicide.",
+        "Avoid excessive nitrogen top-dressing during humid spells."
+      ],
+      "kn": [
+        "ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ 5% ಬೇವಿನ ಬೀಜದ ಕಷಾಯ (NSKE) ಅಥವಾ ಗಂಧಕ ಸಿಂಪಡಿಸಿ.",
+        "ಬ್ಯಾಸಿಲಸ್ ಸಬ್ಟಿಲಿಸ್ / ಸ್ಯೂಡೋಮೊನಾಸ್ ಜೈವಿಕ ಶಿಲೀಂಧ್ರನಾಶಕ ಬಳಸಿ.",
+        "ತೇವಾಂಶದ ಸಮಯದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಯೂರಿಯಾ ತಪ್ಪಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Grow rust-tolerant maize hybrids suited for Kharif/Rabi in Belagavi.",
+        "Sow timely at onset of monsoon to escape peak spore buildup."
+      ],
+      "kn": [
+        "ಬೆಳಗಾವಿಗೆ ಸೂಕ್ತವಾದ ತುಕ್ಕು ನಿರೋಧಕ ಮೆಕ್ಕೆಜೋಳ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ.",
+        "ಮಳೆಗಾಲದ ಆರಂಭದಲ್ಲೇ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಬಿತ್ತನೆ ಮಾಡಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Mancozeb or Propiconazole / Tebuconazole if pustules spread above ear leaf. Confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ಪ್ರೊಪಿಕೊನಜೋಲ್. ನಿಖರ ಪ್ರಮಾಣವನ್ನು ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ."
+    }
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "id": "Corn_(maize)___Northern_Leaf_Blight",
+    "cropId": "maize",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Maize (Corn)",
+      "kn": "ಮೆಕ್ಕೆಜೋಳ"
+    },
+    "diseaseName": {
+      "en": "Northern Leaf Blight",
+      "kn": "ಉತ್ತರ ಎಲೆ ಕಮರು ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Large, cigar-shaped (elliptical) grayish-green to tan lesions (5–15 cm long) across leaf blades that coalesce and blight whole leaves.",
+      "kn": "ಎಲೆಗಳ ಮೇಲೆ ಸಿಗಾರ್ ಆಕಾರದ ದೊಡ್ಡ (5–15 ಸೆಂ.ಮೀ) ಬೂದು-ಹಸಿರು ಅಥವಾ ಕಂದು ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿ ಎಲೆ ಒಣಗುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Incorporate or compost infected stover promptly post-harvest.",
+        "Spray Trichoderma harzianum or Pseudomonas fluorescens at knee-high stage.",
+        "Apply balanced potash (wood ash / MOP) to strengthen leaf tissue."
+      ],
+      "kn": [
+        "ಕೊಯ್ಲಿನ ನಂತರ ರೋಗಗ್ರಸ್ತ ದಂಟುಗಳನ್ನು ತಕ್ಷಣ ಮಣ್ಣಿನಲ್ಲಿ ಕೊಳೆಯಿಸಿ.",
+        "ಮೊಣಕಾಲು ಎತ್ತರದ ಹಂತದಲ್ಲಿ ಟ್ರೈಕೋಡರ್ಮಾ ಅಥವಾ ಸ್ಯೂಡೋಮೊನಾಸ್ ಸಿಂಪಡಿಸಿ.",
+        "ಎಲೆ ಬಲಪಡಿಸಲು ಸಮತೋಲಿತ ಪೊಟ್ಯಾಷ್ ನೀಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Rotate away from maize for 1–2 seasons with soybean or groundnut.",
+        "Plant resistant hybrids and avoid dense over-population."
+      ],
+      "kn": [
+        "ಸೋಯಾಬೀನ್ ಅಥವಾ ಶೇಂಗಾದೊಂದಿಗೆ 1–2 ಹಂಗಾಮು ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆದು ಅತಿಯಾದ ಗಿಡ ಸಾಂದ್ರತೆ ತಪ್ಪಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Mancozeb, Carbendazim + Mancozeb, or Azoxystrobin. Confirm exact dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್. ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Corn_(maize)___healthy": {
+    "id": "Corn_(maize)___healthy",
+    "cropId": "maize",
+    "isHealthy": true,
+    "cropName": {
+      "en": "Maize (Corn)",
+      "kn": "ಮೆಕ್ಕೆಜೋಳ"
+    },
+    "diseaseName": {
+      "en": "Healthy Maize (Corn) Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಮೆಕ್ಕೆಜೋಳ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Grape___Black_rot": {
+    "id": "Grape___Black_rot",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Grape",
+      "kn": "ದ್ರಾಕ್ಷಿ"
+    },
+    "diseaseName": {
+      "en": "Grape Black Rot",
+      "kn": "ದ್ರಾಕ್ಷಿ ಕಪ್ಪು ಕೊಳೆ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Circular reddish-brown leaf spots with dark borders and tiny black fruiting bodies (pycnidia) arranged in a ring.",
+      "kn": "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚಿನ ಕೆಂಪು-ಕಂದು ವೃತ್ತಾಕಾರದ ಮಚ್ಚೆಗಳು ಮತ್ತು ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Remove infected mummified berries and spotted leaves immediately.",
+        "Prune canopy for rapid morning drying and air movement.",
+        "Spray neem oil + potassium bicarbonate or Bordeaux mixture (organic-approved)."
+      ],
+      "kn": [
+        "ರೋಗಪೀಡಿತ ಒಣ ಹಣ್ಣು ಮತ್ತು ಮಚ್ಚೆ ಎಲೆಗಳನ್ನು ತಕ್ಷಣ ತೆಗೆದುಹಾಕಿ.",
+        "ಬೆಳಗಿನ ತೇವಾಂಶ ಬೇಗ ಆರುವಂತೆ ಬಳ್ಳಿಗಳನ್ನು ಕತ್ತರಿಸಿ.",
+        "ಬೋರ್ಡೋ ದ್ರಾವಣ ಅಥವಾ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Practice clean pruning and weed control beneath trellises.",
+        "Avoid overhead irrigation late in the day."
+      ],
+      "kn": [
+        "ಪಂದಲ್ ಕೆಳಗೆ ಕಳೆ ತೆಗೆದು ಸ್ವಚ್ಛವಾಗಿಡಿ.",
+        "ಸಂಜೆ ವೇಳೆ ಮೇಲ್ಮೈ ನೀರಾವರಿ ತಪ್ಪಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Mancozeb, Myclobutanil, or Copper oxychloride. Confirm exact dosage and PHI with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "id": "Grape___Esca_(Black_Measles)",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Grape",
+      "kn": "ದ್ರಾಕ್ಷಿ"
+    },
+    "diseaseName": {
+      "en": "Esca (Black Measles)",
+      "kn": "ಎಸ್ಕಾ (ಕಪ್ಪು ದಡಾರ) ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Interveinal yellow or reddish-brown 'tiger-stripe' scorching between leaf veins, often followed by sudden vine wilting.",
+      "kn": "ಎಲೆಯ ನರಗಳ ನಡುವೆ ಹಳದಿ ಅಥವಾ ಕೆಂಪು-ಕಂದು 'ಹುಲಿ ಪಟ್ಟೆ' ರೀತಿಯ ಸುಟ್ಟ ಗುರುತುಗಳು ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Prune out dead cordons/wood well below discolored vascular streaks.",
+        "Seal large pruning cuts immediately with Trichoderma-enriched paste or neem paste.",
+        "Improve soil organic matter and drainage."
+      ],
+      "kn": [
+        "ಒಳಭಾಗದಲ್ಲಿ ಕಪ್ಪಾದ ಕೊಂಬೆಗಳನ್ನು ಆರೋಗ್ಯಕರ ಭಾಗದವರೆಗೆ ಕತ್ತರಿಸಿ.",
+        "ಕತ್ತರಿಸಿದ ಗಾಯಗಳಿಗೆ ಟ್ರೈಕೋಡರ್ಮಾ ಪೇಸ್ಟ್ ಹಚ್ಚಿ.",
+        "ಮಣ್ಣಿನ ಸಾವಯವ ಅಂಶ ಮತ್ತು ಬಸಿದುಹೋಗುವಿಕೆ ಸುಧಾರಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Prune during dry weather only and disinfect secateurs between vines.",
+        "Avoid large pruning wounds on old wood."
+      ],
+      "kn": [
+        "ಒಣ ಹವಾಮಾನದಲ್ಲಿ ಮಾತ್ರ ಕತ್ತರಿಸಿ ಮತ್ತು ಕತ್ತರಿಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+        "ಹಳೆಯ ಕಾಂಡದ ಮೇಲೆ ದೊಡ್ಡ ಗಾಯಗಳಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No curative chemical spray exists once trunk wood is colonized; protect fresh pruning wounds (consult local KVK / Horticulture Officer for approved wound protectants).",
+      "kn": "ಕಾಂಡದ ಒಳಗೆ ಹರಡಿದ ನಂತರ ಸಂಪೂರ್ಣ ರಾಸಾಯನಿಕ ನಿವಾರಣೆ ಇಲ್ಲ; ಕತ್ತರಿಸಿದ ಗಾಯಗಳ ರಕ್ಷಣೆಗೆ ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "id": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Grape",
+      "kn": "ದ್ರಾಕ್ಷಿ"
+    },
+    "diseaseName": {
+      "en": "Leaf Blight (Isariopsis Leaf Spot)",
+      "kn": "ದ್ರಾಕ್ಷಿ ಎಲೆ ಕಮರು ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Irregular dark reddish-brown to dull black spots on mature leaves with yellow halos, leading to premature defoliation.",
+      "kn": "ಬಲಿತ ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ಅಂಚಿನೊಂದಿಗೆ ಅನಿಯಮಿತ ಕಡು ಕಂದು/ಕಪ್ಪು ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿ ಎಲೆ ಉದುರುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Collect and burn/compost fallen blighted leaves.",
+        "Spray neem oil (3 ml/L) or Pseudomonas fluorescens.",
+        "Maintain balanced potassium nutrition."
+      ],
+      "kn": [
+        "ಉದುರಿದ ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ನಾಶಪಡಿಸಿ.",
+        "ಬೇವಿನ ಎಣ್ಣೆ (3 ಮಿ.ಲೀ/ಲೀ) ಅಥವಾ ಸ್ಯೂಡೋಮೊನಾಸ್ ಸಿಂಪಡಿಸಿ.",
+        "ಸಮತೋಲಿತ ಪೊಟ್ಯಾಷ್ ಪೋಷಣೆ ನೀಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Train canopy openly and avoid prolonged leaf wetness.",
+        "Apply preventive post-pruning sanitation sprays."
+      ],
+      "kn": [
+        "ಬಳ್ಳಿಗಳಲ್ಲಿ ಗಾಳಿಯಾಡುವಂತೆ ತರಬೇತಿ ನೀಡಿ.",
+        "ಕತ್ತರಿಸಿದ ನಂತರ ಸ್ವಚ್ಛತಾ ಕ್ರಮ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Copper oxychloride, Mancozeb, or Chlorothalonil. Confirm dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ ಅಥವಾ ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣವನ್ನು ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ."
+    }
+  },
+  "Grape___healthy": {
+    "id": "Grape___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Grape",
+      "kn": "ದ್ರಾಕ್ಷಿ"
+    },
+    "diseaseName": {
+      "en": "Healthy Grape Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ದ್ರಾಕ್ಷಿ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "id": "Orange___Haunglongbing_(Citrus_greening)",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Citrus / Orange",
+      "kn": "ಕಿತ್ತಳೆ / ನಿಂಬೆ ಜಾತಿ"
+    },
+    "diseaseName": {
+      "en": "Huanglongbing (Citrus Greening)",
+      "kn": "ಸಿಟ್ರಸ್ ಗ್ರೀನಿಂಗ್ (ಹಳದಿ ಎಲೆ ರೋಗ)"
+    },
+    "symptoms": {
+      "en": "Asymmetrical blotchy yellow mottling across leaf halves (distinct from symmetrical zinc deficiency), stunted twigs, and small lopsided bitter fruit.",
+      "kn": "ಎಲೆಯ ಎರಡೂ ಅರ್ಧಗಳಲ್ಲಿ ಅಸಮ ಹಳದಿ ಮಚ್ಚೆಗಳು, ಕುಂಠಿತ ಬೆಳವಣಿಗೆ ಮತ್ತು ಸಣ್ಣ ಕಹಿ ಹಣ್ಣುಗಳು ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Control Asian citrus psyllid vectors using yellow sticky traps and neem oil (5 ml/L).",
+        "Apply foliar zinc/boron + vermicompost extract to ease stress symptoms.",
+        "Remove severely infected non-productive trees to protect healthy orchard."
+      ],
+      "kn": [
+        "ರೋಗ ಹರಡುವ ಸಿಟ್ರಸ್ ಸಿಲ್ಲಾ ಕೀಟ ನಿಯಂತ್ರಣಕ್ಕೆ ಹಳದಿ ಅಂಟು ಬಲೆ ಮತ್ತು ಬೇವಿನ ಎಣ್ಣೆ ಬಳಸಿ.",
+        "ಎರೆಹುಳು ಗೊಬ್ಬರ ಸಾರ ಮತ್ತು ಜಿಂಕ್/ಬೋರಾನ್ ಪೋಷಣೆ ನೀಡಿ.",
+        "ತೀವ್ರ ಬಾಧಿತ ಮರಗಳನ್ನು ತೆಗೆದು ಉಳಿದ ತೋಟ ರಕ್ಷಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Use certified disease-free nursery saplings only.",
+        "Monitor and suppress psyllid nymphs during every new flush."
+      ],
+      "kn": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ನರ್ಸರಿ ಸಸಿಗಳನ್ನು ಮಾತ್ರ ನೆಡಿ.",
+        "ಪ್ರತಿ ಹೊಸ ಚಿಗುರಿನ ಸಮಯದಲ್ಲಿ ಸಿಲ್ಲಾ ಕೀಟ ನಿಯಂತ್ರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No cure for the bacterium; vector control uses active ingredients like Imidacloprid or Thiamethoxam during flush. Confirm exact guidance with local KVK / Horticulture Officer.",
+      "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾಕ್ಕೆ ನೇರ ಚಿಕಿತ್ಸೆ ಇಲ್ಲ; ಕೀಟ ನಿಯಂತ್ರಣಕ್ಕೆ ಸ್ಥಳೀಯ KVK / ತೋಟಗಾರಿಕೆ ಅಧಿಕಾರಿಯ ಸಲಹೆಯಂತೆ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ."
+    }
+  },
+  "Peach___Bacterial_spot": {
+    "id": "Peach___Bacterial_spot",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Peach",
+      "kn": "ಪೀಚ್"
+    },
+    "diseaseName": {
+      "en": "Bacterial Spot",
+      "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Small angular water-soaked spots on leaves that turn purple-brown, dry out, and drop out leaving 'shot-hole' perforations.",
+      "kn": "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ತುಂಬಿದ ಕೋನೀಯ ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿ ನಂತರ ರಂಧ್ರಗಳಂತೆ (ಶಾಟ್-ಹೋಲ್) ಉದುರುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Avoid working in wet foliage to stop bacterial spread.",
+        "Apply compost tea and neem-copper soap preventive sprays.",
+        "Keep soil nitrogen balanced—excess N increases susceptibility."
+      ],
+      "kn": [
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ.",
+        "ಸಾವಯವ ತಾಮ್ರ ಅಥವಾ ಬೇವಿನ ದ್ರಾವಣ ಸಿಂಪಡಿಸಿ.",
+        "ಅತಿಯಾದ ಸಾರಜನಕ ಗೊಬ್ಬರ ತಪ್ಪಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Plant windbreaks to reduce wind-driven sand abrasion and rain splash.",
+        "Select resistant cultivars."
+      ],
+      "kn": [
+        "ಗಾಳಿ ಮತ್ತು ಮಳೆ ಹನಿ ಸಿಂಪಡಣೆ ತಡೆಯಲು ಗಾಳಿ ತಡೆ ಮರಗಳನ್ನು ಬೆಳೆಯಿರಿ.",
+        "ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Copper hydroxide / Copper oxychloride or Oxytetracycline (where locally permitted). Confirm dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕಾಪರ್ ಹೈಡ್ರಾಕ್ಸೈಡ್ ಅಥವಾ ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ."
+    }
+  },
+  "Peach___healthy": {
+    "id": "Peach___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Peach",
+      "kn": "ಪೀಚ್"
+    },
+    "diseaseName": {
+      "en": "Healthy Peach Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಪೀಚ್ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "id": "Pepper,_bell___Bacterial_spot",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Bell Pepper (Capsicum)",
+      "kn": "ದೊಣ್ಣಮೆಣಸಿನಕಾಯಿ"
+    },
+    "diseaseName": {
+      "en": "Bacterial Leaf Spot",
+      "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Small water-soaked circular spots on undersides of leaves turning dark brown-black with yellow halos, causing heavy leaf drop.",
+      "kn": "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ನೀರು ತುಂಬಿದ ಚುಕ್ಕೆಗಳು ಕಪ್ಪು-ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಹಳದಿ ಅಂಚು ಕಾಣಿಸಿ ಎಲೆ ಉದುರುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Treat seeds in hot water (50°C for 25 min) or Pseudomonas fluorescens slurry before sowing.",
+        "Spray fermented buttermilk (1:10) or garlic-neem extract.",
+        "Remove severely infected lower leaves and mulch soil to block splash."
+      ],
+      "kn": [
+        "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೀಜವನ್ನು ಸ್ಯೂಡೋಮೊನಾಸ್ ದ್ರಾವಣದಿಂದ ಉಪಚರಿಸಿ.",
+        "ಹುಳಿ ಮಜ್ಜಿಗೆ (1:10) ಅಥವಾ ಬೆಳ್ಳುಳ್ಳಿ-ಬೇವಿನ ಸಾರ ಸಿಂಪಡಿಸಿ.",
+        "ಮಣ್ಣಿನ ಹನಿ ಸಿಂಪಡಣೆ ತಡೆಯಲು ಮಲ್ಚಿಂಗ್ ಮಾಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Rotate away from tomato/chilli/capsicum for 2–3 years.",
+        "Use drip irrigation instead of overhead sprinklers."
+      ],
+      "kn": [
+        "ಟೊಮ್ಯಾಟೊ/ಮೆಣಸಿನಕಾಯಿ ಕುಟುಂಬದ ಬೆಳೆಗಳೊಂದಿಗೆ 2–3 ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Copper oxychloride + Streptocycline (where recommended) or Copper hydroxide + Mancozeb. Confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ + ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Pepper,_bell___healthy": {
+    "id": "Pepper,_bell___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Bell Pepper (Capsicum)",
+      "kn": "ದೊಣ್ಣಮೆಣಸಿನಕಾಯಿ"
+    },
+    "diseaseName": {
+      "en": "Healthy Bell Pepper (Capsicum) Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ದೊಣ್ಣಮೆಣಸಿನಕಾಯಿ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Potato___Early_blight": {
+    "id": "Potato___Early_blight",
+    "cropId": "potato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Potato",
+      "kn": "ಆಲೂಗಡ್ಡೆ"
+    },
+    "diseaseName": {
+      "en": "Potato Early Blight (Alternaria)",
+      "kn": "ಆಲೂಗಡ್ಡೆ ಮುಂಗಾರು ಅಂಗಮಾರಿ (ಆರಂಭಿಕ ಕಮರು)"
+    },
+    "symptoms": {
+      "en": "Dark brown circular lesions with distinct concentric 'target-board' rings on older lower leaves, surrounded by yellow halos.",
+      "kn": "ಹಳೆಯ ಕೆಳಗಿನ ಎಲೆಗಳ ಮೇಲೆ ಗುರಿ ಹಲಗೆಯಂತಹ (ಕೇಂದ್ರೀಕೃತ ವೃತ್ತಗಳು) ಕಡು ಕಂದು ಮಚ್ಚೆಗಳು ಹಳದಿ ಅಂಚಿನೊಂದಿಗೆ ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Spray Trichoderma viride or Pseudomonas fluorescens (5 g/L) weekly in humid weather.",
+        "Apply 5% NSKE (neem seed kernel extract) or baking soda + neem oil spray.",
+        "Maintain adequate nitrogen and potassium so plants do not senesce early."
+      ],
+      "kn": [
+        "ತೇವಾಂಶದ ವಾತಾವರಣದಲ್ಲಿ ಟ್ರೈಕೋಡರ್ಮಾ ಅಥವಾ ಸ್ಯೂಡೋಮೊನಾಸ್ (5 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+        "5% ಬೇವಿನ ಬೀಜದ ಕಷಾಯ (NSKE) ಸಿಂಪಡಿಸಿ.",
+        "ಗಿಡಗಳು ಬಲವಾಗಿರಲು ಸಮತೋಲಿತ ಸಾರಜನಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ನೀಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Rotate potato with maize, jowar, or pulses every 2–3 years.",
+        "Destroy volunteer potato plants and crop debris after harvest."
+      ],
+      "kn": [
+        "ಮೆಕ್ಕೆಜೋಳ, ಜೋಳ ಅಥವಾ ದ್ವಿದಳ ಧಾನ್ಯಗಳೊಂದಿಗೆ 2–3 ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ನಾಶಪಡಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Mancozeb, Chlorothalonil, or Azoxystrobin / Difenoconazole. Confirm exact dosage and PHI with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಮ್ಯಾಂಕೋಜೆಬ್, ಕ್ಲೋರೋಥಲೋನಿಲ್ ಅಥವಾ ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Potato___Late_blight": {
+    "id": "Potato___Late_blight",
+    "cropId": "potato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Potato",
+      "kn": "ಆಲೂಗಡ್ಡೆ"
+    },
+    "diseaseName": {
+      "en": "Potato Late Blight (Phytophthora)",
+      "kn": "ಆಲೂಗಡ್ಡೆ ಹಿಂಗಾರು ಅಂಗಮಾರಿ (ತಡವಾದ ಕಮರು)"
+    },
+    "symptoms": {
+      "en": "Irregular water-soaked pale-to-dark green blotches near leaf tips/margins that turn black rapidly, with white cottony mold underneath in cool damp mornings.",
+      "kn": "ಎಲೆಯ ತುದಿ ಮತ್ತು ಅಂಚುಗಳಲ್ಲಿ ನೀರು ತುಂಬಿದ ಕಪ್ಪು ಮಚ್ಚೆಗಳು ವೇಗವಾಗಿ ಹರಡಿ, ತೇವವಾದ ಬೆಳಗ್ಗೆ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬೂಷ್ಟು ಕಾಣಿಸುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Remove and destroy first infected leaves/plants immediately to stop field-wide spread.",
+        "Hill up soil ridges well to protect tubers from rain-washed spores.",
+        "Spray Bordeaux mixture (1%) or Trichoderma + neem preventive in cool misty weather."
+      ],
+      "kn": [
+        "ಮೊದಲು ಕಂಡ ರೋಗಪೀಡಿತ ಎಲೆ/ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ನಾಶಪಡಿಸಿ.",
+        "ಗೆಡ್ಡೆಗಳಿಗೆ ಸೋಂಕು ತಗುಲದಂತೆ ಬುಡಕ್ಕೆ ಮಣ್ಣು ಏರಿಸಿ.",
+        "ತಂಪು ಮಂಜಿನ ವಾತಾವರಣದಲ್ಲಿ ಬೋರ್ಡೋ ದ್ರಾವಣ (1%) ಸಿಂಪಡಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Use certified disease-free seed tubers only.",
+        "Avoid evening irrigation and plant with wide row spacing for fast drying."
+      ],
+      "kn": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬಿತ್ತನೆ ಆಲೂಗಡ್ಡೆ ಮಾತ್ರ ಬಳಸಿ.",
+        "ಸಂಜೆ ನೀರಾವರಿ ತಪ್ಪಿಸಿ ಮತ್ತು ಸಾಲುಗಳ ನಡುವೆ ಉತ್ತಮ ಅಂತರ ಇರಲಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Cymoxanil + Mancozeb, Metalaxyl-M + Mancozeb, or Dimethomorph. Act fast during cloudy/rainy spells; confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಸೈಮೊಕ್ಸಾನಿಲ್ + ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ಮೆಟಾಲಾಕ್ಸಿಲ್-M + ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Potato___healthy": {
+    "id": "Potato___healthy",
+    "cropId": "potato",
+    "isHealthy": true,
+    "cropName": {
+      "en": "Potato",
+      "kn": "ಆಲೂಗಡ್ಡೆ"
+    },
+    "diseaseName": {
+      "en": "Healthy Potato Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಆಲೂಗಡ್ಡೆ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Raspberry___healthy": {
+    "id": "Raspberry___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Raspberry",
+      "kn": "ರಾಸ್ಪ್‌ಬೆರಿ"
+    },
+    "diseaseName": {
+      "en": "Healthy Raspberry Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ರಾಸ್ಪ್‌ಬೆರಿ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Soybean___healthy": {
+    "id": "Soybean___healthy",
+    "cropId": "soybean",
+    "isHealthy": true,
+    "cropName": {
+      "en": "Soybean",
+      "kn": "ಸೋಯಾಬೀನ್"
+    },
+    "diseaseName": {
+      "en": "Healthy Soybean Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಸೋಯಾಬೀನ್ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Squash___Powdery_mildew": {
+    "id": "Squash___Powdery_mildew",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Squash / Pumpkin",
+      "kn": "ಕುಂಬಳಕಾಯಿ"
+    },
+    "diseaseName": {
+      "en": "Powdery Mildew",
+      "kn": "ಕುಂಬಳ ಬೂದಿ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Talcum-like white powdery patches on upper and lower leaf surfaces and petioles, causing leaves to yellow and dry early.",
+      "kn": "ಎಲೆಗಳ ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಪುಡಿಯಂತಹ ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಒಣಗುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Spray diluted milk/buttermilk (1:10 in water) or baking soda + neem oil.",
+        "Apply wettable sulfur in early morning/evening (avoid >32°C heat).",
+        "Remove oldest shaded leaves at the base."
+      ],
+      "kn": [
+        "ಹಾಲು ಅಥವಾ ಮಜ್ಜಿಗೆ (1:10 ನೀರಿನಲ್ಲಿ) ಅಥವಾ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ.",
+        "ತಂಪಾದ ವೇಳೆಯಲ್ಲಿ ವೆಟಬಲ್ ಗಂಧಕ ಸಿಂಪಡಿಸಿ (>32°C ಬಿಸಿಲಲ್ಲಿ ಬೇಡ).",
+        "ಬುಡದ ಹಳೆಯ ಎಲೆಗಳನ್ನು ತೆಗೆಯಿರಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Provide wide spacing and full sunlight.",
+        "Choose powdery-mildew tolerant varieties."
+      ],
+      "kn": [
+        "ಸಾಕಷ್ಟು ಅಂತರ ಮತ್ತು ಪೂರ್ಣ ಸೂರ್ಯನ ಬೆಳಕು ಸಿಗುವಂತೆ ನೆಡಿ.",
+        "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Wettable Sulfur, Myclobutanil, or Azoxystrobin. Confirm dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ವೆಟಬಲ್ ಸಲ್ಫರ್ ಅಥವಾ ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Strawberry___Leaf_scorch": {
+    "id": "Strawberry___Leaf_scorch",
+    "cropId": null,
+    "isHealthy": false,
+    "cropName": {
+      "en": "Strawberry",
+      "kn": "ಸ್ಟ್ರಾಬೆರಿ"
+    },
+    "diseaseName": {
+      "en": "Leaf Scorch",
+      "kn": "ಎಲೆ ಸುಡು ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Numerous irregular dark purple blotches on upper leaf surfaces that merge and turn brown, giving leaves a scorched dried look.",
+      "kn": "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಅನಿಯಮಿತ ಕಡು ನೇರಳೆ ಮಚ್ಚೆಗಳು ಒಂದಕ್ಕೊಂದು ಸೇರಿ ಎಲೆ ಸುಟ್ಟಂತೆ ಕಾಣಿಸುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Remove old infected leaves after harvest and compost safely.",
+        "Mulch beds with clean straw to prevent rain splash.",
+        "Spray neem oil or Trichoderma bio-fungicide."
+      ],
+      "kn": [
+        "ಕೊಯ್ಲಿನ ನಂತರ ಹಳೆಯ ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.",
+        "ಮಣ್ಣಿನ ಹನಿ ತಡೆಯಲು ಒಣ ಹುಲ್ಲಿನ ಮಲ್ಚಿಂಗ್ ಮಾಡಿ.",
+        "ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಟ್ರೈಕೋಡರ್ಮಾ ಸಿಂಪಡಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Use drip irrigation and disease-free runners.",
+        "Maintain open bed spacing."
+      ],
+      "kn": [
+        "ಹನಿ ನೀರಾವರಿ ಮತ್ತು ರೋಗಮುಕ್ತ ಸಸಿಗಳನ್ನು ಬಳಸಿ.",
+        "ಸಸಿಗಳ ನಡುವೆ ಗಾಳಿಯಾಡುವ ಅಂತರವಿರಲಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Captan or Copper-based protectants. Confirm dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕ್ಯಾಪ್ಟಾನ್ ಅಥವಾ ತಾಮ್ರ ಆಧಾರಿತ ಶಿಲೀಂಧ್ರನಾಶಕ. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ."
+    }
+  },
+  "Strawberry___healthy": {
+    "id": "Strawberry___healthy",
+    "cropId": null,
+    "isHealthy": true,
+    "cropName": {
+      "en": "Strawberry",
+      "kn": "ಸ್ಟ್ರಾಬೆರಿ"
+    },
+    "diseaseName": {
+      "en": "Healthy Strawberry Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಸ್ಟ್ರಾಬೆರಿ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Tomato___Bacterial_spot": {
+    "id": "Tomato___Bacterial_spot",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Tomato Bacterial Spot",
+      "kn": "ಟೊಮ್ಯಾಟೊ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Small dark brown/black greasy spots on leaves and stems with narrow yellow halos; centers may tear leaving tattered holes.",
+      "kn": "ಎಲೆ ಮತ್ತು ಕಾಂಡಗಳ ಮೇಲೆ ಹಳದಿ ಅಂಚಿನ ಸಣ್ಣ ಕಪ್ಪು-ಕಂದು ಜಿಡ್ಡಿನ ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿ ನಂತರ ಹರಿದ ರಂಧ್ರಗಳಾಗುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Soak seeds in Pseudomonas fluorescens solution before nursery sowing.",
+        "Spray sour buttermilk (1:10) or neem-garlic extract early.",
+        "Stake plants and mulch rows to stop soil splash; never touch wet plants."
+      ],
+      "kn": [
+        "ನರ್ಸರಿ ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೀಜವನ್ನು ಸ್ಯೂಡೋಮೊನಾಸ್ ದ್ರಾವಣದಲ್ಲಿ ಉಪಚರಿಸಿ.",
+        "ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಹುಳಿ ಮಜ್ಜಿಗೆ (1:10) ಅಥವಾ ಬೇವಿನ-ಬೆಳ್ಳುಳ್ಳಿ ಸಾರ ಸಿಂಪಡಿಸಿ.",
+        "ಮಲ್ಚಿಂಗ್ ಮತ್ತು ಆಸರೆ ಕೋಲು ನೀಡಿ; ಒದ್ದೆ ಗಿಡಗಳನ್ನು ಮುಟ್ಟಬೇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Rotate away from tomato/chilli/potato for 2–3 years.",
+        "Use drip irrigation and clean nursery trays."
+      ],
+      "kn": [
+        "ಟೊಮ್ಯಾಟೊ/ಮೆಣಸು/ಆಲೂಗಡ್ಡೆಯಿಂದ 2–3 ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಹನಿ ನೀರಾವರಿ ಮತ್ತು ಸ್ವಚ್ಛ ನರ್ಸರಿ ಟ್ರೇ ಬಳಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Copper oxychloride / Copper hydroxide + Mancozeb (tank-mix improves efficacy). Confirm exact dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ / ಹೈಡ್ರಾಕ್ಸೈಡ್ + ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Tomato___Early_blight": {
+    "id": "Tomato___Early_blight",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Tomato Early Blight (Alternaria)",
+      "kn": "ಟೊಮ್ಯಾಟೊ ಆರಂಭಿಕ ಅಂಗಮಾರಿ (ಆಲ್ಟರ್ನೇರಿಯಾ)"
+    },
+    "symptoms": {
+      "en": "Brown-black circular spots with concentric 'target-board' rings starting on oldest bottom leaves, turning surrounding leaf tissue yellow.",
+      "kn": "ಮೊದಲು ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಕೇಂದ್ರೀಕೃತ ವೃತ್ತಗಳ ಕಂದು-ಕಪ್ಪು ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿ ಸುತ್ತಲೂ ಹಳದಿಯಾಗುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Prune off infected bottom leaves up to 30 cm above soil and discard away from field.",
+        "Spray Trichoderma viride or Pseudomonas fluorescens (5 g/L) or 5% NSKE.",
+        "Mulch around stems with dry straw to prevent soil-borne spore splash."
+      ],
+      "kn": [
+        "ಮಣ್ಣಿನಿಂದ 30 ಸೆಂ.ಮೀ ಎತ್ತರದವರೆಗಿನ ಕೆಳಗಿನ ರೋಗಪೀಡಿತ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ.",
+        "ಟ್ರೈಕೋಡರ್ಮಾ ಅಥವಾ ಸ್ಯೂಡೋಮೊನಾಸ್ (5 ಗ್ರಾಂ/ಲೀ) ಅಥವಾ 5% NSKE ಸಿಂಪಡಿಸಿ.",
+        "ಬುಡದ ಸುತ್ತ ಒಣ ಹುಲ್ಲಿನ ಮಲ್ಚಿಂಗ್ ಮಾಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Stake/trellis plants for airflow and water at root zone only.",
+        "Rotate with maize, soybean, or chickpea."
+      ],
+      "kn": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕೊಟ್ಟು ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ ಮತ್ತು ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರು ಕೊಡಿ.",
+        "ಮೆಕ್ಕೆಜೋಳ, ಸೋಯಾಬೀನ್ ಅಥವಾ ಕಡಲೆಯೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Mancozeb, Chlorothalonil, or Azoxystrobin / Difenoconazole. Confirm exact dosage and harvest interval with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಮ್ಯಾಂಕೋಜೆಬ್, ಕ್ಲೋರೋಥಲೋನಿಲ್ ಅಥವಾ ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Tomato___Late_blight": {
+    "id": "Tomato___Late_blight",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Tomato Late Blight (Phytophthora)",
+      "kn": "ಟೊಮ್ಯಾಟೊ ತಡವಾದ ಅಂಗಮಾರಿ (ಫೈಟೋಫ್ತೋರಾ)"
+    },
+    "symptoms": {
+      "en": "Large irregular dark water-soaked patches on leaves and black stem lesions; white downy fungal growth visible under leaves in cool humidity.",
+      "kn": "ಎಲೆ ಮತ್ತು ಕಾಂಡಗಳ ಮೇಲೆ ದೊಡ್ಡ ಕಪ್ಪು ನೀರು ತುಂಬಿದ ಮಚ್ಚೆಗಳು ವೇಗವಾಗಿ ಹರಡಿ, ತಂಪು ತೇವಾಂಶದಲ್ಲಿ ಎಲೆ ಕೆಳಗೆ ಬಿಳಿ ಬೂಷ್ಟು ಕಾಣಿಸುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Immediately uproot or prune heavily infected shoots/plants during humid outbreaks.",
+        "Spray Bordeaux mixture (1%) or copper-soap + Trichoderma bio-protectant.",
+        "Avoid overhead watering and ensure brisk row airflow."
+      ],
+      "kn": [
+        "ತೀವ್ರ ಬಾಧಿತ ಕೊಂಬೆ ಅಥವಾ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ತೆಗೆದು ನಾಶಪಡಿಸಿ.",
+        "ಬೋರ್ಡೋ ದ್ರಾವಣ (1%) ಅಥವಾ ಸಾವಯವ ತಾಮ್ರ ಸಿಂಪಡಿಸಿ.",
+        "ಮೇಲ್ಮೈ ನೀರಾವರಿ ನಿಲ್ಲಿಸಿ ಗಾಳಿಯಾಡುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Plant away from potato fields (shared pathogen) and use raised beds.",
+        "Apply preventive sprays before prolonged monsoon cloud cover."
+      ],
+      "kn": [
+        "ಆಲೂಗಡ್ಡೆ ಹೊಲದ ಪಕ್ಕದಲ್ಲಿ ನೆಡಬೇಡಿ (ಒಂದೇ ರೋಗಾಣು) ಮತ್ತು ಏರು ಮಡಿ ಬಳಸಿ.",
+        "ಮೋಡಕವಿದ ಮಳೆಗೆ ಮುನ್ನ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಣೆ ಮಾಡಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Cymoxanil + Mancozeb, Metalaxyl-M + Mancozeb, or Mandipropamid. Confirm exact dosage and PHI with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಸೈಮೊಕ್ಸಾನಿಲ್ + ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ಮೆಟಾಲಾಕ್ಸಿಲ್-M + ಮ್ಯಾಂಕೋಜೆಬ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Tomato___Leaf_Mold": {
+    "id": "Tomato___Leaf_Mold",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Tomato Leaf Mold",
+      "kn": "ಟೊಮ್ಯಾಟೊ ಎಲೆ ಬೂಷ್ಟು ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Pale green-to-yellow patches on upper leaf surfaces matched directly underneath by olive-green to velvety purple-brown mold.",
+      "kn": "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ತಿಳಿ ಹಸಿರು-ಹಳದಿ ಮಚ್ಚೆಗಳು ಮತ್ತು ಅದರ ಕೆಳಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಹಸಿರು ವೆಲ್ವೆಟ್ ಬೂಷ್ಟು ಕಾಣಿಸುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Ventilate polyhouses/dense rows and prune lower suckers to cut humidity below 85%.",
+        "Spray potassium bicarbonate or neem oil (3 ml/L) aiming at leaf undersides.",
+        "Water only in the morning so foliage dries by noon."
+      ],
+      "kn": [
+        "ಪಾಲಿಹೌಸ್ ಅಥವಾ ಸಾಲುಗಳಲ್ಲಿ ಗಾಳಿಯಾಡುವಂತೆ ಕೆಳಗಿನ ರೆಂಬೆ ಕತ್ತರಿಸಿ.",
+        "ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ತಾಗುವಂತೆ ಬೇವಿನ ಎಣ್ಣೆ (3 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ನೀರು ಹಾಯಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Avoid overcrowding and choose leaf-mold resistant hybrids.",
+        "Sanitize stakes and polyhouse surfaces between crops."
+      ],
+      "kn": [
+        "ಗಿಡಗಳನ್ನು ಒತ್ತಾಗಿ ನೆಡಬೇಡಿ ಮತ್ತು ನಿರೋಧಕ ತಳಿ ಬೆಳೆಯಿರಿ.",
+        "ಬೆಳೆಗಳ ನಡುವೆ ಆಸರೆ ಕೋಲುಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Chlorothalonil, Mancozeb, or Difenoconazole. Confirm dosage with local KVK / Horticulture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಕ್ಲೋರೋಥಲೋನಿಲ್ ಅಥವಾ ಮ್ಯಾಂಕೋಜೆಬ್. ನಿಖರ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "id": "Tomato___Septoria_leaf_spot",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Septoria Leaf Spot",
+      "kn": "ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Many small circular spots (2–3 mm) with dark brown edges and gray-white centers containing tiny black dots on lower leaves.",
+      "kn": "ಕೆಳಗಿನ ಎಲೆಗಳಲ್ಲಿ ಕಡು ಕಂದು ಅಂಚು ಮತ್ತು ಬೂದು-ಬಿಳಿ ಕೇಂದ್ರವಿರುವ ಅನೇಕ ಸಣ್ಣ ವೃತ್ತಾಕಾರದ ಮಚ್ಚೆಗಳು ಕಾಣಿಸುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Strip infected lower leaves and mulch soil heavily with dry grass or plastic.",
+        "Spray neem oil (3–5 ml/L) or Bacillus subtilis / Trichoderma.",
+        "Disinfect pruning tools after handling affected plants."
+      ],
+      "kn": [
+        "ರೋಗಪೀಡಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ತೆಗೆದು ಒಣ ಹುಲ್ಲಿನ ಮಲ್ಚಿಂಗ್ ಮಾಡಿ.",
+        "ಬೇವಿನ ಎಣ್ಣೆ (3–5 ಮಿ.ಲೀ/ಲೀ) ಅಥವಾ ಟ್ರೈಕೋಡರ್ಮಾ ಸಿಂಪಡಿಸಿ.",
+        "ಕತ್ತರಿ/ಉಪಕರಣಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Rotate away from Solanaceae crops for 2+ years.",
+        "Stake plants and use drip irrigation."
+      ],
+      "kn": [
+        "ಸೊಲನೇಸಿ ಬೆಳೆಗಳಿಂದ 2+ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಹನಿ ನೀರಾವರಿ ಮತ್ತು ಆಸರೆ ಬಳಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Mancozeb, Chlorothalonil, or Copper oxychloride. Confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಮ್ಯಾಂಕೋಜೆಬ್ ಅಥವಾ ಕ್ಲೋರೋಥಲೋನಿಲ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "id": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Two-Spotted Spider Mite Damage",
+      "kn": "ಎರಡು-ಚುಕ್ಕೆ ಜೇಡ ಹುಳು (ಮೈಟ್ಸ್) ಬಾಧೆ"
+    },
+    "symptoms": {
+      "en": "Fine yellow-white stippling (pinprick dots) on upper leaves, bronze curling, and delicate silk webbing on leaf undersides in hot dry weather.",
+      "kn": "ಬಿಸಿ ಒಣ ಹವಾಮಾನದಲ್ಲಿ ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಹಳದಿ-ಬಿಳಿ ಚುಕ್ಕೆಗಳು, ಕಂಚಿನ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಬಲೆ ಕಾಣಿಸುತ್ತದೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Spray strong plain water jet on leaf undersides to dislodge mites.",
+        "Apply neem oil (5 ml/L) + soap emulsion or wettable sulfur targeting undersides.",
+        "Conserve predatory ladybugs and avoid broad-spectrum synthetic pyrethroids."
+      ],
+      "kn": [
+        "ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ಶುದ್ಧ ನೀರಿನ ಜೆಟ್ ಸಿಂಪಡಿಸಿ ಹುಳುಗಳನ್ನು ತೊಳೆಯಿರಿ.",
+        "ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ಬೇವಿನ ಎಣ್ಣೆ (5 ಮಿ.ಲೀ/ಲೀ) ಅಥವಾ ವೆಟಬಲ್ ಸಲ್ಫರ್ ಸಿಂಪಡಿಸಿ.",
+        "ಮಿತ್ರ ಕೀಟಗಳನ್ನು ರಕ್ಷಿಸಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Keep field borders dust-free and avoid water stress during summer.",
+        "Monitor leaf undersides with a 10x hand lens weekly."
+      ],
+      "kn": [
+        "ಬೇಸಿಗೆಯಲ್ಲಿ ನೀರಿನ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ ಮತ್ತು ಧೂಳು ಕಡಿಮೆ ಮಾಡಿ.",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಪರೀಕ್ಷಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients (miticides/acaricides): Spiromesifen, Abamectin, or Propargite (avoid standard insecticides that flare mites). Confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು (ಮೈಟಿಸೈಡ್): ಸ್ಪೈರೋಮೆಸಿಫೆನ್ ಅಥವಾ ಅಬಾಮೆಕ್ಟಿನ್. ನಿಖರ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Tomato___Target_Spot": {
+    "id": "Tomato___Target_Spot",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Tomato Target Spot (Corynespora)",
+      "kn": "ಟಾರ್ಗೆಟ್ ಸ್ಪಾಟ್ (ಗುರಿ ಮಚ್ಚೆ) ರೋಗ"
+    },
+    "symptoms": {
+      "en": "Small necrotic brown spots expanding into concentric zonate lesions (often mistaken for Early Blight) causing rapid yellowing and defoliation.",
+      "kn": "ಸಣ್ಣ ಕಂದು ಮಚ್ಚೆಗಳು ಕೇಂದ್ರೀಕೃತ ವೃತ್ತಗಳಾಗಿ ಬೆಳೆದು ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರುತ್ತವೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "Prune dense lower foliage to boost air circulation.",
+        "Spray Trichoderma viride or neem oil + baking soda preventive.",
+        "Mulch beds and avoid prolonged evening wetting."
+      ],
+      "kn": [
+        "ದಟ್ಟವಾದ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ.",
+        "ಟ್ರೈಕೋಡರ್ಮಾ ಅಥವಾ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ.",
+        "ಮಲ್ಚಿಂಗ್ ಮಾಡಿ ಮತ್ತು ಸಂಜೆ ನೀರು ಹಾಕಬೇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Rotate crops and clear all tomato debris after final harvest.",
+        "Space plants properly."
+      ],
+      "kn": [
+        "ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ ಮತ್ತು ಕೊಯ್ಲಿನ ನಂತರ ಗಿಡದ ಅವಶೇಷಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.",
+        "ಸರಿಯಾದ ಅಂತರ ಕಾಯ್ದುಕೊಳ್ಳಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Active ingredients: Azoxystrobin, Chlorothalonil, or Difenoconazole. Confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ಸಕ್ರಿಯ ಘಟಕಗಳು: ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್ ಅಥವಾ ಕ್ಲೋರೋಥಲೋನಿಲ್. ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪ್ರಮಾಣ ಖಚಿತಪಡಿಸಿ."
+    }
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "id": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+      "kn": "ಟೊಮ್ಯಾಟೊ ಹಳದಿ ಎಲೆ ಸುರುಳಿ ವೈರಸ್ (TYLCV)"
+    },
+    "symptoms": {
+      "en": "Severe upward cupping/curling of young leaves with yellowing margins, bushy stunted growth, and flower drop; spread by whiteflies.",
+      "kn": "ಹೊಸ ಎಲೆಗಳು ಮೇಲ್ಮುಖವಾಗಿ ಸುರುಳಿಯಾಗಿ ಅಂಚು ಹಳದಿಯಾಗುತ್ತದೆ, ಗಿಡ ಕುಂಠಿತಗೊಂಡು ಹೂವು ಉದುರುತ್ತದೆ (ಬಿಳಿನೊಣದಿಂದ ಹರಡುತ್ತದೆ)."
+    },
+    "organicRemedies": {
+      "en": [
+        "Uproot and bury/destroy early infected plants immediately so whiteflies do not spread virus.",
+        "Install yellow sticky traps (12–15 per acre) and spray neem oil (5 ml/L) + soap for whiteflies.",
+        "Grow 2 border rows of maize/bajra around tomato as a physical barrier."
+      ],
+      "kn": [
+        "ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ನಾಶಪಡಿಸಿ.",
+        "ಎಕರೆಗೆ 12–15 ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಇರಿಸಿ ಮತ್ತು ಬಿಳಿನೊಣ ನಿಯಂತ್ರಣಕ್ಕೆ ಬೇವಿನ ಎಣ್ಣೆ (5 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+        "ಹೊಲದ ಸುತ್ತ ಮೆಕ್ಕೆಜೋಳದ ತಡೆ ಸಾಲು ಬೆಳೆಯಿರಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Raise seedlings under 40-mesh insect-proof net and plant TYLCV-tolerant hybrids.",
+        "Control whiteflies from nursery stage onwards."
+      ],
+      "kn": [
+        "40-ಮೆಶ್ ಕೀಟ ನಿರೋಧಕ ಬಲೆಯಲ್ಲಿ ಸಸಿ ಬೆಳೆಸಿ ಮತ್ತು ವೈರಸ್ ಸಹಿಷ್ಣು ತಳಿ ಬಳಸಿ.",
+        "ನರ್ಸರಿಯಿಂದಲೇ ಬಿಳಿನೊಣ ನಿಯಂತ್ರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "Viruses cannot be cured directly; whitefly vector control uses active ingredients like Imidacloprid, Thiamethoxam, or Diafenthiuron. Confirm dosage with local KVK / Agriculture Officer.",
+      "kn": "ವೈರಸ್‌ಗೆ ನೇರ ಔಷಧವಿಲ್ಲ; ಬಿಳಿನೊಣ ನಿಯಂತ್ರಣಕ್ಕೆ ಇಮಿಡಾಕ್ಲೋಪ್ರಿಡ್ ಅಥವಾ ಥಿಯಾಮೆಥಾಕ್ಸಮ್ ಕುರಿತು ಸ್ಥಳೀಯ KVK ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "id": "Tomato___Tomato_mosaic_virus",
+    "cropId": "tomato",
+    "isHealthy": false,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Tomato Mosaic Virus (ToMV)",
+      "kn": "ಟೊಮ್ಯಾಟೊ ಮೊಸಾಯಿಕ್ ವೈರಸ್"
+    },
+    "symptoms": {
+      "en": "Light-and-dark green mottled mosaic pattern on leaves, fern-like narrow distorted leaflets, and stunted plant growth; spreads by touch/tools.",
+      "kn": "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಮತ್ತು ಗಾಢ ಹಸಿರು ಮಿಶ್ರಿತ ಮೊಸಾಯಿಕ್ ಚಿತ್ತಾರ, ಕಿರಿದಾದ ವಿಕೃತ ಎಲೆಗಳು ಕಾಣಿಸುತ್ತವೆ (ಸ್ಪರ್ಶ/ಉಪಕರಣಗಳಿಂದ ಹರಡುತ್ತದೆ)."
+    },
+    "organicRemedies": {
+      "en": [
+        "Uproot infected plants gently without brushing healthy neighbors.",
+        "Wash hands with soap/milk and dip pruning knives in trisodium phosphate or 20% skim milk between rows.",
+        "Remove tobacco/solanaceous weeds around field bunds."
+      ],
+      "kn": [
+        "ಆರೋಗ್ಯಕರ ಗಿಡಗಳಿಗೆ ತಾಗದಂತೆ ರೋಗಗ್ರಸ್ತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ.",
+        "ಕೈ ಮತ್ತು ಕತ್ತರಿಗಳನ್ನು ಸಾಬೂನು ಅಥವಾ ಹಾಲಿನ ದ್ರಾವಣದಿಂದ ತೊಳೆಯಿರಿ.",
+        "ಬದುಗಳ ಮೇಲಿನ ಕಳೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Use certified virus-free treated seed and ToMV-resistant varieties.",
+        "Workers handling tobacco should wash hands thoroughly before touching seedlings."
+      ],
+      "kn": [
+        "ಪ್ರಮಾಣೀಕೃತ ವೈರಸ್-ಮುಕ್ತ ಬೀಜ ಮತ್ತು ನಿರೋಧಕ ತಳಿ ಬಳಸಿ.",
+        "ತಂಬಾಕು ಬಳಸುವವರು ಸಸಿ ಮುಟ್ಟುವ ಮುನ್ನ ಕೈ ತೊಳೆಯಬೇಕು."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical spray cures plant viruses; focus strictly on sanitation, roguing, and resistant hybrids (confirm seed treatment with local KVK / Agriculture Officer).",
+      "kn": "ವೈರಸ್‌ಗೆ ರಾಸಾಯನಿಕ ಸಿಂಪಡಣೆ ಇಲ್ಲ; ಸ್ವಚ್ಛತೆ, ರೋಗಗ್ರಸ್ತ ಗಿಡ ತೆಗೆಯುವುದು ಮತ್ತು ನಿರೋಧಕ ತಳಿಗಳಿಗಾಗಿ ಸ್ಥಳೀಯ KVK ಸಂಪರ್ಕಿಸಿ."
+    }
+  },
+  "Tomato___healthy": {
+    "id": "Tomato___healthy",
+    "cropId": "tomato",
+    "isHealthy": true,
+    "cropName": {
+      "en": "Tomato",
+      "kn": "ಟೊಮ್ಯಾಟೊ"
+    },
+    "diseaseName": {
+      "en": "Healthy Tomato Leaf",
+      "kn": "ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ"
+    },
+    "symptoms": {
+      "en": "Uniform green foliage with no visible fungal spots, necrosis, curling, or pest stippling.",
+      "kn": "ಶಿಲೀಂಧ್ರ ಮಚ್ಚೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು, ಎಲೆ ಸುರುಳಿ ಅಥವಾ ಕೀಟ ಹಾನಿ ಇಲ್ಲದೆ ಸಮನಾದ ಹಸಿರು ಎಲೆ."
+    },
+    "organicRemedies": {
+      "en": [
+        "No curative spray needed — continue balanced compost/vermicompost nutrition.",
+        "Optional preventive spray: 3% neem oil once in 15–20 days during humid weather.",
+        "Maintain clean field borders and proper drainage."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ — ಸಮತೋಲಿತ ಸಾವಯವ ಪೋಷಣೆ ಮುಂದುವರಿಸಿ.",
+        "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ 15–20 ದಿನಗಳಿಗೊಮ್ಮೆ 3% ಬೇವಿನ ಎಣ್ಣೆ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಿಂಪಡಿಸಬಹುದು.",
+        "ಹೊಲದ ಬದುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ನೀರು ಬಸಿದು ಹೋಗುವಂತೆ ಇಡಿ."
+      ]
+    },
+    "preventionTips": {
+      "en": [
+        "Inspect lower leaf undersides weekly for early pest or blight signs.",
+        "Irrigate at the root zone in morning hours; avoid evening leaf wetting.",
+        "Follow recommended spacing and seasonal crop rotation."
+      ],
+      "kn": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟ ಅಥವಾ ರೋಗದ ಆರಂಭಿಕ ಚಿಹ್ನೆಗಳಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಮಾತ್ರ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ; ಸಂಜೆ ಎಲೆ ಒದ್ದೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶಿಫಾರಸು ಮಾಡಿದ ಅಂತರ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+      ]
+    },
+    "chemicalGuidance": {
+      "en": "No chemical treatment required for healthy foliage. Confirm any preventive micro-nutrient or KVK-advised schedule with your local Agriculture Officer.",
+      "kn": "ಆರೋಗ್ಯಕರ ಎಲೆಗೆ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಗತ್ಯವಿಲ್ಲ. ಪೋಷಕಾಂಶ ವೇಳಾಪಟ್ಟಿಗಾಗಿ ಸ್ಥಳೀಯ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    }
+  }
+}

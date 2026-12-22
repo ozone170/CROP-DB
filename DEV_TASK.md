@@ -61,15 +61,15 @@ CROP-DB/ (krishi-exhibition-app)
 ### Phase 2: Project Scaffold, Offline Runtime & Static Data
 **Goal:** Initialize the single-folder Vite app, lock down offline WebAssembly loading, and create local JSON datasets (`src/data/`).
 
-- [ ] **2.1** Scaffold Vite + React + TypeScript (`package.json` `"name": "krishi-exhibition-app"`) and install `tailwindcss`, `@tailwindcss/vite`, `onnxruntime-web`, `lucide-react`.
-- [ ] **2.2** Configure `vite.config.ts` (`base: "/"`, `tailwindcss()`, `optimizeDeps: { exclude: ["onnxruntime-web"] }`) and `src/index.css` (`@import "tailwindcss";` + `@media print` rules).
-- [ ] **2.3** Copy `ort-wasm-*.wasm` and `.mjs` from `node_modules/onnxruntime-web/dist/` to `public/ort/` and verify `public/model/` and `public/demo-leaves/`. Configure `ort.env.wasm.wasmPaths = "/ort/"` and `ort.env.wasm.numThreads = 1`.
-- [ ] **2.4** Author static datasets:
+- [x] **2.1** Scaffold Vite + React + TypeScript (`package.json` `"name": "krishi-exhibition-app"`) and install `tailwindcss`, `@tailwindcss/vite`, `onnxruntime-web`, `lucide-react`.
+- [x] **2.2** Configure `vite.config.ts` (`base: "/"`, `tailwindcss()`, `optimizeDeps: { exclude: ["onnxruntime-web"] }`) and `src/index.css` (`@import "tailwindcss";` + `@media print` rules).
+- [x] **2.3** Copy `ort-wasm-*.wasm` and `.mjs` from `node_modules/onnxruntime-web/dist/` to `public/ort/` and verify `public/model/` and `public/demo-leaves/`. Configure `ort.env.wasm.wasmPaths = "/ort/"` and `ort.env.wasm.numThreads = 1`.
+- [x] **2.4** Author static datasets:
   - `src/data/diseases.json` (keyed 1:1 to all 38 `id2label` keys, EN + KN names, symptoms, organic/home remedies, prevention tips, chemical guidance + KVK dosage note)
   - `src/data/crops.json` (10 regional crops: Sugarcane, Maize, Jowar, Cotton, Soybean, Groundnut, Chickpea, Paddy, Potato, Tomato + Belagavi soil presets reflecting KLE KVK Mattikoppa: Black 51%, Red 23%, Sandy 14%, Sandy loam 12%)
   - `src/data/cropPlans.json` (10 crops × 3 modes: `high_yield`, `organic`, `low_input`)
   - `src/data/translations.ts` (EN | ಕನ್ನಡ UI string dictionary)
-- [ ] **Git Sync:** Commit & push Phase 2 to `origin/main`.
+- [x] **Git Sync:** Commit & push Phase 2 to `origin/main`.
 
 ### Phase 3: Embedded AI Engine & Disease Scanner UI
 **Goal:** Run leaf diagnosis directly inside the browser with a safe confidence gate and actionable treatment tabs.
