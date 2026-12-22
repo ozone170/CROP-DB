@@ -2,10 +2,14 @@ import { useState } from "react";
 import { BookOpen, History, Leaf, Sprout } from "lucide-react";
 import { CropPlanBuilder } from "./components/CropPlanBuilder";
 import { DiseaseScanner } from "./components/DiseaseScanner";
+import { HistoryPanel } from "./components/HistoryPanel";
+import { HowItWorks } from "./components/HowItWorks";
 import { PrintablePlan } from "./components/PrintablePlan";
 import { TRANSLATIONS } from "./data/translations";
 import type { GeneratedCropPlan, Lang, ScanHistoryItem } from "./types";
 import {
+  clearAllHistory,
+  getPlanHistory,
   getScanHistory,
   savePlanToHistory,
   saveScanToHistory,
@@ -20,6 +24,9 @@ export function App() {
   const [selectedCropId, setSelectedCropId] = useState<string>("maize");
   const [scanHistory, setScanHistory] = useState<ScanHistoryItem[]>(() =>
     getScanHistory()
+  );
+  const [planHistory, setPlanHistory] = useState<GeneratedCropPlan[]>(() =>
+    getPlanHistory()
   );
   const [printablePlan, setPrintablePlan] = useState<GeneratedCropPlan | null>(
     null
@@ -39,12 +46,19 @@ export function App() {
   }
 
   function handlePrintPlan(plan: GeneratedCropPlan): void {
-    savePlanToHistory(plan);
+    const updated = savePlanToHistory(plan);
+    setPlanHistory(updated);
     setPrintablePlan(plan);
   }
 
+  function handleClearHistory(): void {
+    clearAllHistory();
+    setScanHistory([]);
+    setPlanHistory([]);
+  }
+
   return (
-    <div className="min-h-screen bg-stone-50 text-stone-900">
+    <div className="flex min-h-screen flex-col bg-stone-50 text-stone-900">
       <header className="no-print border-b border-emerald-900/15 bg-emerald-900 text-white shadow-sm">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
           <div className="flex items-center gap-2.5">
@@ -100,7 +114,7 @@ export function App() {
         </nav>
       </header>
 
-      <main className="mx-auto max-w-6xl px-4 py-6">
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6">
         {printablePlan ? (
           <PrintablePlan
             plan={printablePlan}
@@ -122,12 +136,25 @@ export function App() {
             recentScans={scanHistory}
             onPrintPlan={handlePrintPlan}
           />
+        ) : activeTab === "history" ? (
+          <HistoryPanel
+            lang={lang}
+            scans={scanHistory}
+            plans={planHistory}
+            onReprintPlan={(plan) => setPrintablePlan(plan)}
+            onOpenCropInPlanner={handleBuildPlanForCrop}
+            onClearHistory={handleClearHistory}
+          />
         ) : (
-          <div className="rounded-2xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
-            {activeTab} view coming in Phase 5.
-          </div>
+          <HowItWorks lang={lang} />
         )}
       </main>
+
+      <footer className="no-print border-t border-stone-200 bg-white py-4 text-center text-xs text-stone-500">
+        <div className="mx-auto max-w-6xl px-4">
+          <p>{t.modelCreditFooter}</p>
+        </div>
+      </footer>
     </div>
   );
 }

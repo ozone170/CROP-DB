@@ -90,10 +90,10 @@ CROP-DB/ (krishi-exhibition-app)
 ### Phase 5: History, Explainer Tab, i18n & Pre-Deploy QA
 **Goal:** Polish exhibition UX, verify bilingual EN | ಕನ್ನಡ rendering, and pass offline/build gates.
 
-- [ ] **5.1** Build `src/components/HistoryPanel.tsx` (`localStorage` scans & plans, Reprint Plan, Clear Demo History) and `src/components/HowItWorks.tsx` (3-step visual diagram for judges).
-- [ ] **5.2** Verify EN | ಕನ್ನಡ toggle across navigation, labels, presets, treatments, and A4 printout.
-- [ ] **5.3** Run `npx tsc --noEmit && npm run build`, verify `npm run preview` offline asset loading (`/ort/`, `/model/`, zero CDN requests), check A4 print layout, and write `README.md`.
-- [ ] **Git Sync:** Commit & push Phase 5 to `origin/main`.
+- [x] **5.1** Build `src/components/HistoryPanel.tsx` (`localStorage` scans & plans, Reprint Plan, Clear Demo History) and `src/components/HowItWorks.tsx` (3-step visual diagram for judges).
+- [x] **5.2** Verify EN | ಕನ್ನಡ toggle across navigation, labels, presets, treatments, and A4 printout.
+- [x] **5.3** Run `npx tsc --noEmit && npm run build`, verify `npm run preview` offline asset loading (`/ort/`, `/model/`, zero CDN requests), check A4 print layout, and write `README.md`.
+- [x] **Git Sync:** Commit & push Phase 5 to `origin/main`.
 
 ### Phase 6: Hosting & Deployment on Vercel
 **Goal:** Ship Vercel config and prepare live HTTPS deployment + offline exhibition backup.
