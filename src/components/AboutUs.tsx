@@ -17,7 +17,7 @@ export function AboutUs({ lang }: AboutUsProps) {
 
   const students = [
     {
-      name: lang === "en" ? "Alok Kamate" : "ಅಲೋಕ್ ಕಾಮತೆ",
+      name: lang === "en" ? "Alok Kamate" : "ಅಲೋಕ ಕಮತೆ",
       role: lang === "en" ? "Student Creator" : "ವಿದ್ಯಾರ್ಥಿ ನಿರ್ಮಾತೃ",
     },
     {
