@@ -21,16 +21,20 @@ export function AboutUs({ lang }: AboutUsProps) {
       role: lang === "en" ? "Student Creator" : "ವಿದ್ಯಾರ್ಥಿ ನಿರ್ಮಾತೃ",
     },
     {
-      name: lang === "en" ? "Veeresh Patted" : "ವೀರೇಶ್ ಪಟ್ಟೇದ್",
+      name: lang === "en" ? "Veeresh Patted" : "ವೀರೇಶ ಪಟ್ಟೇದ",
+      role: lang === "en" ? "Student Creator" : "ವಿದ್ಯಾರ್ಥಿ ನಿರ್ಮಾತೃ",
+    },
+    {
+      name: lang === "en" ? "Abhay Itnal" : "ಅಭಯ ಇಟ್ನಾಳ",
       role: lang === "en" ? "Student Creator" : "ವಿದ್ಯಾರ್ಥಿ ನಿರ್ಮಾತೃ",
     },
   ];
 
-  const guideName = lang === "en" ? "Aditya Sindhe" : "ಆದಿತ್ಯ ಸಿಂಧೆ";
+  const guideName = lang === "en" ? "Aditya Sindhe" : "ಆದಿತ್ಯ ಶಿಂಧೆ";
   const schoolName =
     lang === "en"
       ? "S M Kaluti Composite Sports School, Chandargi"
-      : "ಎಸ್ ಎಂ ಕಲುಟಿ ಸಂಯುಕ್ತ ಕ್ರೀಡಾ ಶಾಲೆ, ಚಂದರಗಿ";
+      : "ಎಸ್ ಎಂ ಕಲೂತಿ ಸಂಯುಕ್ತ ಕ್ರೀಡಾ ಶಾಲೆ, ಚಂದರಗಿ";
 
   return (
     <div className="space-y-6">
